@@ -1,0 +1,68 @@
+name: report_tares
+description: "Effortlessly track your daily progress with this intuitive report application, allowing you to create detailed entries with images and export them as professional PDFs."
+publish_to: "none"
+version: 1.0.0+2
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.5
+  
+  # Core Functionality
+  pdf: ^3.10.7
+  printing: ^5.11.1
+  intl: ^0.18.1
+  path_provider: ^2.1.1
+  path: ^1.8.3
+  http: ^1.1.0
+  
+  # Image Picking
+  image_picker: ^1.1.2
+  
+  
+  # Local Storage
+  shared_preferences: ^2.2.1
+
+  # Backend
+  supabase_flutter: ^2.9.1
+  
+  # Web Support
+  url_launcher: ^6.1.11
+  
+  # Styling
+  google_fonts: ^6.0.0
+  
+  # Logging
+  logging: ^1.2.0
+  
+  # Permissions
+  permission_handler: ^11.0.1
+ 
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+    background_color: "#0175C2"
+    theme_color: "#0175C2"
+  macos:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/icon/

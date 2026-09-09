@@ -49,9 +49,9 @@ class FontSizes {
   static const double headlineMedium = 24.0;
   static const double headlineSmall = 22.0;
   static const double titleLarge = 22.0;
-  static const double titleMedium = 18.0;
+  static const double titleMedium = 16.0;
   static const double titleSmall = 16.0;
-  static const double labelLarge = 16.0;
+  static const double labelLarge = 14.0;
   static const double labelMedium = 14.0;
   static const double labelSmall = 12.0;
   static const double bodyLarge = 16.0;
@@ -59,8 +59,13 @@ class FontSizes {
   static const double bodySmall = 12.0;
 }
 
-ThemeData get lightTheme => ThemeData(
+final ThemeData lightTheme = ThemeData(
   useMaterial3: true,
+  visualDensity: VisualDensity.compact,
+  inputDecorationTheme: const InputDecorationTheme(
+    isDense: true,
+    contentPadding: EdgeInsets.symmetric(horizontal: 14, vertical: 14),
+  ),
   colorScheme: ColorScheme.light(
     primary: LightModeColors.lightPrimary,
     onPrimary: LightModeColors.lightOnPrimary,
@@ -84,6 +89,7 @@ ThemeData get lightTheme => ThemeData(
     backgroundColor: LightModeColors.lightAppBarBackground,
     foregroundColor: LightModeColors.lightOnPrimaryContainer,
     elevation: 0,
+    toolbarHeight: 56,
   ),
   textTheme: TextTheme(
     displayLarge: GoogleFonts.inter(
@@ -149,8 +155,13 @@ ThemeData get lightTheme => ThemeData(
   ),
 );
 
-ThemeData get darkTheme => ThemeData(
+final ThemeData darkTheme = ThemeData(
   useMaterial3: true,
+  visualDensity: VisualDensity.compact,
+  inputDecorationTheme: const InputDecorationTheme(
+    isDense: true,
+    contentPadding: EdgeInsets.symmetric(horizontal: 14, vertical: 14),
+  ),
   colorScheme: ColorScheme.dark(
     primary: DarkModeColors.darkPrimary,
     onPrimary: DarkModeColors.darkOnPrimary,
@@ -174,6 +185,7 @@ ThemeData get darkTheme => ThemeData(
     backgroundColor: DarkModeColors.darkAppBarBackground,
     foregroundColor: DarkModeColors.darkOnPrimaryContainer,
     elevation: 0,
+    toolbarHeight: 56,
   ),
   textTheme: TextTheme(
     displayLarge: GoogleFonts.inter(

@@ -1,3 +1,4 @@
+import 'package:report_tares/utils/report_time.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:report_tares/models/daily_report.dart';
@@ -27,15 +28,17 @@ class _ReportDetailPageState extends State<ReportDetailPage> {
   }
 
   String get _picName {
+    // Always prioritize the report's PIC field
     if (_report.pic != null && _report.pic!.isNotEmpty) {
       return _report.pic!;
     }
+    // Fallback to first item's assignedTo if report PIC is empty
     if (_report.reportItems.isNotEmpty &&
         _report.reportItems.first.assignedTo != null &&
         _report.reportItems.first.assignedTo!.isNotEmpty) {
       return _report.reportItems.first.assignedTo!;
     }
-    return 'Belum Ditentukan';
+    return 'Belum Ditentukan'; // Default fallback
   }
 
   Future<void> _saveReportChanges(DailyReportEntry updatedReport) async {
@@ -58,24 +61,25 @@ class _ReportDetailPageState extends State<ReportDetailPage> {
     if (result != null && mounted) {
       final newTitle = result['title'] as String;
       final newDate = result['date'] as DateTime;
-      final newPic = result['pic'] as String;
+      final newPic = result['pic'] as String?; // nullable fix
 
       final updatedItems = _report.reportItems.map((item) {
         return item.copyWith(assignedTo: newPic);
       }).toList();
 
-      final updated = _report.copyWith(
+      var updated = _report.copyWith(
         title: newTitle,
         createdDate: newDate,
         pic: newPic,
-        reportItems: updatedItems,
       );
 
+      updated = updated.copyWith(reportItems: updatedItems);
       await _saveReportChanges(updated);
     }
   }
 
-  Future<void> _showAddItemDialog({ReportItem? itemToEdit, int? editIndex}) async {
+  Future<void> _showAddItemDialog(
+      {ReportItem? itemToEdit, int? editIndex}) async {
     final result = await showDialog<ReportItem>(
       context: context,
       builder: (context) => AddReportItemDialog(
@@ -87,7 +91,9 @@ class _ReportDetailPageState extends State<ReportDetailPage> {
     if (result != null && mounted) {
       final List<ReportItem> updatedItems = List.from(_report.reportItems);
 
-      if (editIndex != null && editIndex >= 0 && editIndex < updatedItems.length) {
+      if (editIndex != null &&
+          editIndex >= 0 &&
+          editIndex < updatedItems.length) {
         // Edit existing item
         updatedItems[editIndex] = result;
       } else {
@@ -95,13 +101,27 @@ class _ReportDetailPageState extends State<ReportDetailPage> {
         updatedItems.add(result);
       }
 
-      final updated = _report.copyWith(reportItems: updatedItems);
+      // Always sync report PIC with item assignedTo to ensure consistency
+      String reportPic = _report.pic ?? '';
+      if (reportPic.isEmpty && updatedItems.isNotEmpty) {
+        // If report PIC is empty, use the first item's assignedTo
+        reportPic = updatedItems.first.assignedTo ?? '';
+      }
+
+      // Update report with items and ensure PIC is set
+      final updated = _report.copyWith(
+        reportItems: updatedItems,
+        pic: reportPic.isEmpty ? null : reportPic,
+      );
+
       await _saveReportChanges(updated);
 
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
-            content: Text(itemToEdit != null ? 'Item berhasil diperbarui' : 'Item berhasil ditambahkan'),
+            content: Text(itemToEdit != null
+                ? 'Item berhasil diperbarui'
+                : 'Item berhasil ditambahkan'),
             behavior: SnackBarBehavior.floating,
             duration: const Duration(seconds: 2),
           ),
@@ -115,7 +135,8 @@ class _ReportDetailPageState extends State<ReportDetailPage> {
       context: context,
       builder: (context) => AlertDialog(
         title: const Text('Hapus Item'),
-        content: const Text('Apakah Anda yakin ingin menghapus item pekerjaan ini beserta fotonya?'),
+        content: const Text(
+            'Apakah Anda yakin ingin menghapus item pekerjaan ini beserta fotonya?'),
         actions: [
           TextButton(
             onPressed: () => Navigator.of(context).pop(false),
@@ -169,18 +190,19 @@ class _ReportDetailPageState extends State<ReportDetailPage> {
       },
       child: Scaffold(
         appBar: AppBar(
+          toolbarHeight: 48,
           title: Text(
             _report.title,
-            style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+            style: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
           ),
           actions: [
             IconButton(
-              icon: const Icon(Icons.edit_outlined),
+              icon: const Icon(Icons.edit_outlined, size: 20),
               tooltip: 'Edit Judul & PIC',
               onPressed: _showEditReportDialog,
             ),
             IconButton(
-              icon: const Icon(Icons.picture_as_pdf_rounded),
+              icon: const Icon(Icons.picture_as_pdf_rounded, size: 20),
               tooltip: 'Pilih Template & Ekspor PDF',
               onPressed: _openPdfTemplateExport,
             ),
@@ -196,7 +218,8 @@ class _ReportDetailPageState extends State<ReportDetailPage> {
               child: _report.reportItems.isEmpty
                   ? _buildEmptyItemState(theme)
                   : ListView.builder(
-                      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+                      padding: const EdgeInsets.symmetric(
+                          horizontal: 16, vertical: 8),
                       itemCount: _report.reportItems.length,
                       itemBuilder: (context, index) {
                         final item = _report.reportItems[index];
@@ -276,12 +299,13 @@ class _ReportDetailPageState extends State<ReportDetailPage> {
     }
 
     return Container(
-      margin: const EdgeInsets.all(16),
-      padding: const EdgeInsets.all(16),
+      margin: const EdgeInsets.fromLTRB(16, 8, 16, 6),
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
       decoration: BoxDecoration(
         color: theme.colorScheme.primaryContainer.withValues(alpha: 0.4),
-        borderRadius: BorderRadius.circular(16),
-        border: Border.all(color: theme.colorScheme.primary.withValues(alpha: 0.2)),
+        borderRadius: BorderRadius.circular(12),
+        border:
+            Border.all(color: theme.colorScheme.primary.withValues(alpha: 0.2)),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -291,16 +315,19 @@ class _ReportDetailPageState extends State<ReportDetailPage> {
             children: [
               Row(
                 children: [
-                  Icon(Icons.calendar_today_rounded, size: 16, color: theme.colorScheme.primary),
-                  const SizedBox(width: 6),
+                  Icon(Icons.calendar_today_rounded,
+                      size: 14, color: theme.colorScheme.primary),
+                  const SizedBox(width: 5),
                   Text(
-                    DateFormat('EEEE, dd MMMM yyyy', 'id_ID').format(_report.createdDate),
-                    style: const TextStyle(fontSize: 13, fontWeight: FontWeight.bold),
+                    DateFormat('EEEE, dd MMMM yyyy', 'id_ID')
+                        .format(ReportTime.wibDateOnly(_report.createdDate)),
+                    style: const TextStyle(
+                        fontSize: 12, fontWeight: FontWeight.bold),
                   ),
                 ],
               ),
               Container(
-                padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 3),
                 decoration: BoxDecoration(
                   color: theme.colorScheme.primary,
                   borderRadius: BorderRadius.circular(20),
@@ -309,32 +336,38 @@ class _ReportDetailPageState extends State<ReportDetailPage> {
                   '${_report.reportItems.length} Item',
                   style: TextStyle(
                     color: theme.colorScheme.onPrimary,
-                    fontSize: 11,
+                    fontSize: 10,
                     fontWeight: FontWeight.bold,
                   ),
                 ),
               ),
             ],
           ),
-          const SizedBox(height: 6),
+          const SizedBox(height: 4),
           Row(
             children: [
-              Icon(Icons.person_rounded, size: 16, color: theme.colorScheme.onSurface.withValues(alpha: 0.7)),
-              const SizedBox(width: 6),
-              Text(
-                'PIC: $_picName',
-                style: TextStyle(
-                  fontSize: 12,
-                  color: theme.colorScheme.onSurface.withValues(alpha: 0.8),
+              Icon(Icons.person_rounded,
+                  size: 14,
+                  color: theme.colorScheme.onSurface.withValues(alpha: 0.7)),
+              const SizedBox(width: 5),
+              Expanded(
+                child: Text(
+                  'PIC: ${formatPicNames(_picName)}',
+                  style: TextStyle(
+                    fontSize: 11,
+                    color: theme.colorScheme.onSurface.withValues(alpha: 0.8),
+                  ),
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
                 ),
               ),
             ],
           ),
-          const SizedBox(height: 12),
+          const SizedBox(height: 7),
           // Mini KPI chips
           Wrap(
             spacing: 6,
-            runSpacing: 6,
+            runSpacing: 4,
             children: [
               _buildMiniChip('Done: $doneCount', Colors.green),
               _buildMiniChip('Berlanjut: $berlanjutCount', Colors.blue),
@@ -349,7 +382,7 @@ class _ReportDetailPageState extends State<ReportDetailPage> {
 
   Widget _buildMiniChip(String text, Color color) {
     return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+      padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
       decoration: BoxDecoration(
         color: color.withValues(alpha: 0.12),
         borderRadius: BorderRadius.circular(6),
@@ -357,7 +390,8 @@ class _ReportDetailPageState extends State<ReportDetailPage> {
       ),
       child: Text(
         text,
-        style: TextStyle(fontSize: 10, fontWeight: FontWeight.bold, color: color),
+        style:
+            TextStyle(fontSize: 10, fontWeight: FontWeight.bold, color: color),
       ),
     );
   }
@@ -405,7 +439,13 @@ class _ReportDetailPageState extends State<ReportDetailPage> {
     return Card(
       margin: const EdgeInsets.only(bottom: 14),
       elevation: 1,
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(12),
+        side: BorderSide(
+          color: theme.colorScheme.primary.withValues(alpha: 0.45),
+          width: 1.2,
+        ),
+      ),
       child: Padding(
         padding: const EdgeInsets.all(14),
         child: Column(
@@ -435,131 +475,179 @@ class _ReportDetailPageState extends State<ReportDetailPage> {
                 ),
                 const SizedBox(width: 10),
                 Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      if (item.location.isNotEmpty)
-                        Row(
-                          children: [
-                            Icon(Icons.location_on, size: 14, color: theme.colorScheme.primary),
-                            const SizedBox(width: 4),
-                            Expanded(
-                              child: Text(
-                                item.location,
-                                style: TextStyle(
-                                  fontWeight: FontWeight.bold,
-                                  fontSize: 13,
-                                  color: theme.colorScheme.primary,
-                                ),
-                              ),
+                  child: Padding(
+                    padding: const EdgeInsets.only(top: 3),
+                    child: Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Icon(Icons.location_on,
+                            size: 14, color: theme.colorScheme.primary),
+                        const SizedBox(width: 4),
+                        Expanded(
+                          child: Text(
+                            item.location.isEmpty
+                                ? 'Lokasi belum ditentukan'
+                                : item.location,
+                            style: TextStyle(
+                              fontWeight: FontWeight.bold,
+                              fontSize: 14,
+                              color: item.location.isEmpty
+                                  ? theme.colorScheme.onSurfaceVariant
+                                  : theme.colorScheme.primary,
                             ),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+                SizedBox(
+                  width: 32,
+                  height: 32,
+                  child: PopupMenuButton<String>(
+                    icon: const Icon(Icons.more_vert, size: 18),
+                    padding: EdgeInsets.zero,
+                    onSelected: (val) {
+                      if (val == 'edit') {
+                        _showAddItemDialog(itemToEdit: item, editIndex: index);
+                      } else if (val == 'delete') {
+                        _confirmDeleteItem(index);
+                      }
+                    },
+                    itemBuilder: (context) => [
+                      const PopupMenuItem(
+                        value: 'edit',
+                        child: Row(
+                          children: [
+                            Icon(Icons.edit_outlined, size: 18),
+                            SizedBox(width: 8),
+                            Text('Edit Item'),
                           ],
                         ),
-                      const SizedBox(height: 2),
-                      Text(
-                        item.job,
-                        style: const TextStyle(
-                          fontSize: 14,
-                          fontWeight: FontWeight.w600,
+                      ),
+                      const PopupMenuItem(
+                        value: 'delete',
+                        child: Row(
+                          children: [
+                            Icon(Icons.delete_outline,
+                                size: 18, color: Colors.red),
+                            SizedBox(width: 8),
+                            Text('Hapus', style: TextStyle(color: Colors.red)),
+                          ],
                         ),
                       ),
                     ],
                   ),
                 ),
-                // Status badge
-                Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  decoration: BoxDecoration(
-                    color: item.status.color.withValues(alpha: 0.15),
-                    borderRadius: BorderRadius.circular(6),
-                    border: Border.all(color: item.status.color.withValues(alpha: 0.5)),
-                  ),
-                  child: Text(
-                    item.status.displayName,
-                    style: TextStyle(
-                      fontSize: 11,
-                      fontWeight: FontWeight.bold,
-                      color: item.status.color,
-                    ),
-                  ),
-                ),
-                PopupMenuButton<String>(
-                  icon: const Icon(Icons.more_vert, size: 18),
-                  padding: EdgeInsets.zero,
-                  onSelected: (val) {
-                    if (val == 'edit') {
-                      _showAddItemDialog(itemToEdit: item, editIndex: index);
-                    } else if (val == 'delete') {
-                      _confirmDeleteItem(index);
-                    }
-                  },
-                  itemBuilder: (context) => [
-                    const PopupMenuItem(
-                      value: 'edit',
-                      child: Row(
-                        children: [
-                          Icon(Icons.edit_outlined, size: 18),
-                          SizedBox(width: 8),
-                          Text('Edit Item'),
-                        ],
-                      ),
-                    ),
-                    const PopupMenuItem(
-                      value: 'delete',
-                      child: Row(
-                        children: [
-                          Icon(Icons.delete_outline, size: 18, color: Colors.red),
-                          SizedBox(width: 8),
-                          Text('Hapus', style: TextStyle(color: Colors.red)),
-                        ],
-                      ),
-                    ),
-                  ],
-                ),
               ],
             ),
-
-            // Additional details if present (excluding priority)
-            if ((item.weatherCondition != null && item.weatherCondition!.isNotEmpty) ||
-                (item.equipmentUsed != null && item.equipmentUsed!.isNotEmpty)) ...[
-              const SizedBox(height: 8),
-              Wrap(
-                spacing: 6,
-                runSpacing: 4,
-                children: [
-                  if (item.weatherCondition != null && item.weatherCondition!.isNotEmpty)
-                    _buildMetaChip(Icons.wb_sunny_outlined, item.weatherCondition!),
-                  if (item.equipmentUsed != null && item.equipmentUsed!.isNotEmpty)
-                    _buildMetaChip(Icons.handyman_outlined, item.equipmentUsed!),
-                ],
-              ),
-            ],
-
-            // Notes
-            if (item.notes != null && item.notes!.isNotEmpty) ...[
-              const SizedBox(height: 8),
-              Container(
-                width: double.infinity,
-                padding: const EdgeInsets.all(8),
-                decoration: BoxDecoration(
-                  color: theme.colorScheme.surfaceContainerHighest.withValues(alpha: 0.3),
-                  borderRadius: BorderRadius.circular(6),
+            const SizedBox(height: 3),
+            Container(
+              width: double.infinity,
+              padding: const EdgeInsets.all(10),
+              decoration: BoxDecoration(
+                color:
+                    theme.colorScheme.primaryContainer.withValues(alpha: 0.12),
+                borderRadius: BorderRadius.circular(8),
+                border: Border.all(
+                  color: theme.colorScheme.primary.withValues(alpha: 0.32),
                 ),
-                child: Row(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    const Icon(Icons.note_outlined, size: 14, color: Colors.grey),
-                    const SizedBox(width: 6),
-                    Expanded(
-                      child: Text(
-                        item.notes!,
-                        style: const TextStyle(fontSize: 12),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
+                    children: [
+                      Icon(Icons.description_outlined,
+                          size: 14, color: theme.colorScheme.primary),
+                      const SizedBox(width: 5),
+                      Text(
+                        'Pekerjaan',
+                        style: TextStyle(
+                          fontSize: 11,
+                          fontWeight: FontWeight.bold,
+                          color: theme.colorScheme.primary,
+                        ),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 7),
+                  Text(
+                    item.job,
+                    style: const TextStyle(
+                      fontSize: 14,
+                      fontWeight: FontWeight.w600,
+                      height: 1.35,
+                    ),
+                  ),
+                  const SizedBox(height: 7),
+                  Container(
+                    padding:
+                        const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                    decoration: BoxDecoration(
+                      color: item.status.color.withValues(alpha: 0.15),
+                      borderRadius: BorderRadius.circular(6),
+                      border: Border.all(
+                          color: item.status.color.withValues(alpha: 0.5)),
+                    ),
+                    child: Text(
+                      item.status.displayName,
+                      style: TextStyle(
+                        fontSize: 11,
+                        fontWeight: FontWeight.bold,
+                        color: item.status.color,
+                      ),
+                    ),
+                  ),
+                  if ((item.weatherCondition != null &&
+                          item.weatherCondition!.isNotEmpty) ||
+                      (item.equipmentUsed != null &&
+                          item.equipmentUsed!.isNotEmpty)) ...[
+                    const SizedBox(height: 8),
+                    Wrap(
+                      spacing: 6,
+                      runSpacing: 4,
+                      children: [
+                        if (item.weatherCondition != null &&
+                            item.weatherCondition!.isNotEmpty)
+                          _buildMetaChip(
+                              Icons.wb_sunny_outlined, item.weatherCondition!),
+                        if (item.equipmentUsed != null &&
+                            item.equipmentUsed!.isNotEmpty)
+                          _buildMetaChip(
+                              Icons.handyman_outlined, item.equipmentUsed!),
+                      ],
+                    ),
+                  ],
+                  if (item.notes != null && item.notes!.isNotEmpty) ...[
+                    const SizedBox(height: 8),
+                    Container(
+                      width: double.infinity,
+                      padding: const EdgeInsets.all(8),
+                      decoration: BoxDecoration(
+                        color: theme.colorScheme.surfaceContainerHighest
+                            .withValues(alpha: 0.35),
+                        borderRadius: BorderRadius.circular(6),
+                      ),
+                      child: Row(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          const Icon(Icons.note_outlined,
+                              size: 14, color: Colors.grey),
+                          const SizedBox(width: 6),
+                          Expanded(
+                            child: Text(
+                              item.notes!,
+                              style: const TextStyle(fontSize: 12),
+                            ),
+                          ),
+                        ],
                       ),
                     ),
                   ],
-                ),
+                ],
               ),
-            ],
+            ),
 
             // Photo Gallery Grid
             if (item.imagePaths.isNotEmpty) ...[
@@ -594,48 +682,65 @@ class _ReportDetailPageState extends State<ReportDetailPage> {
   }
 
   Widget _buildImageGrid(List<String> imagePaths) {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Row(
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-          children: [
-            Text(
-              'Foto Dokumentasi (${imagePaths.length})',
-              style: const TextStyle(fontSize: 11, fontWeight: FontWeight.bold, color: Colors.grey),
-            ),
-            const Text(
-              'Ketuk untuk memperbesar',
-              style: TextStyle(fontSize: 10, color: Colors.grey),
-            ),
-          ],
+    final theme = Theme.of(context);
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.all(10),
+      decoration: BoxDecoration(
+        color: theme.colorScheme.secondaryContainer.withValues(alpha: 0.12),
+        borderRadius: BorderRadius.circular(8),
+        border: Border.all(
+          color: theme.colorScheme.secondary.withValues(alpha: 0.38),
         ),
-        const SizedBox(height: 6),
-        GridView.builder(
-          shrinkWrap: true,
-          physics: const NeverScrollableScrollPhysics(),
-          gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-            crossAxisCount: 3,
-            crossAxisSpacing: 6,
-            mainAxisSpacing: 6,
-            childAspectRatio: 1.1,
-          ),
-          itemCount: imagePaths.length,
-          itemBuilder: (context, index) {
-            final imagePath = imagePaths[index];
-            return GestureDetector(
-              onTap: () => _openFullScreenImage(imagePaths, index),
-              child: ClipRRect(
-                borderRadius: BorderRadius.circular(6),
-                child: AppImage(
-                  path: imagePath,
-                  fit: BoxFit.cover,
-                ),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              Row(
+                children: [
+                  Icon(Icons.photo_library_outlined,
+                      size: 14, color: theme.colorScheme.secondary),
+                  const SizedBox(width: 5),
+                  Text(
+                    'Foto Dokumentasi (${imagePaths.length})',
+                    style: TextStyle(
+                      fontSize: 11,
+                      fontWeight: FontWeight.bold,
+                      color: theme.colorScheme.secondary,
+                    ),
+                  ),
+                ],
               ),
-            );
-          },
-        ),
-      ],
+              const Text(
+                'Ketuk untuk memperbesar',
+                style: TextStyle(fontSize: 10, color: Colors.grey),
+              ),
+            ],
+          ),
+          const SizedBox(height: 6),
+          Wrap(
+            spacing: 6,
+            runSpacing: 6,
+            children: List.generate(imagePaths.length, (index) {
+              return GestureDetector(
+                onTap: () => _openFullScreenImage(imagePaths, index),
+                child: ClipRRect(
+                  borderRadius: BorderRadius.circular(6),
+                  child: AppImage(
+                    path: imagePaths[index],
+                    width: 82,
+                    height: 62,
+                    fit: BoxFit.cover,
+                  ),
+                ),
+              );
+            }),
+          ),
+        ],
+      ),
     );
   }
 
@@ -735,7 +840,9 @@ class _FullScreenImageViewerState extends State<FullScreenImageViewer> {
                     margin: const EdgeInsets.symmetric(horizontal: 3),
                     decoration: BoxDecoration(
                       shape: BoxShape.circle,
-                      color: _currentIndex == index ? Colors.white : Colors.white38,
+                      color: _currentIndex == index
+                          ? Colors.white
+                          : Colors.white38,
                     ),
                   ),
                 ),

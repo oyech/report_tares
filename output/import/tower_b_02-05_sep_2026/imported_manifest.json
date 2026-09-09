@@ -1,0 +1,268 @@
+{
+  "schema": "report_eng_import_v1",
+  "reports": [
+    {
+      "id": "272d625c-ca69-5c93-ab30-cd9f0026e055",
+      "created_date": "2026-09-02T00:00:00+07:00",
+      "area_kerja": "Tower B",
+      "pic": "Tri Sumantri | Subaidi",
+      "report_items": [
+        {
+          "id": "9acf75d5-61de-51b6-bff2-031552258ea0",
+          "date": "2026-09-02T16:17:00+07:00",
+          "location": "CTB-08A",
+          "job": "Pengecekan filter mesin cuci bocor",
+          "description": "Indikasi seal karet mesin cuci rusak. Sudah diperbaiki dan kembali normal; jika bocor kembali, arahkan membeli material filter mesin cuci baru.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-02/CTB-08A/44.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-02/CTB-08A/45.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-02/CTB-08A/46.jpeg"
+          ]
+        },
+        {
+          "id": "12292ebc-9042-5fa8-9413-5003b0fe7ae2",
+          "date": "2026-09-02T16:17:00+07:00",
+          "location": "CTB-21B",
+          "job": "Perbaikan pipa KM ART yang masih menetes",
+          "description": "Pipa sudah diperbaiki dari bawah. Jadwalkan kembali perbaikan plafon.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-02/CTB-21B/47.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-02/CTB-21B/48.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-02/CTB-21B/49.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-02/CTB-21B/50.jpeg"
+          ]
+        },
+        {
+          "id": "a4394c95-5dc6-5ebe-8d37-7ae5a084eaa4",
+          "date": "2026-09-02T16:17:00+07:00",
+          "location": "CTB-15I",
+          "job": "Pengecekan dinding gompal depan pintu",
+          "description": "Dinding gompal depan pintu sudah diperiksa dan diperbaiki.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-02/CTB-15I/51.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-02/CTB-15I/52.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-02/CTB-15I/53.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-02/CTB-15I/54.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-02/CTB-15I/55.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-02/CTB-15I/56.jpeg"
+          ]
+        }
+      ],
+      "user_id": "c24ac438-8263-4ea8-8437-b46ec0d657c1"
+    },
+    {
+      "id": "4f58947a-613f-5618-9af8-29edc46eebe9",
+      "created_date": "2026-09-03T00:00:00+07:00",
+      "area_kerja": "Tower B",
+      "pic": "Tri Sumantri | Subaidi",
+      "report_items": [
+        {
+          "id": "846020fc-be4c-51bf-a936-f9dafdb64b8c",
+          "date": "2026-09-03T16:21:00+07:00",
+          "location": "CTB-35H1",
+          "job": "Perbaikan bathtub mampet di KM utama",
+          "description": "Bathtub dibongkar; ditemukan rambut dan afur terlepas. Sudah dibersihkan, afur dipasang kembali, dan disealant ulang.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-03/CTB-35H1/57.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-03/CTB-35H1/58.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-03/CTB-35H1/59.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-03/CTB-35H1/60.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-03/CTB-35H1/61.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-03/CTB-35H1/62.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-03/CTB-35H1/63.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-03/CTB-35H1/64.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-03/CTB-35H1/65.jpeg"
+          ]
+        },
+        {
+          "id": "6c7fccb9-76a3-54c1-91d3-10dc6a59b140",
+          "date": "2026-09-03T16:21:00+07:00",
+          "location": "CTB-38J",
+          "job": "Pengecekan kebocoran aktif plafon KM living",
+          "description": "Indikasi dari selang water heater air panas yang patah. Agen dan penghuni sudah diinformasikan untuk mengganti selang.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-03/CTB-38J/66.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-03/CTB-38J/67.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-03/CTB-38J/68.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-03/CTB-38J/69.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-03/CTB-38J/70.jpeg"
+          ]
+        },
+        {
+          "id": "cf5f1d0b-4aab-5bbe-bc87-14fd1f81c22b",
+          "date": "2026-09-03T16:21:00+07:00",
+          "location": "CTB-16H",
+          "job": "Pekerjaan CTB-16H",
+          "description": "Pekerjaan dijadwalkan ulang.",
+          "status": "ProgressStatus.reschedule",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-03/CTB-16H/71.jpeg"
+          ]
+        },
+        {
+          "id": "5b0a9c6a-d8cb-5608-8fa3-933474eb5d87",
+          "date": "2026-09-03T16:24:00+07:00",
+          "location": "CTB-35I",
+          "job": "Perbaikan valve jetwasher yang menetes",
+          "description": "Indikasi dari pipa PPR. Jadwalkan perbaikan shock drat dalam pada kran suplai jetwasher.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-03/CTB-35I/72.jpeg"
+          ]
+        }
+      ],
+      "user_id": "c24ac438-8263-4ea8-8437-b46ec0d657c1"
+    },
+    {
+      "id": "b991d184-15b4-5fb1-9d42-d45d7ab7a3e8",
+      "created_date": "2026-09-04T00:00:00+07:00",
+      "area_kerja": "Tower B",
+      "pic": "Tri Sumantri | Subaidi",
+      "report_items": [
+        {
+          "id": "446b6b67-6510-5003-a5c0-cfc10c90b1a9",
+          "date": "2026-09-04T16:19:00+07:00",
+          "location": "CTB-52B",
+          "job": "Pengecekan bau pada tangki closet KM anak",
+          "description": "Area closet KM anak berbau. Jadwalkan sealant pada tombol flush agar uap tidak keluar.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-04/CTB-52B/73.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-04/CTB-52B/74.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-04/CTB-52B/75.jpeg"
+          ]
+        },
+        {
+          "id": "2ece4745-368a-5544-addb-0d9a58d4febb",
+          "date": "2026-09-04T16:21:00+07:00",
+          "location": "CTB-27G",
+          "job": "Pengecekan FD balkon mampet",
+          "description": "Indikasi dari pasir bekas proyek. Jadwalkan vakum FD balkon.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-04/CTB-27G/76.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-04/CTB-27G/77.jpeg"
+          ]
+        },
+        {
+          "id": "b0ce7a1b-59a0-514e-b419-fa73f5c2a1fc",
+          "date": "2026-09-04T16:34:00+07:00",
+          "location": "CTB-38F",
+          "job": "Perbaikan plafon bekas pipa mainline area kitchen sink dan KM ART",
+          "description": "Plafon bekas lubang kerja sudah ditutup kembali. Lanjutkan jadwal untuk perbaikan satu titik.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-04/CTB-38F/78.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-04/CTB-38F/79.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-04/CTB-38F/80.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-04/CTB-38F/81.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-04/CTB-38F/82.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-04/CTB-38F/83.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-04/CTB-38F/84.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-04/CTB-38F/85.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-04/CTB-38F/86.jpeg"
+          ]
+        }
+      ],
+      "user_id": "c24ac438-8263-4ea8-8437-b46ec0d657c1"
+    },
+    {
+      "id": "190ffe76-570d-5582-a7cb-6d6c9910a7f5",
+      "created_date": "2026-09-05T00:00:00+07:00",
+      "area_kerja": "Tower B",
+      "pic": "Tri Sumantri | Subaidi",
+      "report_items": [
+        {
+          "id": "51c6eec8-7bb5-543e-b85b-12ad56722c09",
+          "date": "2026-09-05T13:42:00+07:00",
+          "location": "CTB-38F",
+          "job": "Lanjutan penutupan plafon bekas lubang kerja dan pengecekan water heater",
+          "description": "Lanjutan penutupan plafon bekas lubang kerja, perbaikan mampet unit 39F, serta pengecekan water heater. Daya masuk tetapi tabung mati; diarahkan ke vendor Ferroli.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-05/CTB-38F/87.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-05/CTB-38F/88.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-05/CTB-38F/89.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-05/CTB-38F/90.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-05/CTB-38F/91.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-05/CTB-38F/92.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_b/2026-09-05/CTB-38F/93.jpeg"
+          ]
+        }
+      ],
+      "user_id": "c24ac438-8263-4ea8-8437-b46ec0d657c1"
+    }
+  ],
+  "extraction": {
+    "photo_count": 50,
+    "photos_by_day": {
+      "2026-09-02": [
+        "44.jpeg",
+        "45.jpeg",
+        "46.jpeg",
+        "47.jpeg",
+        "48.jpeg",
+        "49.jpeg",
+        "50.jpeg",
+        "51.jpeg",
+        "52.jpeg",
+        "53.jpeg",
+        "54.jpeg",
+        "55.jpeg",
+        "56.jpeg"
+      ],
+      "2026-09-03": [
+        "57.jpeg",
+        "58.jpeg",
+        "59.jpeg",
+        "60.jpeg",
+        "61.jpeg",
+        "62.jpeg",
+        "63.jpeg",
+        "64.jpeg",
+        "65.jpeg",
+        "66.jpeg",
+        "67.jpeg",
+        "68.jpeg",
+        "69.jpeg",
+        "70.jpeg",
+        "71.jpeg",
+        "72.jpeg"
+      ],
+      "2026-09-04": [
+        "73.jpeg",
+        "74.jpeg",
+        "75.jpeg",
+        "76.jpeg",
+        "77.jpeg",
+        "78.jpeg",
+        "79.jpeg",
+        "80.jpeg",
+        "81.jpeg",
+        "82.jpeg",
+        "83.jpeg",
+        "84.jpeg",
+        "85.jpeg",
+        "86.jpeg"
+      ],
+      "2026-09-05": [
+        "87.jpeg",
+        "88.jpeg",
+        "89.jpeg",
+        "90.jpeg",
+        "91.jpeg",
+        "92.jpeg",
+        "93.jpeg"
+      ]
+    },
+    "notes": [
+      "PDF used as primary source; footer QR images excluded.",
+      "imageFiles must be uploaded to ImageKit and replaced with returned URLs before Supabase insertion."
+    ]
+  }
+}

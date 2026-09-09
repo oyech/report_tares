@@ -1,0 +1,193 @@
+{
+  "pic": "Tubagus Erwan | Risnandar",
+  "report_items": [
+    {
+      "id": "1788835011950",
+      "job": "Perbaikan pintu akses yang tidak lock di B1",
+      "date": "2026-09-08T02:36:51.950322Z",
+      "notes": "Masalah di switch sering tidak lock, repair switch.",
+      "status": "ProgressStatus.done",
+      "category": null,
+      "location": "Tower E",
+      "priority": null,
+      "nextSteps": null,
+      "assignedTo": "Tubagus Erwan | Risnandar",
+      "imagePaths": [
+        "https://ik.imagekit.io/eo32fcphw/23dce2c6-bc6c-40b7-80cc-71237ebcafd7_scaled_1000703605_fhhem9coJ.jpg",
+        "https://ik.imagekit.io/eo32fcphw/3531c97b-dc7d-4187-9cca-1c98b08c6a94_scaled_1000703602_uzKjt4FPb.jpg",
+        "https://ik.imagekit.io/eo32fcphw/52450f49-2c0d-4098-9c1e-c36a7079c196_scaled_1000703599_0CVxoLv23.jpg",
+        "https://ik.imagekit.io/eo32fcphw/3449ac62-c3ab-4e40-8b11-bfbd9deb08ba_scaled_1000703596_0pIxk1J2y.jpg",
+        "https://ik.imagekit.io/eo32fcphw/b9cdfd91-efed-40d1-bff1-6fad354b719e_scaled_1000703671_XFWy7STYy.jpg"
+      ],
+      "resolution": null,
+      "supervisor": null,
+      "actualHours": null,
+      "description": "Perbaikan pintu akses yang tidak lock di B1",
+      "completedDate": null,
+      "equipmentUsed": null,
+      "materialsUsed": null,
+      "estimatedHours": null,
+      "weatherCondition": null,
+      "issuesEncountered": null,
+      "imageFiles": [
+        "noc_08_001.jpg",
+        "noc_08_002.jpg",
+        "noc_08_003.jpg",
+        "noc_08_004.jpg",
+        "noc_08_005.jpg"
+      ]
+    },
+    {
+      "id": "1788836241398",
+      "job": "Pemeriksaan dan Registrasi akses",
+      "date": "2026-09-08T02:57:21.398994Z",
+      "notes": "Akses teregistrasi hari ini 13608",
+      "status": "ProgressStatus.done",
+      "category": null,
+      "location": "Server room",
+      "priority": null,
+      "nextSteps": null,
+      "assignedTo": "Tubagus Erwan | Risnandar",
+      "imagePaths": [
+        "https://ik.imagekit.io/eo32fcphw/e621b868-7818-4437-ae6a-d81ba567f3cb_scaled_0d96ca0f-0f24-4442-a06b-da58e41383f65498689347248594805_CpgS2Pni1.jpg",
+        "https://ik.imagekit.io/eo32fcphw/65138729-b21b-48b3-a42a-652ef394a734_scaled_409c1712-45d0-4e54-a6c6-e35024fcfd4a2437181352147879575_nmKInDiFl.jpg",
+        "https://ik.imagekit.io/eo32fcphw/6fa33f11-aaba-4004-a509-9a31ff4f6e61_scaled_c7153a53-5636-4441-b3a8-b371d0d909d57300073465303007334_dbBH4Zpi_.jpg"
+      ],
+      "resolution": null,
+      "supervisor": null,
+      "actualHours": null,
+      "description": "Pemeriksaan dan Registrasi akses",
+      "completedDate": null,
+      "equipmentUsed": null,
+      "materialsUsed": null,
+      "estimatedHours": null,
+      "weatherCondition": null,
+      "issuesEncountered": null,
+      "imageFiles": [
+        "noc_08_006.jpg",
+        "noc_08_007.jpg",
+        "noc_08_008.jpg"
+      ]
+    },
+    {
+      "id": "693681a0-6a70-5494-b462-aab0175a70a4",
+      "date": "2026-09-08T05:00:00Z",
+      "imagePaths": [],
+      "location": "Tower A B1",
+      "job": "Pengecekan cctv mati.",
+      "description": "Pengecekan cctv mati.",
+      "notes": "setelah di cek kondisi ONT tidak dapat berkomunikasi (rusak).",
+      "status": "ProgressStatus.berlanjut",
+      "assignedTo": "Tubagus Erwan | Risnandar",
+      "imageFiles": [
+        "noc_08_009.jpg",
+        "noc_08_010.jpg",
+        "noc_08_011.jpg",
+        "noc_08_012.jpg",
+        "noc_08_013.jpg"
+      ]
+    },
+    {
+      "id": "ba52fdbb-78f6-5cdf-a3c6-82fb22b8661e",
+      "date": "2026-09-08T05:00:00Z",
+      "imagePaths": [],
+      "location": "Tower E lantai B1",
+      "job": "Complain tenan switch open door tidak berfungsi.",
+      "description": "Complain tenan switch open door tidak berfungsi.",
+      "notes": "Hasil pengecekan kondisi switch korosi, sementara ditukar dengan push button milik noc.",
+      "status": "ProgressStatus.done",
+      "assignedTo": "Tubagus Erwan | Risnandar",
+      "imageFiles": [
+        "noc_08_014.jpg",
+        "noc_08_015.jpg",
+        "noc_08_016.jpg",
+        "noc_08_017.jpg",
+        "noc_08_018.jpg"
+      ]
+    },
+    {
+      "id": "aef6e65b-3939-5b3c-b360-bf8de6a84ff9",
+      "date": "2026-09-08T05:00:00Z",
+      "imagePaths": [],
+      "location": "Tower A",
+      "job": "Complain tenan akses lost.",
+      "description": "Complain tenan akses lost.",
+      "notes": "Setelah di cek lost karen switch bypass on, matikan switch bypass dan tes fungsi akses sudah normal.",
+      "status": "ProgressStatus.done",
+      "assignedTo": "Tubagus Erwan | Risnandar",
+      "imageFiles": [
+        "noc_08_019.jpg",
+        "noc_08_020.jpg",
+        "noc_08_021.jpg",
+        "noc_08_022.jpg"
+      ]
+    },
+    {
+      "id": "a2c63fb9-4feb-5662-a2c6-b27f18cf9b9a",
+      "date": "2026-09-08T05:00:00Z",
+      "imagePaths": [],
+      "location": "UPS Elektronik",
+      "job": "Pengecekan Harian UPS",
+      "description": "Pengecekan Harian UPS",
+      "notes": "Untuk UPS C/D di off, dikarenakan Capasitor UPS lemah hasil pemeriksaan dari vendor PT. MSC. Harus segera dilakukan pergantian.",
+      "status": "ProgressStatus.berlanjut",
+      "assignedTo": "Tubagus Erwan | Risnandar",
+      "imageFiles": [
+        "noc_08_023.jpg",
+        "noc_08_024.jpg",
+        "noc_08_025.jpg",
+        "noc_08_026.jpg"
+      ]
+    },
+    {
+      "id": "416b9e97-e529-52f8-aa41-d10e2c72d6d5",
+      "date": "2026-09-08T05:00:00Z",
+      "imagePaths": [],
+      "location": "NOC",
+      "job": "Pengecekan Sound Paging, Car Call, Billing Listrik, dan Elink.",
+      "description": "Pengecekan Sound Paging, Car Call, Billing Listrik, dan Elink.",
+      "notes": "Semua equipment berjalan dengan baik.",
+      "status": "ProgressStatus.done",
+      "assignedTo": "Tubagus Erwan | Risnandar",
+      "imageFiles": [
+        "noc_08_027.jpg",
+        "noc_08_028.jpg",
+        "noc_08_029.jpg",
+        "noc_08_030.jpg",
+        "noc_08_031.jpg"
+      ]
+    },
+    {
+      "id": "a425b334-5b0b-5904-bb64-ff51dd5f18e2",
+      "date": "2026-09-08T05:00:00Z",
+      "imagePaths": [],
+      "location": "Control Room",
+      "job": "Fire Alarm",
+      "description": "Fire Alarm",
+      "notes": "Fire alarm (Fire 90, Supervissory 11, Trouble 60)",
+      "status": "ProgressStatus.done",
+      "assignedTo": "Tubagus Erwan | Risnandar",
+      "imageFiles": [
+        "noc_08_032.jpg"
+      ]
+    },
+    {
+      "id": "a40aba66-7da0-5b07-b479-ee6e461e608a",
+      "date": "2026-09-08T05:00:00Z",
+      "imagePaths": [],
+      "location": "Tower E",
+      "job": "PM Wallmount Rack Elsktronik",
+      "description": "PM Wallmount Rack Elsktronik",
+      "notes": "Lantai 18 sampai dengan lantai 26",
+      "status": "ProgressStatus.done",
+      "assignedTo": "Tubagus Erwan | Risnandar",
+      "imageFiles": [
+        "noc_08_033.jpg",
+        "noc_08_034.jpg",
+        "noc_08_035.jpg",
+        "noc_08_036.jpg",
+        "noc_08_037.jpg"
+      ]
+    }
+  ]
+}

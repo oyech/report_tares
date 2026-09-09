@@ -1,0 +1,452 @@
+{
+  "schema": "report_eng_import_v1",
+  "reports": [
+    {
+      "id": "095c2f01-1c04-567f-8345-4b7f666bb784",
+      "created_date": "2026-09-02T12:00:00+07:00",
+      "area_kerja": "Public Area MEP-HVAC",
+      "pic": "M. Nurhuda | Ikbal Heriyanto | Sarjito | Gunawan | Hendi Suhendi | Suwarno",
+      "report_items": [
+        {
+          "id": "d927088d-64c0-5496-a866-25eb1dd738f6",
+          "date": "2026-09-02T16:36:00+07:00",
+          "location": "Tower C Lt. B3",
+          "job": "Perbaikan pompa SWP 09 dan jalur pipa",
+          "description": "Perbaikan kebocoran serta relokasi jalur pipa existing SWP 09; pekerjaan dilanjutkan ke tahap koneksi.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_C_Lt_B3/mep_hvac_02_001.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_C_Lt_B3/mep_hvac_02_002.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_C_Lt_B3/mep_hvac_02_003.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_C_Lt_B3/mep_hvac_02_004.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_C_Lt_B3/mep_hvac_02_005.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_C_Lt_B3/mep_hvac_02_006.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_C_Lt_B3/mep_hvac_02_007.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_C_Lt_B3/mep_hvac_02_008.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_C_Lt_B3/mep_hvac_02_009.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_C_Lt_B3/mep_hvac_02_010.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_C_Lt_B3/mep_hvac_02_011.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_C_Lt_B3/mep_hvac_02_012.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_C_Lt_B3/mep_hvac_02_013.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_C_Lt_B3/mep_hvac_02_014.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_C_Lt_B3/mep_hvac_02_015.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_C_Lt_B3/mep_hvac_02_016.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_C_Lt_B3/mep_hvac_02_017.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_C_Lt_B3/mep_hvac_02_018.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_C_Lt_B3/mep_hvac_02_019.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_C_Lt_B3/mep_hvac_02_020.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_C_Lt_B3/mep_hvac_02_021.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_C_Lt_B3/mep_hvac_02_022.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_C_Lt_B3/mep_hvac_02_023.jpg"
+          ]
+        },
+        {
+          "id": "4e212dcf-b90f-5d90-b98b-94c11fa95db2",
+          "date": "2026-09-02T16:43:00+07:00",
+          "location": "Roof Garden dan Central Garden",
+          "job": "Perbaikan lampu cabana dan bollard jogging track",
+          "description": "Perbaikan lampu LED strip cabana roof garden lantai 3 serta perapihan tiang lampu bollard jogging track.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Roof_Garden_dan_Central_Garden/mep_hvac_02_024.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Roof_Garden_dan_Central_Garden/mep_hvac_02_025.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Roof_Garden_dan_Central_Garden/mep_hvac_02_026.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Roof_Garden_dan_Central_Garden/mep_hvac_02_027.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Roof_Garden_dan_Central_Garden/mep_hvac_02_028.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Roof_Garden_dan_Central_Garden/mep_hvac_02_029.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Roof_Garden_dan_Central_Garden/mep_hvac_02_030.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Roof_Garden_dan_Central_Garden/mep_hvac_02_031.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Roof_Garden_dan_Central_Garden/mep_hvac_02_032.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Roof_Garden_dan_Central_Garden/mep_hvac_02_033.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Roof_Garden_dan_Central_Garden/mep_hvac_02_034.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Roof_Garden_dan_Central_Garden/mep_hvac_02_035.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Roof_Garden_dan_Central_Garden/mep_hvac_02_036.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Roof_Garden_dan_Central_Garden/mep_hvac_02_037.jpg"
+          ]
+        },
+        {
+          "id": "588361e7-3192-519c-a737-7f23d4a8998a",
+          "date": "2026-09-02T16:44:00+07:00",
+          "location": "Tower A dan B",
+          "job": "Preventive panel serta perbaikan lampu koridor dan exit",
+          "description": "Pendampingan preventive panel rooftop sampai shaft lantai 26 Tower A dan supervisi lampu koridor serta exit Tower A dan B.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_A_dan_B/mep_hvac_02_038.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_A_dan_B/mep_hvac_02_039.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_A_dan_B/mep_hvac_02_040.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_A_dan_B/mep_hvac_02_041.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_A_dan_B/mep_hvac_02_042.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_A_dan_B/mep_hvac_02_043.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_A_dan_B/mep_hvac_02_044.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_A_dan_B/mep_hvac_02_045.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_A_dan_B/mep_hvac_02_046.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_A_dan_B/mep_hvac_02_047.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_A_dan_B/mep_hvac_02_048.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_A_dan_B/mep_hvac_02_049.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_A_dan_B/mep_hvac_02_050.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_A_dan_B/mep_hvac_02_051.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_A_dan_B/mep_hvac_02_052.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_A_dan_B/mep_hvac_02_053.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_A_dan_B/mep_hvac_02_054.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_A_dan_B/mep_hvac_02_055.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_A_dan_B/mep_hvac_02_056.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_A_dan_B/mep_hvac_02_057.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_A_dan_B/mep_hvac_02_058.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_A_dan_B/mep_hvac_02_059.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Tower_A_dan_B/mep_hvac_02_060.jpg"
+          ]
+        },
+        {
+          "id": "cb41ca0c-cb72-55d7-afce-50ad3e2e8f9b",
+          "date": "2026-09-02T16:45:00+07:00",
+          "location": "Seluruh Tower",
+          "job": "Pengecekan AC dan checklist suhu",
+          "description": "Pengecekan AC bocor STD 53 D, checklist suhu koridor Tower A-B lantai 3-57, lobby lift, dan AC private B1-B3. Unit kotor dan drain mampet diarahkan untuk servis vendor.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Seluruh_Tower/mep_hvac_02_061.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Seluruh_Tower/mep_hvac_02_062.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Seluruh_Tower/mep_hvac_02_063.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Seluruh_Tower/mep_hvac_02_064.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Seluruh_Tower/mep_hvac_02_065.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Seluruh_Tower/mep_hvac_02_066.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Seluruh_Tower/mep_hvac_02_067.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Seluruh_Tower/mep_hvac_02_068.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Seluruh_Tower/mep_hvac_02_069.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Seluruh_Tower/mep_hvac_02_070.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Seluruh_Tower/mep_hvac_02_071.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Seluruh_Tower/mep_hvac_02_072.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-02/Seluruh_Tower/mep_hvac_02_073.jpg"
+          ]
+        }
+      ],
+      "user_id": "badd7638-2e39-4291-961c-9557d7f210d1"
+    },
+    {
+      "id": "23077e08-4d74-5159-82e4-7cb7594dfad1",
+      "created_date": "2026-09-03T12:00:00+07:00",
+      "area_kerja": "Public Area MEP-HVAC",
+      "pic": "M. Nurhuda | Ikbal Heriyanto | Sarjito | Gunawan | Hendi Suhendi | Suwarno",
+      "report_items": [
+        {
+          "id": "f6b394df-3bf7-5d58-bcb8-aac4f92d296b",
+          "date": "2026-09-03T16:26:00+07:00",
+          "location": "Tower A",
+          "job": "Perbaikan booster pump nomor 1",
+          "description": "Bearing dan mechanical seal diganti serta karet dudukan pompa ditambah untuk mengurangi getaran.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A/mep_hvac_03_001.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A/mep_hvac_03_002.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A/mep_hvac_03_003.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A/mep_hvac_03_004.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A/mep_hvac_03_005.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A/mep_hvac_03_006.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A/mep_hvac_03_007.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A/mep_hvac_03_008.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A/mep_hvac_03_009.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A/mep_hvac_03_010.jpg"
+          ]
+        },
+        {
+          "id": "43581555-67aa-58de-b5db-e1226168c9f8",
+          "date": "2026-09-03T16:28:00+07:00",
+          "location": "Tower A Lt. 55 dan 5",
+          "job": "Perbaikan trash chute",
+          "description": "Handel yang lepas dilas kembali dan housing dibersihkan.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A_Lt_55_dan_5/mep_hvac_03_011.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A_Lt_55_dan_5/mep_hvac_03_012.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A_Lt_55_dan_5/mep_hvac_03_013.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A_Lt_55_dan_5/mep_hvac_03_014.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A_Lt_55_dan_5/mep_hvac_03_015.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A_Lt_55_dan_5/mep_hvac_03_016.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A_Lt_55_dan_5/mep_hvac_03_017.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A_Lt_55_dan_5/mep_hvac_03_018.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A_Lt_55_dan_5/mep_hvac_03_019.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A_Lt_55_dan_5/mep_hvac_03_020.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A_Lt_55_dan_5/mep_hvac_03_021.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A_Lt_55_dan_5/mep_hvac_03_022.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A_Lt_55_dan_5/mep_hvac_03_023.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A_Lt_55_dan_5/mep_hvac_03_024.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Tower_A_Lt_55_dan_5/mep_hvac_03_025.jpg"
+          ]
+        },
+        {
+          "id": "107e2df8-2ff0-580b-9e5c-06ffa5ecc547",
+          "date": "2026-09-03T16:39:00+07:00",
+          "location": "Taman Tower C, Roof Garden, dan Kidspool",
+          "job": "Perbaikan pintu dan penerangan area publik",
+          "description": "Perbaikan engsel pintu stainless arah taman Tower C, penggantian LED strip cabana, serta perapihan kabel lampu underwater kidspool.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Taman_Tower_C_Roof_Garden_dan_Kidspool/mep_hvac_03_026.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Taman_Tower_C_Roof_Garden_dan_Kidspool/mep_hvac_03_027.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Taman_Tower_C_Roof_Garden_dan_Kidspool/mep_hvac_03_028.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Taman_Tower_C_Roof_Garden_dan_Kidspool/mep_hvac_03_029.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Taman_Tower_C_Roof_Garden_dan_Kidspool/mep_hvac_03_030.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Taman_Tower_C_Roof_Garden_dan_Kidspool/mep_hvac_03_031.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Taman_Tower_C_Roof_Garden_dan_Kidspool/mep_hvac_03_032.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Taman_Tower_C_Roof_Garden_dan_Kidspool/mep_hvac_03_033.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Taman_Tower_C_Roof_Garden_dan_Kidspool/mep_hvac_03_034.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Taman_Tower_C_Roof_Garden_dan_Kidspool/mep_hvac_03_035.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Taman_Tower_C_Roof_Garden_dan_Kidspool/mep_hvac_03_036.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Taman_Tower_C_Roof_Garden_dan_Kidspool/mep_hvac_03_037.jpg"
+          ]
+        },
+        {
+          "id": "e10034a9-f0d1-50d1-b16f-926c89c08eac",
+          "date": "2026-09-03T16:41:00+07:00",
+          "location": "B3 Seluruh Tower dan Tower B",
+          "job": "Supervisi lampu exit dan preventive panel",
+          "description": "Supervisi take out lampu exit seluruh tower area B3 dan pendampingan preventive panel refuge-shaft B3 Tower B.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_038.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_039.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_040.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_041.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_042.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_043.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_044.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_045.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_046.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_047.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_048.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_049.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_050.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_051.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_052.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_053.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_054.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_055.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_056.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_057.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_058.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_059.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_060.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_061.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_062.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_063.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_03_064.jpg"
+          ]
+        },
+        {
+          "id": "4d2e0256-9fa3-572a-8bd6-b0e7e85f233f",
+          "date": "2026-09-03T16:42:00+07:00",
+          "location": "Seluruh Tower",
+          "job": "Pengecekan AC bocor",
+          "description": "Pengecekan unit CTB 35 E dan CTB 11 B. Unit CTB 35 E diarahkan untuk servis vendor; CTB 11 B sudah tidak bocor setelah servis.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Seluruh_Tower/mep_hvac_03_065.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Seluruh_Tower/mep_hvac_03_066.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Seluruh_Tower/mep_hvac_03_067.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Seluruh_Tower/mep_hvac_03_068.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Seluruh_Tower/mep_hvac_03_069.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Seluruh_Tower/mep_hvac_03_070.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Seluruh_Tower/mep_hvac_03_071.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Seluruh_Tower/mep_hvac_03_072.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-03/Seluruh_Tower/mep_hvac_03_073.jpg"
+          ]
+        }
+      ],
+      "user_id": "badd7638-2e39-4291-961c-9557d7f210d1"
+    },
+    {
+      "id": "ea101b59-4eaf-59bb-9ff9-ea2fa917a643",
+      "created_date": "2026-09-04T12:00:00+07:00",
+      "area_kerja": "Public Area MEP-HVAC",
+      "pic": "M. Nurhuda | Ikbal Heriyanto | Sarjito | Gunawan | Hendi Suhendi | Suwarno",
+      "report_items": [
+        {
+          "id": "6098356e-cb5a-5534-be1a-d50771634e1a",
+          "date": "2026-09-04T16:42:00+07:00",
+          "location": "Booster Pump",
+          "job": "Perbaikan motor booster pump nomor 1",
+          "description": "Bearing 6307 dan 6206 diganti; ampere normal dan pompa kembali bekerja otomatis.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Booster_Pump/mep_hvac_04_001.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Booster_Pump/mep_hvac_04_002.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Booster_Pump/mep_hvac_04_003.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Booster_Pump/mep_hvac_04_004.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Booster_Pump/mep_hvac_04_005.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Booster_Pump/mep_hvac_04_006.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Booster_Pump/mep_hvac_04_007.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Booster_Pump/mep_hvac_04_008.jpg"
+          ]
+        },
+        {
+          "id": "3d941855-4cfa-52d5-a9be-62b1fa5b815e",
+          "date": "2026-09-04T16:44:00+07:00",
+          "location": "Jogging Track Waterfall",
+          "job": "Perbaikan lampu LED strip",
+          "description": "Perbaikan lampu LED strip jogging track waterfall.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Jogging_Track_Waterfall/mep_hvac_04_009.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Jogging_Track_Waterfall/mep_hvac_04_010.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Jogging_Track_Waterfall/mep_hvac_04_011.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Jogging_Track_Waterfall/mep_hvac_04_012.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Jogging_Track_Waterfall/mep_hvac_04_013.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Jogging_Track_Waterfall/mep_hvac_04_014.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Jogging_Track_Waterfall/mep_hvac_04_015.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Jogging_Track_Waterfall/mep_hvac_04_016.jpg"
+          ]
+        },
+        {
+          "id": "0a8b6120-c5cf-50c5-9633-957125a37f7c",
+          "date": "2026-09-04T16:45:00+07:00",
+          "location": "B3 Seluruh Tower dan Tower B",
+          "job": "Supervisi lampu exit dan preventive panel",
+          "description": "Supervisi reposisi lampu exit seluruh tower area B3 dan pendampingan preventive panel rooftop sampai shaft lantai 26 Tower B.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_04_017.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_04_018.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_04_019.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_04_020.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_04_021.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_04_022.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_04_023.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_04_024.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_04_025.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_04_026.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_04_027.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_04_028.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_04_029.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_04_030.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_04_031.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/B3_Seluruh_Tower_dan_Tower_B/mep_hvac_04_032.jpg"
+          ]
+        },
+        {
+          "id": "1b7fae5f-c60d-5067-905d-30c45ea078ea",
+          "date": "2026-09-04T16:46:00+07:00",
+          "location": "Seluruh Tower",
+          "job": "Pengecekan AC dan checklist suhu",
+          "description": "Pengecekan AC berbau unit STF 36 T serta checklist suhu lobby utama, lobby lift, dan AC private B1-B3 seluruh tower. Unit kotor diarahkan untuk servis vendor.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Seluruh_Tower/mep_hvac_04_033.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Seluruh_Tower/mep_hvac_04_034.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Seluruh_Tower/mep_hvac_04_035.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Seluruh_Tower/mep_hvac_04_036.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Seluruh_Tower/mep_hvac_04_037.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Seluruh_Tower/mep_hvac_04_038.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Seluruh_Tower/mep_hvac_04_039.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Seluruh_Tower/mep_hvac_04_040.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Seluruh_Tower/mep_hvac_04_041.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Seluruh_Tower/mep_hvac_04_042.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Seluruh_Tower/mep_hvac_04_043.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Seluruh_Tower/mep_hvac_04_044.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Seluruh_Tower/mep_hvac_04_045.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-04/Seluruh_Tower/mep_hvac_04_046.jpg"
+          ]
+        }
+      ],
+      "user_id": "badd7638-2e39-4291-961c-9557d7f210d1"
+    },
+    {
+      "id": "702ac8a7-cfae-5f23-a47d-9a1317958b06",
+      "created_date": "2026-09-05T12:00:00+07:00",
+      "area_kerja": "Public Area MEP-HVAC",
+      "pic": "M. Nurhuda | Ikbal Heriyanto | Sarjito | Gunawan | Hendi Suhendi | Suwarno",
+      "report_items": [
+        {
+          "id": "979ec4e7-1e4f-509b-937c-ad0f64dbfe92",
+          "date": "2026-09-05T13:32:00+07:00",
+          "location": "Seluruh Area",
+          "job": "Pengecekan AC dan checklist suhu",
+          "description": "Pengecekan AC tidak dingin STC 09 I dan CTA 23 K serta checklist suhu AC seluruh area. Unit terkait diarahkan untuk servis vendor.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Seluruh_Area/mep_hvac_05_001.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Seluruh_Area/mep_hvac_05_002.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Seluruh_Area/mep_hvac_05_003.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Seluruh_Area/mep_hvac_05_004.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Seluruh_Area/mep_hvac_05_005.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Seluruh_Area/mep_hvac_05_006.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Seluruh_Area/mep_hvac_05_007.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Seluruh_Area/mep_hvac_05_008.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Seluruh_Area/mep_hvac_05_009.jpg"
+          ]
+        },
+        {
+          "id": "d830a063-9c1d-5d5c-bb46-e688d5699a96",
+          "date": "2026-09-05T13:32:00+07:00",
+          "location": "Tower B, C, dan E",
+          "job": "Supervisi lampu koridor dan preventive panel",
+          "description": "Supervisi pengecekan dan perbaikan lampu koridor Tower B, C, dan E serta pendampingan preventive panel refuge-shaft B3 Tower C.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Tower_B_C_dan_E/mep_hvac_05_010.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Tower_B_C_dan_E/mep_hvac_05_011.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Tower_B_C_dan_E/mep_hvac_05_012.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Tower_B_C_dan_E/mep_hvac_05_013.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Tower_B_C_dan_E/mep_hvac_05_014.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Tower_B_C_dan_E/mep_hvac_05_015.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Tower_B_C_dan_E/mep_hvac_05_016.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Tower_B_C_dan_E/mep_hvac_05_017.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Tower_B_C_dan_E/mep_hvac_05_018.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Tower_B_C_dan_E/mep_hvac_05_019.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Tower_B_C_dan_E/mep_hvac_05_020.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Tower_B_C_dan_E/mep_hvac_05_021.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Tower_B_C_dan_E/mep_hvac_05_022.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Tower_B_C_dan_E/mep_hvac_05_023.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Tower_B_C_dan_E/mep_hvac_05_024.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Tower_B_C_dan_E/mep_hvac_05_025.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Tower_B_C_dan_E/mep_hvac_05_026.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Tower_B_C_dan_E/mep_hvac_05_027.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/Tower_B_C_dan_E/mep_hvac_05_028.jpg"
+          ]
+        },
+        {
+          "id": "f47b803f-c973-5299-a372-c66bc0c89018",
+          "date": "2026-09-05T13:32:00+07:00",
+          "location": "STP 1",
+          "job": "Pengecekan pompa siram taman",
+          "description": "Pengecekan pompa siram taman STP 1 menemukan impeller patah dan memerlukan tindak lanjut.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/STP_1/mep_hvac_05_029.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/STP_1/mep_hvac_05_030.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/STP_1/mep_hvac_05_031.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/STP_1/mep_hvac_05_032.jpg"
+          ]
+        },
+        {
+          "id": "72fff30f-1684-55d6-a6fd-c054e033436d",
+          "date": "2026-09-05T13:33:00+07:00",
+          "location": "TPS B1",
+          "job": "Pemasangan head sprinkler",
+          "description": "Pemasangan tiga head sprinkler TPS B1 selesai; valve BCP dinormalkan dan jaringan kembali terisi air pada tekanan 5 bar.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/TPS_B1/mep_hvac_05_033.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/TPS_B1/mep_hvac_05_034.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/TPS_B1/mep_hvac_05_035.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/TPS_B1/mep_hvac_05_036.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/TPS_B1/mep_hvac_05_037.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/TPS_B1/mep_hvac_05_038.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/TPS_B1/mep_hvac_05_039.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/TPS_B1/mep_hvac_05_040.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/TPS_B1/mep_hvac_05_041.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/TPS_B1/mep_hvac_05_042.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/TPS_B1/mep_hvac_05_043.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/TPS_B1/mep_hvac_05_044.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/TPS_B1/mep_hvac_05_045.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/TPS_B1/mep_hvac_05_046.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/TPS_B1/mep_hvac_05_047.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/TPS_B1/mep_hvac_05_048.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_mep_hvac/2026-09-05/TPS_B1/mep_hvac_05_049.jpg"
+          ]
+        }
+      ],
+      "user_id": "badd7638-2e39-4291-961c-9557d7f210d1"
+    }
+  ]
+}

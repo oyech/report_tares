@@ -1,0 +1,272 @@
+{
+  "schema": "report_eng_import_v1",
+  "reports": [
+    {
+      "id": "c9a4a26c-1837-5e7b-b32a-4ace0b701ddf",
+      "created_date": "2026-09-02T12:00:00+07:00",
+      "area_kerja": "Tower E",
+      "pic": "Demas Maulana | Dede Nurwandi",
+      "report_items": [
+        {
+          "id": "b29674fd-4eb6-54f0-a94f-f33bb7d69504",
+          "date": "2026-09-02T16:38:00+07:00",
+          "location": "STE-12D",
+          "job": "Perbaikan plafon dan dinding bekas rembesan",
+          "description": "Perbaikan plafon dan dinding bekas rembesan telah dikerjakan.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-02/STE-12D/66.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-02/STE-12D/67.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-02/STE-12D/68.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-02/STE-12D/69.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-02/STE-12D/70.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-02/STE-12D/71.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-02/STE-12D/72.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-02/STE-12D/73.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-02/STE-12D/74.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-02/STE-12D/75.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-02/STE-12D/76.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-02/STE-12D/77.jpeg"
+          ]
+        },
+        {
+          "id": "f32c9167-cbae-5772-92c1-f7536a7e27f4",
+          "date": "2026-09-02T16:38:00+07:00",
+          "location": "STE-07T",
+          "job": "Pengecekan plafon bekas flek dan cooker hood",
+          "description": "Flek plafon terindikasi dari AC; dinamo cooker hood terindikasi sudah lemah dan memerlukan tindak lanjut.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-02/STE-07T/78.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-02/STE-07T/79.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-02/STE-07T/80.jpeg"
+          ]
+        }
+      ],
+      "user_id": "15d2ec06-e143-4bf7-8e0c-ed43c8bc1811"
+    },
+    {
+      "id": "f3b647c6-edab-51ea-9b0a-12f7984b4a0d",
+      "created_date": "2026-09-03T12:00:00+07:00",
+      "area_kerja": "Tower E",
+      "pic": "Demas Maulana | Dede Nurwandi",
+      "report_items": [
+        {
+          "id": "917077aa-993b-5083-88db-1df152fb0928",
+          "date": "2026-09-03T16:20:00+07:00",
+          "location": "STE-08C",
+          "job": "Pengecekan indikasi kebocoran",
+          "description": "Kondisi kering dan tidak ditemukan kebocoran.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-03/STE-08C/81.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-03/STE-08C/82.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-03/STE-08C/83.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-03/STE-08C/84.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-03/STE-08C/85.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-03/STE-08C/86.jpeg"
+          ]
+        },
+        {
+          "id": "d002a23f-fe0f-543a-9b4f-d3fa8dfd6c0f",
+          "date": "2026-09-03T16:20:00+07:00",
+          "location": "STE-28F",
+          "job": "Perbaikan closet bocor dan dinding",
+          "description": "Perbaikan closet bocor dan dinding telah dikerjakan.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-03/STE-28F/87.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-03/STE-28F/88.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-03/STE-28F/89.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-03/STE-28F/90.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-03/STE-28F/91.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-03/STE-28F/92.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-03/STE-28F/93.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-03/STE-28F/94.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-03/STE-28F/95.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-03/STE-28F/96.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-03/STE-28F/97.jpeg"
+          ]
+        }
+      ],
+      "user_id": "15d2ec06-e143-4bf7-8e0c-ed43c8bc1811"
+    },
+    {
+      "id": "fdf8140f-64e9-5905-92b3-558cb2bfc5d7",
+      "created_date": "2026-09-04T12:00:00+07:00",
+      "area_kerja": "Tower E",
+      "pic": "Demas Maulana | Dede Nurwandi",
+      "report_items": [
+        {
+          "id": "9b41bb8a-69e6-5fda-8e62-1a996b83233d",
+          "date": "2026-09-04T16:44:00+07:00",
+          "location": "STE-19K",
+          "job": "Perbaikan dinding koridor",
+          "description": "Perbaikan dinding koridor telah dikerjakan.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-04/STE-19K/98.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-04/STE-19K/99.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-04/STE-19K/100.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-04/STE-19K/101.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-04/STE-19K/102.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-04/STE-19K/103.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-04/STE-19K/104.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-04/STE-19K/105.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-04/STE-19K/106.jpeg"
+          ]
+        },
+        {
+          "id": "34813faa-f0e8-56b5-8e66-b11431c37be8",
+          "date": "2026-09-04T16:45:00+07:00",
+          "location": "STE-19N",
+          "job": "Perbaikan closet, grouting FD shower, nat shower, dan sealant afur wastafel",
+          "description": "Seluruh pekerjaan perbaikan telah dikerjakan.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-04/STE-19N/107.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-04/STE-19N/108.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-04/STE-19N/109.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-04/STE-19N/110.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-04/STE-19N/111.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-04/STE-19N/112.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-04/STE-19N/113.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-04/STE-19N/114.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-04/STE-19N/115.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-04/STE-19N/116.jpeg"
+          ]
+        },
+        {
+          "id": "f7317e25-0c26-5971-b1a7-0387712f230e",
+          "date": "2026-09-04T16:46:00+07:00",
+          "location": "STE-08M",
+          "job": "Pengecekan pintu utama dan dinding retak koridor",
+          "description": "Ditemukan kondisi pada pintu utama dan retak dinding koridor yang memerlukan tindak lanjut.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-04/STE-08M/117.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-04/STE-08M/118.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-04/STE-08M/119.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-04/STE-08M/120.jpeg"
+          ]
+        }
+      ],
+      "user_id": "15d2ec06-e143-4bf7-8e0c-ed43c8bc1811"
+    },
+    {
+      "id": "e55f4284-3b40-5cd9-9028-9492c094f63c",
+      "created_date": "2026-09-05T12:00:00+07:00",
+      "area_kerja": "Tower E",
+      "pic": "Demas Maulana | Dede Nurwandi",
+      "report_items": [
+        {
+          "id": "80279481-6254-52ec-b69e-dbebadbf7179",
+          "date": "2026-09-05T13:24:00+07:00",
+          "location": "STE-23F",
+          "job": "Pengecekan indikasi kebocoran area wastafel dan shower",
+          "description": "Indikasi dari sealant afur wastafel bocor dan nat shower berlubang; plafon kering dan shaft aman.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-05/STE-23F/121.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-05/STE-23F/122.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-05/STE-23F/123.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-05/STE-23F/124.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-05/STE-23F/125.jpeg"
+          ]
+        },
+        {
+          "id": "b4e4d5dc-e6b6-536c-b59d-2dee087e11ff",
+          "date": "2026-09-05T13:24:00+07:00",
+          "location": "STE-32E",
+          "job": "Pengecekan plafon flek dan exhaust mati",
+          "description": "Plafon bekas bocor sudah kering; jadwalkan pengecekan unit atas. Tenant meminta penggantian exhaust mati karena dampak kebocoran.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-05/STE-32E/126.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_e/2026-09-05/STE-32E/127.jpeg"
+          ]
+        }
+      ],
+      "user_id": "15d2ec06-e143-4bf7-8e0c-ed43c8bc1811"
+    }
+  ],
+  "extraction": {
+    "photo_count": 62,
+    "photos_by_day": {
+      "2026-09-02": [
+        "66.jpeg",
+        "67.jpeg",
+        "68.jpeg",
+        "69.jpeg",
+        "70.jpeg",
+        "71.jpeg",
+        "72.jpeg",
+        "73.jpeg",
+        "74.jpeg",
+        "75.jpeg",
+        "76.jpeg",
+        "77.jpeg",
+        "78.jpeg",
+        "79.jpeg",
+        "80.jpeg"
+      ],
+      "2026-09-03": [
+        "81.jpeg",
+        "82.jpeg",
+        "83.jpeg",
+        "84.jpeg",
+        "85.jpeg",
+        "86.jpeg",
+        "87.jpeg",
+        "88.jpeg",
+        "89.jpeg",
+        "90.jpeg",
+        "91.jpeg",
+        "92.jpeg",
+        "93.jpeg",
+        "94.jpeg",
+        "95.jpeg",
+        "96.jpeg",
+        "97.jpeg"
+      ],
+      "2026-09-04": [
+        "98.jpeg",
+        "99.jpeg",
+        "100.jpeg",
+        "101.jpeg",
+        "102.jpeg",
+        "103.jpeg",
+        "104.jpeg",
+        "105.jpeg",
+        "106.jpeg",
+        "107.jpeg",
+        "108.jpeg",
+        "109.jpeg",
+        "110.jpeg",
+        "111.jpeg",
+        "112.jpeg",
+        "113.jpeg",
+        "114.jpeg",
+        "115.jpeg",
+        "116.jpeg",
+        "117.jpeg",
+        "118.jpeg",
+        "119.jpeg",
+        "120.jpeg"
+      ],
+      "2026-09-05": [
+        "121.jpeg",
+        "122.jpeg",
+        "123.jpeg",
+        "124.jpeg",
+        "125.jpeg",
+        "126.jpeg",
+        "127.jpeg"
+      ]
+    },
+    "notes": [
+      "PDF used as primary source; footer QR images excluded.",
+      "Report dates normalized to noon WIB."
+    ]
+  }
+}

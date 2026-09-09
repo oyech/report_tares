@@ -1,0 +1,572 @@
+{
+  "schema": "report_eng_import_v1",
+  "reports": [
+    {
+      "id": "77c0ff8f-c5b3-5be6-a87c-576d7345d9f7",
+      "created_date": "2026-09-02T12:00:00+07:00",
+      "area_kerja": "Elektronik (NOC)",
+      "pic": "Tubagus Erwan | Risnandar",
+      "report_items": [
+        {
+          "id": "76008889-89dd-5dd9-957e-c3935f34caad",
+          "date": "2026-09-02T09:50:00+07:00",
+          "location": "A3",
+          "job": "Perbaikan akses A3 kehilangan daya",
+          "description": "Kabel power MCB, kabel modul, dan kabel komunikasi diperbaiki. Akses kembali normal dan fungsi sudah diuji.",
+          "imageFiles": [
+            "Tama_Elektron_260902095007.jpeg",
+            "Tama_Elektron_260902095007_1.jpeg",
+            "Tama_Elektron_260902095007_2.jpeg",
+            "Tama_Elektron_260902095007_3.jpeg",
+            "Tama_Elektron_260902112250.jpeg",
+            "Tama_Elektron_260902112250_1.jpeg",
+            "Tama_Elektron_260902112605.jpeg",
+            "Tama_Elektron_260902013243.jpeg",
+            "Tama_Elektron_260902030419.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "35b9ac92-3c44-5e6b-9bb0-7d441bd7b1fe",
+          "date": "2026-09-02T11:24:00+07:00",
+          "location": "Tower E B3",
+          "job": "Pengecekan ONT B3 error",
+          "description": "ONT B3 mengalami error dan memerlukan tindak lanjut.",
+          "imageFiles": [
+            "Tama_Elektron_260902112414.jpeg",
+            "Tama_Elektron_260902112414_1.jpeg",
+            "Tama_Elektron_260902112414_2.jpeg"
+          ],
+          "status": "berlanjut"
+        },
+        {
+          "id": "02826cd6-c627-5da4-9c38-5108a060acae",
+          "date": "2026-09-02T11:26:00+07:00",
+          "location": "B1 CH",
+          "job": "Preventive maintenance wall mount rack switch hub",
+          "description": "Pemeriksaan dan perawatan rutin selesai dilakukan.",
+          "imageFiles": [
+            "Tama_Elektron_260902112613.jpeg",
+            "Tama_Elektron_260902112614.jpeg",
+            "Tama_Elektron_260902112614_1.jpeg",
+            "Tama_Elektron_260902112614_2.jpeg",
+            "Tama_Elektron_260902112614_3.jpeg",
+            "Tama_Elektron_260902112614_4.jpeg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "f2541c82-cd5e-5d08-9307-7c1bf3a499dd",
+          "date": "2026-09-02T16:19:00+07:00",
+          "location": "Tower C",
+          "job": "Perbaikan joystick",
+          "description": "Port POE rusak; setelah memakai adaptor sebagai sumber daya, joystick kembali normal.",
+          "imageFiles": [
+            "Tama_Elektron_260902041946.jpeg",
+            "Tama_Elektron_260902041946_1.jpeg",
+            "Tama_Elektron_260902041947.jpeg",
+            "Tama_Elektron_260902041947_1.jpeg",
+            "Tama_Elektron_260902041947_2.jpeg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "86a5e904-cd7d-5f0a-9ecf-cbc0d5146477",
+          "date": "2026-09-02T15:24:00+07:00",
+          "location": "Sistem Akses",
+          "job": "Registrasi akses 13599",
+          "description": "Akses berhasil diregistrasi.",
+          "imageFiles": [
+            "Tama_Elektron_260902032440.jpg",
+            "Tama_Elektron_260902042039.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "c490ade3-0107-5389-be70-fc65fc4f3391",
+          "date": "2026-09-02T16:35:00+07:00",
+          "location": "UPS Elektronik",
+          "job": "Pengecekan rutin harian UPS",
+          "description": "UPS A/B, E/F, dan Podium normal. UPS C/D off karena kapasitor lemah.",
+          "imageFiles": [
+            "Tama_Elektron_260902043533.jpeg",
+            "Tama_Elektron_260902043533_1.jpeg",
+            "Tama_Elektron_260902043533_2.jpeg",
+            "Tama_Elektron_260902043533_3.jpeg"
+          ],
+          "status": "berlanjut"
+        },
+        {
+          "id": "c70d4228-6241-5b85-9fce-e08a5b500f71",
+          "date": "2026-09-02T16:35:00+07:00",
+          "location": "NOC",
+          "job": "Pengecekan Sound Paging, Car Call, Billing Listrik, dan Elink",
+          "description": "Pengecekan rutin harian selesai.",
+          "imageFiles": [
+            "Tama_Elektron_260902043534.jpeg",
+            "Tama_Elektron_260902043534_1.jpeg",
+            "Tama_Elektron_260902043534_2.jpeg",
+            "Tama_Elektron_260902043534_3.jpeg",
+            "Tama_Elektron_260902043534_4.jpeg",
+            "Tama_Elektron_260902043534_5.jpeg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "cd2b7902-b686-5f6a-9ff4-03f0a5e80967",
+          "date": "2026-09-02T16:35:00+07:00",
+          "location": "Fire Alarm",
+          "job": "Pengecekan fire alarm",
+          "description": "Terpantau Fire 52, Supervisory 12, dan Trouble 72; perlu tindak lanjut.",
+          "imageFiles": [
+            "Tama_Elektron_260902043534_6.jpeg"
+          ],
+          "status": "berlanjut"
+        },
+        {
+          "id": "62c70321-d722-568a-ae6f-e119e8ba4290",
+          "date": "2026-09-02T16:35:00+07:00",
+          "location": "FCU CH & Exhaust Parkir",
+          "job": "Pengecekan jadwal on/off",
+          "description": "Pengecekan rutin jadwal on/off selesai.",
+          "imageFiles": [
+            "Tama_Elektron_260902043535.jpeg"
+          ],
+          "status": "done"
+        }
+      ],
+      "source_pdf": "Elektronik 020926.pdf"
+    },
+    {
+      "id": "d5551ead-ad54-5b45-b6d3-64ad52db301b",
+      "created_date": "2026-09-03T12:00:00+07:00",
+      "area_kerja": "Elektronik (NOC)",
+      "pic": "Tubagus Erwan | Risnandar",
+      "report_items": [
+        {
+          "id": "e3d451dc-b52b-54d5-ad90-97886ddc7203",
+          "date": "2026-09-03T16:33:00+07:00",
+          "location": "Tower A B2-B3",
+          "job": "Perbaikan M-lock akses kendur",
+          "description": "M-lock dikencangkan dan pekerjaan selesai.",
+          "imageFiles": [
+            "Towe_MlockAks_260903043311.jpeg",
+            "Towe_MlockAks_260903043312.jpeg",
+            "Towe_MlockAks_260903043312_1.jpeg",
+            "Towe_MlockAks_260903043312_2.jpeg",
+            "Towe_MlockAks_260903043312_3.jpeg",
+            "Towe_MlockAks_260903043312_4.jpeg",
+            "Towe_MlockAks_260903043312_5.jpeg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "4c47fb67-2800-5c95-98a5-4ec763291caf",
+          "date": "2026-09-03T16:36:00+07:00",
+          "location": "Lift A3",
+          "job": "Penggantian PSU akses",
+          "description": "PSU akses lift A3 selesai diganti.",
+          "imageFiles": [
+            "Towe_MlockAks_260903043635_1.jpeg",
+            "Towe_MlockAks_260903043635_2.jpeg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "a8328d93-d608-5f2c-bfbd-acb852ecfb5d",
+          "date": "2026-09-03T16:42:00+07:00",
+          "location": "Tower E",
+          "job": "Preventive maintenance rack switch hub CCTV dan video phone",
+          "description": "Perawatan rutin selesai dilakukan.",
+          "imageFiles": [
+            "Towe_MlockAks_260903044212.jpeg",
+            "Towe_MlockAks_260903044212_1.jpeg",
+            "Towe_MlockAks_260903044212_2.jpeg",
+            "Towe_MlockAks_260903044212_3.jpeg",
+            "Towe_MlockAks_260903044408.jpg",
+            "Towe_MlockAks_260903044422.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "89bda6e4-ad17-52fb-bb8f-2733ecd9753a",
+          "date": "2026-09-03T16:44:00+07:00",
+          "location": "NOC",
+          "job": "Pengecekan Sound Paging, Car Call, Billing Listrik, dan Elink",
+          "description": "Pengecekan rutin harian selesai.",
+          "imageFiles": [
+            "Towe_MlockAks_260903044448.jpg",
+            "Towe_MlockAks_260903044500.jpg",
+            "Towe_MlockAks_260903044524.jpg",
+            "Towe_MlockAks_260903044553.jpg",
+            "Towe_MlockAks_260903044609.jpg",
+            "Towe_MlockAks_260903044726.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "b03a8955-9444-5a74-a193-4fbf68ac047b",
+          "date": "2026-09-03T16:51:00+07:00",
+          "location": "UPS Elektronik",
+          "job": "Pengecekan rutin harian UPS",
+          "description": "UPS A/B, E/F, dan Podium normal. UPS C/D off karena kapasitor lemah.",
+          "imageFiles": [
+            "Towe_MlockAks_260903045125.jpg",
+            "Towe_MlockAks_260903045142.jpg",
+            "Towe_MlockAks_260903045156.jpg",
+            "Towe_MlockAks_260903045206.jpg"
+          ],
+          "status": "berlanjut"
+        }
+      ],
+      "source_pdf": "Elektronik 030926.pdf"
+    },
+    {
+      "id": "722aad50-b237-5e7a-9cc8-8a62f1c228c7",
+      "created_date": "2026-09-04T12:00:00+07:00",
+      "area_kerja": "Elektronik (NOC)",
+      "pic": "Tubagus Erwan | Risnandar",
+      "report_items": [
+        {
+          "id": "83cb4661-4181-54ee-9d64-df304ea292f4",
+          "date": "2026-09-04T10:22:00+07:00",
+          "location": "Tower C lantai 32-33",
+          "job": "Pengecekan CCTV mati di semua lantai",
+          "description": "Gangguan CCTV diperiksa dan memerlukan tindak lanjut.",
+          "imageFiles": [
+            "Tama_Elektron_260904102250.jpeg",
+            "Tama_Elektron_260904102420.jpg",
+            "Tama_Elektron_260904102430.jpg",
+            "Tama_Elektron_260904102809.jpg",
+            "Tama_Elektron_260904103456.jpg",
+            "Tama_Elektron_260904103801.jpg"
+          ],
+          "status": "berlanjut"
+        },
+        {
+          "id": "17ef4c42-d799-5799-9af8-33f95561770a",
+          "date": "2026-09-04T10:47:00+07:00",
+          "location": "Tower C",
+          "job": "Cleaning wall mount rack CCTV dan video phone",
+          "description": "Pembersihan rack selesai dilakukan.",
+          "imageFiles": [
+            "Tama_Elektron_260904104711.jpeg",
+            "Tama_Elektron_260904104711_1.jpeg",
+            "Tama_Elektron_260904104712.jpeg",
+            "Tama_Elektron_260904104712_1.jpeg",
+            "Tama_Elektron_260904104712_2.jpeg",
+            "Tama_Elektron_260904104712_3.jpeg",
+            "Tama_Elektron_260904104712_4.jpeg",
+            "Tama_Elektron_260904104712_5.jpeg",
+            "Tama_Elektron_260904104712_6.jpeg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "a6c81d9a-a768-5be3-aa93-d0fc625a0234",
+          "date": "2026-09-04T11:11:00+07:00",
+          "location": "STC-16H",
+          "job": "Pengecekan intercom unit",
+          "description": "Dijadwalkan ulang karena tenant tidak berada di unit.",
+          "imageFiles": [
+            "Tama_Elektron_260904111110.jpeg"
+          ],
+          "status": "reschedule"
+        },
+        {
+          "id": "fc828874-f3eb-574d-bc9a-7b11078b2570",
+          "date": "2026-09-04T15:29:00+07:00",
+          "location": "NVR seluruh tower",
+          "job": "Pengaturan jam NVR",
+          "description": "Waktu NVR seluruh tower disesuaikan dengan waktu terkini.",
+          "imageFiles": [
+            "Tama_Elektron_260904032926.jpeg",
+            "Tama_Elektron_260904032927.jpeg",
+            "Tama_Elektron_260904032927_1.jpeg",
+            "Tama_Elektron_260904033039.jpg",
+            "Tama_Elektron_260904033859.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "8493612a-8d20-5ed1-adc2-70e2b4a47bf5",
+          "date": "2026-09-04T16:18:00+07:00",
+          "location": "Sistem Akses",
+          "job": "Registrasi akses 013605",
+          "description": "Akses berhasil diregistrasi.",
+          "imageFiles": [
+            "Tama_Elektron_260904041858.jpg",
+            "Tama_Elektron_260904043548.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "03e2c885-7403-5432-94f9-8a3868b608c6",
+          "date": "2026-09-04T16:36:00+07:00",
+          "location": "FCU CH & Exhaust Parkir",
+          "job": "Pengecekan jadwal on/off",
+          "description": "Pengecekan rutin jadwal on/off selesai.",
+          "imageFiles": [
+            "Tama_Elektron_260904043607.jpg",
+            "Tama_Elektron_260904043612.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "e2b33a05-198c-56fd-b976-1ef7183f232c",
+          "date": "2026-09-04T16:46:00+07:00",
+          "location": "UPS Elektronik",
+          "job": "Pengecekan rutin harian UPS",
+          "description": "UPS A/B, E/F, dan Podium normal. UPS C/D off karena kapasitor lemah.",
+          "imageFiles": [
+            "Tama_Elektron_260904044619.jpeg",
+            "Tama_Elektron_260904044619_1.jpeg",
+            "Tama_Elektron_260904044619_2.jpeg",
+            "Tama_Elektron_260904044619_3.jpeg"
+          ],
+          "status": "berlanjut"
+        },
+        {
+          "id": "7e1d6d6c-d78b-5e1d-8d92-8ebe40035b63",
+          "date": "2026-09-04T16:46:00+07:00",
+          "location": "NOC",
+          "job": "Pengecekan Sound Paging, Car Call, Billing Listrik, dan Elink",
+          "description": "Pengecekan rutin harian selesai.",
+          "imageFiles": [
+            "Tama_Elektron_260904044619_4.jpeg",
+            "Tama_Elektron_260904044620.jpeg",
+            "Tama_Elektron_260904044620_1.jpeg",
+            "Tama_Elektron_260904044620_2.jpeg",
+            "Tama_Elektron_260904044620_3.jpeg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "9091f1a2-9149-5a63-af31-4b53ead3298f",
+          "date": "2026-09-04T16:47:00+07:00",
+          "location": "Fire Alarm",
+          "job": "Pengecekan fire alarm",
+          "description": "Terpantau Fire 46, Supervisory 14, dan Trouble 60; perlu tindak lanjut.",
+          "imageFiles": [
+            "Tama_Elektron_260904044752.jpeg"
+          ],
+          "status": "berlanjut"
+        }
+      ],
+      "source_pdf": "Elektronik 040926.pdf"
+    },
+    {
+      "id": "d01a76cb-483a-579c-815a-c4abf0a7655f",
+      "created_date": "2026-09-05T12:00:00+07:00",
+      "area_kerja": "Elektronik (NOC)",
+      "pic": "Tubagus Erwan | Risnandar",
+      "report_items": [
+        {
+          "id": "fd815a67-2aa2-5484-a147-85df34b22e30",
+          "date": "2026-09-05T13:46:00+07:00",
+          "location": "Tower D lobby exit ke TH",
+          "job": "Perbaikan pintu akses tidak dapat mengunci",
+          "description": "M-lock, sekrup, dan plat frame dikencangkan. Pintu kembali menutup dan mengunci sempurna.",
+          "imageFiles": [
+            "Towe_PintuAks_260905014653.jpeg",
+            "Towe_PintuAks_260905014653_1.jpeg",
+            "Towe_PintuAks_260905014653_2.jpeg",
+            "Towe_PintuAks_260905014653_3.jpeg",
+            "Towe_PintuAks_260905014653_4.jpeg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "70bac8c1-0476-5ce8-9c99-d9d8377342ca",
+          "date": "2026-09-05T13:51:00+07:00",
+          "location": "Tower D lobby entrance kanan",
+          "job": "Pengaturan pintu akses menutup terlalu kencang",
+          "description": "Kecepatan door closer diatur; pintu dapat menutup rapat tanpa menendang.",
+          "imageFiles": [
+            "Towe_PintuAks_260905015106.jpeg",
+            "Towe_PintuAks_260905015106_1.jpeg",
+            "Towe_PintuAks_260905015106_2.jpeg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "5ae6ab36-b887-5d08-ab21-e0a6e16a7734",
+          "date": "2026-09-05T13:54:00+07:00",
+          "location": "Sistem Akses",
+          "job": "Pemeriksaan dan registrasi akses",
+          "description": "Pemeriksaan sistem akses selesai.",
+          "imageFiles": [
+            "Towe_PintuAks_260905015417.jpg",
+            "Towe_PintuAks_260905015434.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "7f26f3a9-3d21-539b-91cf-7244de538a9a",
+          "date": "2026-09-05T13:54:00+07:00",
+          "location": "NOC",
+          "job": "Pengecekan Sound Paging, Car Call, Billing Listrik, dan Elink",
+          "description": "Pengecekan rutin harian selesai.",
+          "imageFiles": [
+            "Towe_PintuAks_260905015454.jpg",
+            "Towe_PintuAks_260905015507.jpg",
+            "Towe_PintuAks_260905015516.jpg",
+            "Towe_PintuAks_260905015532.jpg",
+            "Towe_PintuAks_260905015546.jpg",
+            "Towe_PintuAks_260905015602.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "b1b6a9b9-38f6-5d25-9bc3-a9c3d47684d8",
+          "date": "2026-09-05T13:56:00+07:00",
+          "location": "UPS Elektronik",
+          "job": "Pengecekan rutin harian UPS",
+          "description": "UPS A/B, E/F, dan Podium normal. UPS C/D off karena kapasitor lemah.",
+          "imageFiles": [
+            "Towe_PintuAks_260905015629.jpg",
+            "Towe_PintuAks_260905015640.jpg",
+            "Towe_PintuAks_260905015655.jpg",
+            "Towe_PintuAks_260905015705.jpg"
+          ],
+          "status": "berlanjut"
+        }
+      ],
+      "source_pdf": "Elektronik.pdf"
+    }
+  ],
+  "extraction": {
+    "photo_count": 117,
+    "photos_by_day": {
+      "2026-09-02": [
+        "Tama_Elektron_260902095007.jpeg",
+        "Tama_Elektron_260902095007_1.jpeg",
+        "Tama_Elektron_260902095007_2.jpeg",
+        "Tama_Elektron_260902095007_3.jpeg",
+        "Tama_Elektron_260902112250.jpeg",
+        "Tama_Elektron_260902112250_1.jpeg",
+        "Tama_Elektron_260902112605.jpeg",
+        "Tama_Elektron_260902013243.jpeg",
+        "Tama_Elektron_260902030419.jpg",
+        "Tama_Elektron_260902112414.jpeg",
+        "Tama_Elektron_260902112414_1.jpeg",
+        "Tama_Elektron_260902112414_2.jpeg",
+        "Tama_Elektron_260902112613.jpeg",
+        "Tama_Elektron_260902112614.jpeg",
+        "Tama_Elektron_260902112614_1.jpeg",
+        "Tama_Elektron_260902112614_2.jpeg",
+        "Tama_Elektron_260902112614_3.jpeg",
+        "Tama_Elektron_260902112614_4.jpeg",
+        "Tama_Elektron_260902041946.jpeg",
+        "Tama_Elektron_260902041946_1.jpeg",
+        "Tama_Elektron_260902041947.jpeg",
+        "Tama_Elektron_260902041947_1.jpeg",
+        "Tama_Elektron_260902041947_2.jpeg",
+        "Tama_Elektron_260902032440.jpg",
+        "Tama_Elektron_260902042039.jpg",
+        "Tama_Elektron_260902043533.jpeg",
+        "Tama_Elektron_260902043533_1.jpeg",
+        "Tama_Elektron_260902043533_2.jpeg",
+        "Tama_Elektron_260902043533_3.jpeg",
+        "Tama_Elektron_260902043534.jpeg",
+        "Tama_Elektron_260902043534_1.jpeg",
+        "Tama_Elektron_260902043534_2.jpeg",
+        "Tama_Elektron_260902043534_3.jpeg",
+        "Tama_Elektron_260902043534_4.jpeg",
+        "Tama_Elektron_260902043534_5.jpeg",
+        "Tama_Elektron_260902043534_6.jpeg",
+        "Tama_Elektron_260902043535.jpeg"
+      ],
+      "2026-09-03": [
+        "Towe_MlockAks_260903043311.jpeg",
+        "Towe_MlockAks_260903043312.jpeg",
+        "Towe_MlockAks_260903043312_1.jpeg",
+        "Towe_MlockAks_260903043312_2.jpeg",
+        "Towe_MlockAks_260903043312_3.jpeg",
+        "Towe_MlockAks_260903043312_4.jpeg",
+        "Towe_MlockAks_260903043312_5.jpeg",
+        "Towe_MlockAks_260903043635_1.jpeg",
+        "Towe_MlockAks_260903043635_2.jpeg",
+        "Towe_MlockAks_260903044212.jpeg",
+        "Towe_MlockAks_260903044212_1.jpeg",
+        "Towe_MlockAks_260903044212_2.jpeg",
+        "Towe_MlockAks_260903044212_3.jpeg",
+        "Towe_MlockAks_260903044408.jpg",
+        "Towe_MlockAks_260903044422.jpg",
+        "Towe_MlockAks_260903044448.jpg",
+        "Towe_MlockAks_260903044500.jpg",
+        "Towe_MlockAks_260903044524.jpg",
+        "Towe_MlockAks_260903044553.jpg",
+        "Towe_MlockAks_260903044609.jpg",
+        "Towe_MlockAks_260903044726.jpg",
+        "Towe_MlockAks_260903045125.jpg",
+        "Towe_MlockAks_260903045142.jpg",
+        "Towe_MlockAks_260903045156.jpg",
+        "Towe_MlockAks_260903045206.jpg"
+      ],
+      "2026-09-04": [
+        "Tama_Elektron_260904102250.jpeg",
+        "Tama_Elektron_260904102420.jpg",
+        "Tama_Elektron_260904102430.jpg",
+        "Tama_Elektron_260904102809.jpg",
+        "Tama_Elektron_260904103456.jpg",
+        "Tama_Elektron_260904103801.jpg",
+        "Tama_Elektron_260904104711.jpeg",
+        "Tama_Elektron_260904104711_1.jpeg",
+        "Tama_Elektron_260904104712.jpeg",
+        "Tama_Elektron_260904104712_1.jpeg",
+        "Tama_Elektron_260904104712_2.jpeg",
+        "Tama_Elektron_260904104712_3.jpeg",
+        "Tama_Elektron_260904104712_4.jpeg",
+        "Tama_Elektron_260904104712_5.jpeg",
+        "Tama_Elektron_260904104712_6.jpeg",
+        "Tama_Elektron_260904111110.jpeg",
+        "Tama_Elektron_260904032926.jpeg",
+        "Tama_Elektron_260904032927.jpeg",
+        "Tama_Elektron_260904032927_1.jpeg",
+        "Tama_Elektron_260904033039.jpg",
+        "Tama_Elektron_260904033859.jpg",
+        "Tama_Elektron_260904041858.jpg",
+        "Tama_Elektron_260904043548.jpg",
+        "Tama_Elektron_260904043607.jpg",
+        "Tama_Elektron_260904043612.jpg",
+        "Tama_Elektron_260904044619.jpeg",
+        "Tama_Elektron_260904044619_1.jpeg",
+        "Tama_Elektron_260904044619_2.jpeg",
+        "Tama_Elektron_260904044619_3.jpeg",
+        "Tama_Elektron_260904044619_4.jpeg",
+        "Tama_Elektron_260904044620.jpeg",
+        "Tama_Elektron_260904044620_1.jpeg",
+        "Tama_Elektron_260904044620_2.jpeg",
+        "Tama_Elektron_260904044620_3.jpeg",
+        "Tama_Elektron_260904044752.jpeg"
+      ],
+      "2026-09-05": [
+        "Towe_PintuAks_260905014653.jpeg",
+        "Towe_PintuAks_260905014653_1.jpeg",
+        "Towe_PintuAks_260905014653_2.jpeg",
+        "Towe_PintuAks_260905014653_3.jpeg",
+        "Towe_PintuAks_260905014653_4.jpeg",
+        "Towe_PintuAks_260905015106.jpeg",
+        "Towe_PintuAks_260905015106_1.jpeg",
+        "Towe_PintuAks_260905015106_2.jpeg",
+        "Towe_PintuAks_260905015417.jpg",
+        "Towe_PintuAks_260905015434.jpg",
+        "Towe_PintuAks_260905015454.jpg",
+        "Towe_PintuAks_260905015507.jpg",
+        "Towe_PintuAks_260905015516.jpg",
+        "Towe_PintuAks_260905015532.jpg",
+        "Towe_PintuAks_260905015546.jpg",
+        "Towe_PintuAks_260905015602.jpg",
+        "Towe_PintuAks_260905015629.jpg",
+        "Towe_PintuAks_260905015640.jpg",
+        "Towe_PintuAks_260905015655.jpg",
+        "Towe_PintuAks_260905015705.jpg"
+      ]
+    },
+    "notes": [
+      "PDF used as primary source; footer QR images excluded.",
+      "Report dates normalized to noon WIB."
+    ]
+  }
+}

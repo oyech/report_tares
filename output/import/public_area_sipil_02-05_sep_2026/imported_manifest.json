@@ -1,0 +1,259 @@
+{
+  "schema": "report_eng_import_v1",
+  "reports": [
+    {
+      "id": "a4343630-2bfd-5689-8f63-dd6ca8b74a38",
+      "created_date": "2026-09-02T12:00:00+07:00",
+      "area_kerja": "Public Area Sipil",
+      "pic": "Diwan | Kuswanto | Abdul Ibrahim | Agus Arifin",
+      "report_items": [
+        {
+          "id": "4325e617-5cf7-5593-b302-23fe0ff02b8e",
+          "date": "2026-09-02T16:39:00+07:00",
+          "location": "THF Lt. 3 - Cabana 3",
+          "job": "Dempul dan pengecatan besi cabana",
+          "description": "Pekerjaan dempul dan pengecatan besi cabana ketiga dilanjutkan.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-02/THF_Lt_3_-_Cabana_3/114.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-02/THF_Lt_3_-_Cabana_3/115.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-02/THF_Lt_3_-_Cabana_3/116.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-02/THF_Lt_3_-_Cabana_3/117.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-02/THF_Lt_3_-_Cabana_3/118.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-02/THF_Lt_3_-_Cabana_3/119.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-02/THF_Lt_3_-_Cabana_3/120.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-02/THF_Lt_3_-_Cabana_3/121.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-02/THF_Lt_3_-_Cabana_3/122.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-02/THF_Lt_3_-_Cabana_3/123.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-02/THF_Lt_3_-_Cabana_3/124.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-02/THF_Lt_3_-_Cabana_3/125.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-02/THF_Lt_3_-_Cabana_3/126.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-02/THF_Lt_3_-_Cabana_3/127.jpg"
+          ]
+        },
+        {
+          "id": "341cd1b5-07f6-5657-8392-f58722f857b5",
+          "date": "2026-09-02T16:39:00+07:00",
+          "location": "Kidspool",
+          "job": "Perbaikan cover wahana kidspool",
+          "description": "Perbaikan dan pengecatan cover wahana kidspool dilanjutkan.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-02/Kidspool/128.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-02/Kidspool/129.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-02/Kidspool/130.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-02/Kidspool/131.jpg"
+          ]
+        },
+        {
+          "id": "1b4efba3-aca2-5a52-969b-511f96474525",
+          "date": "2026-09-02T16:42:00+07:00",
+          "location": "Tower C Lt. 1 - Koridor Lift",
+          "job": "Perbaikan plafon koridor lift",
+          "description": "Perbaikan plafon koridor lift lantai 1 Tower C dilanjutkan.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-02/Tower_C_Lt_1_-_Koridor_Lift/132.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-02/Tower_C_Lt_1_-_Koridor_Lift/133.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-02/Tower_C_Lt_1_-_Koridor_Lift/134.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-02/Tower_C_Lt_1_-_Koridor_Lift/135.jpg"
+          ]
+        }
+      ],
+      "user_id": "8c314aeb-5517-437f-a58a-40c72cb9dcad"
+    },
+    {
+      "id": "b96312c1-fabb-594c-81fc-c07c90b4a9b4",
+      "created_date": "2026-09-03T12:00:00+07:00",
+      "area_kerja": "Public Area Sipil",
+      "pic": "Diwan | Kuswanto | Abdul Ibrahim | Agus Arifin",
+      "report_items": [
+        {
+          "id": "dbe57950-5432-58cc-98d9-07fe12693822",
+          "date": "2026-09-03T16:38:00+07:00",
+          "location": "Kidspool",
+          "job": "Pengecatan wahana kidspool",
+          "description": "Pengecatan wahana kidspool dilanjutkan.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-03/Kidspool/136.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-03/Kidspool/137.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-03/Kidspool/138.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-03/Kidspool/139.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-03/Kidspool/140.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-03/Kidspool/141.jpg"
+          ]
+        },
+        {
+          "id": "07fb1aa2-9bbe-5883-98cf-3689cd2f6162",
+          "date": "2026-09-03T16:39:00+07:00",
+          "location": "TPA",
+          "job": "Bongkar material yang tidak bisa diangkut",
+          "description": "Pembongkaran material di TPA yang tidak dapat diangkut telah selesai.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-03/TPA/142.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-03/TPA/143.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-03/TPA/144.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-03/TPA/145.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-03/TPA/146.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-03/TPA/147.jpg"
+          ]
+        },
+        {
+          "id": "0dd8f068-5c18-5957-b212-b62a7d5116db",
+          "date": "2026-09-03T16:40:00+07:00",
+          "location": "Clubhouse Lt. 1 - Area Boxing",
+          "job": "Pengecatan support samsak boxing",
+          "description": "Pengecatan support samsak boxing lantai 1 clubhouse telah selesai.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-03/Clubhouse_Lt_1_-_Area_Boxing/148.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-03/Clubhouse_Lt_1_-_Area_Boxing/149.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-03/Clubhouse_Lt_1_-_Area_Boxing/150.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-03/Clubhouse_Lt_1_-_Area_Boxing/151.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-03/Clubhouse_Lt_1_-_Area_Boxing/152.jpg"
+          ]
+        }
+      ],
+      "user_id": "8c314aeb-5517-437f-a58a-40c72cb9dcad"
+    },
+    {
+      "id": "ef6293cd-0c75-5ff1-8621-7d4c14f6ffed",
+      "created_date": "2026-09-04T12:00:00+07:00",
+      "area_kerja": "Public Area Sipil",
+      "pic": "Diwan | Kuswanto | Abdul Ibrahim | Agus Arifin",
+      "report_items": [
+        {
+          "id": "e5a9a66d-7ca1-524a-b463-e112954e3390",
+          "date": "2026-09-04T16:37:00+07:00",
+          "location": "Tower C/D/E/F - Staircase GF-B3",
+          "job": "Perbaikan pintu staircase sesuai defect list",
+          "description": "Perbaikan pintu staircase dan aksesori Tower C, D, E, dan F lantai GF, B1, B2, dan B3 sesuai daftar telah selesai.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/Tower_C_D_E_F_-_Staircase_GF-B3/160.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/Tower_C_D_E_F_-_Staircase_GF-B3/161.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/Tower_C_D_E_F_-_Staircase_GF-B3/162.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/Tower_C_D_E_F_-_Staircase_GF-B3/163.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/Tower_C_D_E_F_-_Staircase_GF-B3/164.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/Tower_C_D_E_F_-_Staircase_GF-B3/165.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/Tower_C_D_E_F_-_Staircase_GF-B3/166.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/Tower_C_D_E_F_-_Staircase_GF-B3/167.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/Tower_C_D_E_F_-_Staircase_GF-B3/168.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/Tower_C_D_E_F_-_Staircase_GF-B3/169.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/Tower_C_D_E_F_-_Staircase_GF-B3/170.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/Tower_C_D_E_F_-_Staircase_GF-B3/171.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/Tower_C_D_E_F_-_Staircase_GF-B3/172.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/Tower_C_D_E_F_-_Staircase_GF-B3/173.jpg"
+          ]
+        },
+        {
+          "id": "202cc920-8999-5a48-89c5-c34c348a4af9",
+          "date": "2026-09-04T16:38:00+07:00",
+          "location": "THF Lt. 3 - Cabana 3",
+          "job": "Pengecatan besi cabana",
+          "description": "Pengecatan besi cabana ketiga telah selesai.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/THF_Lt_3_-_Cabana_3/174.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/THF_Lt_3_-_Cabana_3/175.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/THF_Lt_3_-_Cabana_3/176.jpg"
+          ]
+        },
+        {
+          "id": "c633c449-ef98-5d88-9818-16ed12f5f9e7",
+          "date": "2026-09-04T16:40:00+07:00",
+          "location": "Kidspool",
+          "job": "Pengecatan wahana kidspool",
+          "description": "Pengecatan wahana kidspool telah selesai.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/Kidspool/177.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/Kidspool/178.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/Kidspool/179.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/Kidspool/180.jpg"
+          ]
+        },
+        {
+          "id": "da7a8137-6c0e-58a1-927e-fc20b563ded7",
+          "date": "2026-09-04T16:41:00+07:00",
+          "location": "Tower C Lt. 1 - Koridor Lift",
+          "job": "Perbaikan plafon koridor lift passenger",
+          "description": "Perbaikan plafon koridor lift passenger lantai 1 Tower C dilanjutkan.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/Tower_C_Lt_1_-_Koridor_Lift/181.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/Tower_C_Lt_1_-_Koridor_Lift/182.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/Tower_C_Lt_1_-_Koridor_Lift/183.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-04/Tower_C_Lt_1_-_Koridor_Lift/184.jpg"
+          ]
+        }
+      ],
+      "user_id": "8c314aeb-5517-437f-a58a-40c72cb9dcad"
+    },
+    {
+      "id": "099e25ce-9037-531e-822f-789d7121cf3a",
+      "created_date": "2026-09-05T12:00:00+07:00",
+      "area_kerja": "Public Area Sipil",
+      "pic": "Diwan | Kuswanto | Abdul Ibrahim | Agus Arifin",
+      "report_items": [
+        {
+          "id": "75fbe6a4-23b4-5fb7-aa88-b6ec68453fc2",
+          "date": "2026-09-05T13:30:00+07:00",
+          "location": "THF Lt. 3 - Cabana 4",
+          "job": "Dempul dan pengecatan besi cabana",
+          "description": "Pekerjaan dempul dan pengecatan besi cabana keempat dilanjutkan.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/THF_Lt_3_-_Cabana_4/185.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/THF_Lt_3_-_Cabana_4/186.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/THF_Lt_3_-_Cabana_4/187.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/THF_Lt_3_-_Cabana_4/188.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/THF_Lt_3_-_Cabana_4/189.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/THF_Lt_3_-_Cabana_4/190.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/THF_Lt_3_-_Cabana_4/191.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/THF_Lt_3_-_Cabana_4/192.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/THF_Lt_3_-_Cabana_4/193.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/THF_Lt_3_-_Cabana_4/194.jpg"
+          ]
+        },
+        {
+          "id": "266b4788-6251-54a7-a71e-2ea49889d49c",
+          "date": "2026-09-05T13:31:00+07:00",
+          "location": "Tower A/B - Staircase GF-B3",
+          "job": "Perbaikan pintu staircase sesuai defect list",
+          "description": "Perbaikan pintu staircase Tower A dan B lantai GF, B1, B2, dan B3 sesuai daftar telah selesai.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/Tower_A_B_-_Staircase_GF-B3/195.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/Tower_A_B_-_Staircase_GF-B3/196.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/Tower_A_B_-_Staircase_GF-B3/197.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/Tower_A_B_-_Staircase_GF-B3/198.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/Tower_A_B_-_Staircase_GF-B3/199.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/Tower_A_B_-_Staircase_GF-B3/200.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/Tower_A_B_-_Staircase_GF-B3/201.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/Tower_A_B_-_Staircase_GF-B3/202.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/Tower_A_B_-_Staircase_GF-B3/203.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/Tower_A_B_-_Staircase_GF-B3/204.jpg"
+          ]
+        },
+        {
+          "id": "3b11dacb-4222-56df-a3eb-bfc848dfefc0",
+          "date": "2026-09-05T13:32:00+07:00",
+          "location": "THF Lt. 3 - Area Cabana",
+          "job": "Perbaikan lantai kayu cabana",
+          "description": "Perbaikan lantai kayu area cabana telah selesai.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/THF_Lt_3_-_Area_Cabana/205.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/THF_Lt_3_-_Area_Cabana/206.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/THF_Lt_3_-_Area_Cabana/207.jpg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/public_area_sipil/2026-09-05/THF_Lt_3_-_Area_Cabana/208.jpg"
+          ]
+        }
+      ],
+      "user_id": "8c314aeb-5517-437f-a58a-40c72cb9dcad"
+    }
+  ]
+}

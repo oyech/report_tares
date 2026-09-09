@@ -144,7 +144,7 @@ class PdfExportConfig {
     this.includeSignatures = false,
     this.showNotes = true,
     this.showWeatherAndEquip = true,
-    this.photosPerRow = 2,
+    this.photosPerRow = 4,
   });
 
   PdfExportConfig copyWith({

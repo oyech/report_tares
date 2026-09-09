@@ -1,5 +1,5 @@
 name: report_tares
-description: "Effortlessly track your daily progress with this intuitive report application, allowing you to create detailed entries with images and export them as professional PDFs."
+description: "Report & TengGo - Effortlessly track your daily progress with this intuitive report application, allowing you to create detailed entries with images and export them as professional PDFs."
 publish_to: "none"
 version: 1.0.0+2
 
@@ -18,10 +18,17 @@ dependencies:
   path_provider: ^2.1.1
   path: ^1.8.3
   http: ^1.1.0
+  http_parser: ^4.0.0
+  crypto: ^3.0.3
   
   # Image Picking
   image_picker: ^1.1.2
   
+  # Image Compression
+  image: ^4.0.17
+  
+  # UUID generation
+  uuid: ^4.0.0
   
   # Local Storage
   shared_preferences: ^2.2.1
@@ -40,6 +47,8 @@ dependencies:
   
   # Permissions
   permission_handler: ^11.0.1
+  connectivity_plus: ^6.0.0
+  cached_network_image: ^3.4.1
  
 dev_dependencies:
   flutter_test:

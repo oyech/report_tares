@@ -1,0 +1,259 @@
+{
+  "schema": "report_eng_import_v1",
+  "reports": [
+    {
+      "id": "a4343630-2bfd-5689-8f63-dd6ca8b74a38",
+      "created_date": "2026-09-02T12:00:00+07:00",
+      "area_kerja": "Public Area Sipil",
+      "pic": "Diwan | Kuswanto | Abdul Ibrahim | Agus Arifin",
+      "report_items": [
+        {
+          "id": "4325e617-5cf7-5593-b302-23fe0ff02b8e",
+          "date": "2026-09-02T16:39:00+07:00",
+          "location": "THF Lt. 3 - Cabana 3",
+          "job": "Dempul dan pengecatan besi cabana",
+          "description": "Pekerjaan dempul dan pengecatan besi cabana ketiga dilanjutkan.",
+          "imageFiles": [
+            "114.jpg",
+            "115.jpg",
+            "116.jpg",
+            "117.jpg",
+            "118.jpg",
+            "119.jpg",
+            "120.jpg",
+            "121.jpg",
+            "122.jpg",
+            "123.jpg",
+            "124.jpg",
+            "125.jpg",
+            "126.jpg",
+            "127.jpg"
+          ],
+          "status": "berlanjut"
+        },
+        {
+          "id": "341cd1b5-07f6-5657-8392-f58722f857b5",
+          "date": "2026-09-02T16:39:00+07:00",
+          "location": "Kidspool",
+          "job": "Perbaikan cover wahana kidspool",
+          "description": "Perbaikan dan pengecatan cover wahana kidspool dilanjutkan.",
+          "imageFiles": [
+            "128.jpg",
+            "129.jpg",
+            "130.jpg",
+            "131.jpg"
+          ],
+          "status": "berlanjut"
+        },
+        {
+          "id": "1b4efba3-aca2-5a52-969b-511f96474525",
+          "date": "2026-09-02T16:42:00+07:00",
+          "location": "Tower C Lt. 1 - Koridor Lift",
+          "job": "Perbaikan plafon koridor lift",
+          "description": "Perbaikan plafon koridor lift lantai 1 Tower C dilanjutkan.",
+          "imageFiles": [
+            "132.jpg",
+            "133.jpg",
+            "134.jpg",
+            "135.jpg"
+          ],
+          "status": "berlanjut"
+        }
+      ],
+      "source_pdf": "public civil 020926.pdf"
+    },
+    {
+      "id": "b96312c1-fabb-594c-81fc-c07c90b4a9b4",
+      "created_date": "2026-09-03T12:00:00+07:00",
+      "area_kerja": "Public Area Sipil",
+      "pic": "Diwan | Kuswanto | Abdul Ibrahim | Agus Arifin",
+      "report_items": [
+        {
+          "id": "dbe57950-5432-58cc-98d9-07fe12693822",
+          "date": "2026-09-03T16:38:00+07:00",
+          "location": "Kidspool",
+          "job": "Pengecatan wahana kidspool",
+          "description": "Pengecatan wahana kidspool dilanjutkan.",
+          "imageFiles": [
+            "136.jpg",
+            "137.jpg",
+            "138.jpg",
+            "139.jpg",
+            "140.jpg",
+            "141.jpg"
+          ],
+          "status": "berlanjut"
+        },
+        {
+          "id": "07fb1aa2-9bbe-5883-98cf-3689cd2f6162",
+          "date": "2026-09-03T16:39:00+07:00",
+          "location": "TPA",
+          "job": "Bongkar material yang tidak bisa diangkut",
+          "description": "Pembongkaran material di TPA yang tidak dapat diangkut telah selesai.",
+          "imageFiles": [
+            "142.jpg",
+            "143.jpg",
+            "144.jpg",
+            "145.jpg",
+            "146.jpg",
+            "147.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "0dd8f068-5c18-5957-b212-b62a7d5116db",
+          "date": "2026-09-03T16:40:00+07:00",
+          "location": "Clubhouse Lt. 1 - Area Boxing",
+          "job": "Pengecatan support samsak boxing",
+          "description": "Pengecatan support samsak boxing lantai 1 clubhouse telah selesai.",
+          "imageFiles": [
+            "148.jpg",
+            "149.jpg",
+            "150.jpg",
+            "151.jpg",
+            "152.jpg"
+          ],
+          "status": "done"
+        }
+      ],
+      "source_pdf": "public civil 030926.pdf"
+    },
+    {
+      "id": "ef6293cd-0c75-5ff1-8621-7d4c14f6ffed",
+      "created_date": "2026-09-04T12:00:00+07:00",
+      "area_kerja": "Public Area Sipil",
+      "pic": "Diwan | Kuswanto | Abdul Ibrahim | Agus Arifin",
+      "report_items": [
+        {
+          "id": "e5a9a66d-7ca1-524a-b463-e112954e3390",
+          "date": "2026-09-04T16:37:00+07:00",
+          "location": "Tower C/D/E/F - Staircase GF-B3",
+          "job": "Perbaikan pintu staircase sesuai defect list",
+          "description": "Perbaikan pintu staircase dan aksesori Tower C, D, E, dan F lantai GF, B1, B2, dan B3 sesuai daftar telah selesai.",
+          "imageFiles": [
+            "160.jpg",
+            "161.jpg",
+            "162.jpg",
+            "163.jpg",
+            "164.jpg",
+            "165.jpg",
+            "166.jpg",
+            "167.jpg",
+            "168.jpg",
+            "169.jpg",
+            "170.jpg",
+            "171.jpg",
+            "172.jpg",
+            "173.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "202cc920-8999-5a48-89c5-c34c348a4af9",
+          "date": "2026-09-04T16:38:00+07:00",
+          "location": "THF Lt. 3 - Cabana 3",
+          "job": "Pengecatan besi cabana",
+          "description": "Pengecatan besi cabana ketiga telah selesai.",
+          "imageFiles": [
+            "174.jpg",
+            "175.jpg",
+            "176.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "c633c449-ef98-5d88-9818-16ed12f5f9e7",
+          "date": "2026-09-04T16:40:00+07:00",
+          "location": "Kidspool",
+          "job": "Pengecatan wahana kidspool",
+          "description": "Pengecatan wahana kidspool telah selesai.",
+          "imageFiles": [
+            "177.jpg",
+            "178.jpg",
+            "179.jpg",
+            "180.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "da7a8137-6c0e-58a1-927e-fc20b563ded7",
+          "date": "2026-09-04T16:41:00+07:00",
+          "location": "Tower C Lt. 1 - Koridor Lift",
+          "job": "Perbaikan plafon koridor lift passenger",
+          "description": "Perbaikan plafon koridor lift passenger lantai 1 Tower C dilanjutkan.",
+          "imageFiles": [
+            "181.jpg",
+            "182.jpg",
+            "183.jpg",
+            "184.jpg"
+          ],
+          "status": "berlanjut"
+        }
+      ],
+      "source_pdf": "public civil 040926.pdf"
+    },
+    {
+      "id": "099e25ce-9037-531e-822f-789d7121cf3a",
+      "created_date": "2026-09-05T12:00:00+07:00",
+      "area_kerja": "Public Area Sipil",
+      "pic": "Diwan | Kuswanto | Abdul Ibrahim | Agus Arifin",
+      "report_items": [
+        {
+          "id": "75fbe6a4-23b4-5fb7-aa88-b6ec68453fc2",
+          "date": "2026-09-05T13:30:00+07:00",
+          "location": "THF Lt. 3 - Cabana 4",
+          "job": "Dempul dan pengecatan besi cabana",
+          "description": "Pekerjaan dempul dan pengecatan besi cabana keempat dilanjutkan.",
+          "imageFiles": [
+            "185.jpg",
+            "186.jpg",
+            "187.jpg",
+            "188.jpg",
+            "189.jpg",
+            "190.jpg",
+            "191.jpg",
+            "192.jpg",
+            "193.jpg",
+            "194.jpg"
+          ],
+          "status": "berlanjut"
+        },
+        {
+          "id": "266b4788-6251-54a7-a71e-2ea49889d49c",
+          "date": "2026-09-05T13:31:00+07:00",
+          "location": "Tower A/B - Staircase GF-B3",
+          "job": "Perbaikan pintu staircase sesuai defect list",
+          "description": "Perbaikan pintu staircase Tower A dan B lantai GF, B1, B2, dan B3 sesuai daftar telah selesai.",
+          "imageFiles": [
+            "195.jpg",
+            "196.jpg",
+            "197.jpg",
+            "198.jpg",
+            "199.jpg",
+            "200.jpg",
+            "201.jpg",
+            "202.jpg",
+            "203.jpg",
+            "204.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "3b11dacb-4222-56df-a3eb-bfc848dfefc0",
+          "date": "2026-09-05T13:32:00+07:00",
+          "location": "THF Lt. 3 - Area Cabana",
+          "job": "Perbaikan lantai kayu cabana",
+          "description": "Perbaikan lantai kayu area cabana telah selesai.",
+          "imageFiles": [
+            "205.jpg",
+            "206.jpg",
+            "207.jpg",
+            "208.jpg"
+          ],
+          "status": "done"
+        }
+      ],
+      "source_pdf": "Public Area CV.pdf"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
-    "name": "report_tares",
-    "short_name": "report_tares",
+    "name": "report_eng",
+    "short_name": "report_eng",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

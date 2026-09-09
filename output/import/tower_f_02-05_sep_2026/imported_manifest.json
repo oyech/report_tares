@@ -1,0 +1,286 @@
+{
+  "schema": "report_eng_import_v1",
+  "reports": [
+    {
+      "id": "271ca2d3-f4e3-50d5-ac37-db9484772910",
+      "created_date": "2026-09-02T12:00:00+07:00",
+      "area_kerja": "Tower F",
+      "pic": "Hidayat Apdilla | Ridwan Maulana",
+      "report_items": [
+        {
+          "id": "a2eeec9c-28be-5740-988e-84368b826e01",
+          "date": "2026-09-02T17:05:00+07:00",
+          "location": "STF-23B",
+          "job": "Perbaikan mainline pipa kitchen sink mampet",
+          "description": "Perbaikan dilakukan dari unit bawah STF-21B dan selesai. Finishing cat dinding STF-21B masih perlu dijadwalkan.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-02/STF-23B/26.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-02/STF-23B/27.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-02/STF-23B/28.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-02/STF-23B/29.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-02/STF-23B/30.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-02/STF-23B/31.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-02/STF-23B/32.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-02/STF-23B/33.jpeg"
+          ]
+        },
+        {
+          "id": "29e95dc4-9365-5bc7-b7e1-110f8900d20e",
+          "date": "2026-09-02T17:05:00+07:00",
+          "location": "STF-38E",
+          "job": "Pengecekan plafon kamar mandi",
+          "description": "Sumber masalah dari drain AC mampet; tenant diarahkan melakukan pembersihan AC dan drain AC.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-02/STF-38E/34.jpeg"
+          ]
+        }
+      ],
+      "user_id": "866f8eed-7670-462f-b8c5-c8ed6fc31d2b"
+    },
+    {
+      "id": "3cda28d4-da58-56a0-bdad-22cf78b6f8fd",
+      "created_date": "2026-09-03T12:00:00+07:00",
+      "area_kerja": "Tower F",
+      "pic": "Hidayat Apdilla | Ridwan Maulana",
+      "report_items": [
+        {
+          "id": "d73ddc51-46e2-5b9d-96eb-02498381578c",
+          "date": "2026-09-03T16:28:00+07:00",
+          "location": "STF-37E",
+          "job": "Pengecekan wastafel rembes",
+          "description": "Cartridge disetel ulang dan pekerjaan selesai.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-03/STF-37E/35.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-03/STF-37E/36.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-03/STF-37E/37.jpeg"
+          ]
+        },
+        {
+          "id": "f0dce932-3b3a-5a96-938b-2134907946a1",
+          "date": "2026-09-03T16:28:00+07:00",
+          "location": "STF-37E",
+          "job": "Pengecekan dinding kamar rembes",
+          "description": "Sumber dari afur wastafel dan nat kamar mandi. Kirim estimasi dan jadwalkan perbaikan.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-03/STF-37E/38.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-03/STF-37E/39.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-03/STF-37E/40.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-03/STF-37E/41.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-03/STF-37E/42.jpeg"
+          ]
+        },
+        {
+          "id": "18bc393c-53f7-5582-9420-d3abf10217ad",
+          "date": "2026-09-03T16:28:00+07:00",
+          "location": "STF-21B",
+          "job": "Finishing cat setelah penutupan dinding bekas perbaikan mainline",
+          "description": "Pekerjaan selesai.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-03/STF-21B/43.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-03/STF-21B/44.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-03/STF-21B/45.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-03/STF-21B/46.jpeg"
+          ]
+        },
+        {
+          "id": "3a9c59bb-6a7d-5179-aebe-72c7b51b105e",
+          "date": "2026-09-03T16:28:00+07:00",
+          "location": "STF-37N",
+          "job": "Pengecekan dinding rembes",
+          "description": "Sumber dari nat kamar mandi dan jet washer closet yang rembes. Kirim estimasi, jadwalkan perbaikan nat, dan arahkan tenant mengganti jet washer.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-03/STF-37N/47.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-03/STF-37N/48.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-03/STF-37N/49.jpeg"
+          ]
+        },
+        {
+          "id": "688436c5-a63d-5247-a27e-b925750ae797",
+          "date": "2026-09-03T16:28:00+07:00",
+          "location": "STF-37N",
+          "job": "Pengecekan plafon rembes",
+          "description": "Sumber dari injeksi dak unit atas. Skema perbaikan akan dikoordinasikan dengan SPV dan manajemen.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-03/STF-37N/50.jpeg"
+          ]
+        }
+      ],
+      "user_id": "866f8eed-7670-462f-b8c5-c8ed6fc31d2b"
+    },
+    {
+      "id": "33ce49e9-2545-5f06-b12b-8f41b0f717af",
+      "created_date": "2026-09-04T12:00:00+07:00",
+      "area_kerja": "Tower F",
+      "pic": "Hidayat Apdilla | Ridwan Maulana",
+      "report_items": [
+        {
+          "id": "7910290e-d67c-5f1e-bbf9-f04b6e876db9",
+          "date": "2026-09-04T16:54:00+07:00",
+          "location": "STF-55I",
+          "job": "Perbaikan cat plafon bekas rembes",
+          "description": "Pekerjaan selesai.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-04/STF-55I/51.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-04/STF-55I/52.jpeg"
+          ]
+        },
+        {
+          "id": "0013bc98-ed79-5f93-bbf9-28ecff33d67c",
+          "date": "2026-09-04T16:54:00+07:00",
+          "location": "STF-23B",
+          "job": "Perbaikan mainline mampet akibat lemak buangan dapur",
+          "description": "Pekerjaan selesai.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-04/STF-23B/53.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-04/STF-23B/54.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-04/STF-23B/55.jpeg"
+          ]
+        },
+        {
+          "id": "b380190d-a2ea-59e2-b462-134ae717a1c5",
+          "date": "2026-09-04T16:54:00+07:00",
+          "location": "STF-36T",
+          "job": "Bongkar pasang closet dan penggantian gasket closet living",
+          "description": "Pekerjaan selesai.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-04/STF-36T/56.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-04/STF-36T/57.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-04/STF-36T/58.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-04/STF-36T/59.jpeg"
+          ]
+        }
+      ],
+      "user_id": "866f8eed-7670-462f-b8c5-c8ed6fc31d2b"
+    },
+    {
+      "id": "309218e8-f49c-5209-8e24-3acbbf9a7a55",
+      "created_date": "2026-09-05T12:00:00+07:00",
+      "area_kerja": "Tower F",
+      "pic": "Hidayat Apdilla | Ridwan Maulana",
+      "report_items": [
+        {
+          "id": "25a3127f-c1db-5d2b-961e-b7d88a31fc46",
+          "date": "2026-09-05T13:25:00+07:00",
+          "location": "STF-53S",
+          "job": "Tes gelontor dari STF-52S",
+          "description": "Kondisi kering. Jadwalkan perbaikan cat plafon STF-52S.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-05/STF-53S/60.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-05/STF-53S/61.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-05/STF-53S/62.jpeg"
+          ]
+        },
+        {
+          "id": "d742a11a-6264-5bdb-aa5c-0e05ae5cf2a4",
+          "date": "2026-09-05T13:25:00+07:00",
+          "location": "STF-53S",
+          "job": "Pengecekan afur wastafel berlubang",
+          "description": "Kirim estimasi dan jadwalkan perbaikan afur wastafel.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-05/STF-53S/63.jpeg"
+          ]
+        },
+        {
+          "id": "2e5d5446-3736-5ab7-80ce-5241b3243fba",
+          "date": "2026-09-05T13:26:00+07:00",
+          "location": "STF-15R",
+          "job": "Perbaikan cat plafon kamar mandi",
+          "description": "Pekerjaan selesai.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-05/STF-15R/64.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-05/STF-15R/65.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-05/STF-15R/66.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-05/STF-15R/67.jpeg"
+          ]
+        },
+        {
+          "id": "6a53d3e0-c5d7-5326-82f1-45afc17845b7",
+          "date": "2026-09-05T13:26:00+07:00",
+          "location": "STF-38O",
+          "job": "Pengecekan plafon dan dinding bercak",
+          "description": "Sumber dari shaft unit; perbaikan sumber kebocoran sudah dijadwalkan.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-05/STF-38O/68.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_f/2026-09-05/STF-38O/69.jpeg"
+          ]
+        }
+      ],
+      "user_id": "866f8eed-7670-462f-b8c5-c8ed6fc31d2b"
+    }
+  ],
+  "extraction": {
+    "photo_count": 44,
+    "photos_by_day": {
+      "2026-09-02": [
+        "26.jpeg",
+        "27.jpeg",
+        "28.jpeg",
+        "29.jpeg",
+        "30.jpeg",
+        "31.jpeg",
+        "32.jpeg",
+        "33.jpeg",
+        "34.jpeg"
+      ],
+      "2026-09-03": [
+        "35.jpeg",
+        "36.jpeg",
+        "37.jpeg",
+        "38.jpeg",
+        "39.jpeg",
+        "40.jpeg",
+        "41.jpeg",
+        "42.jpeg",
+        "43.jpeg",
+        "44.jpeg",
+        "45.jpeg",
+        "46.jpeg",
+        "47.jpeg",
+        "48.jpeg",
+        "49.jpeg",
+        "50.jpeg"
+      ],
+      "2026-09-04": [
+        "51.jpeg",
+        "52.jpeg",
+        "53.jpeg",
+        "54.jpeg",
+        "55.jpeg",
+        "56.jpeg",
+        "57.jpeg",
+        "58.jpeg",
+        "59.jpeg"
+      ],
+      "2026-09-05": [
+        "60.jpeg",
+        "61.jpeg",
+        "62.jpeg",
+        "63.jpeg",
+        "64.jpeg",
+        "65.jpeg",
+        "66.jpeg",
+        "67.jpeg",
+        "68.jpeg",
+        "69.jpeg"
+      ]
+    },
+    "notes": [
+      "PDF used as primary source; footer QR images excluded.",
+      "Report dates normalized to noon WIB."
+    ]
+  }
+}

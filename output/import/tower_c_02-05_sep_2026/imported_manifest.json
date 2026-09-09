@@ -1,0 +1,380 @@
+{
+  "schema": "report_eng_import_v1",
+  "reports": [
+    {
+      "id": "03e8b512-aec4-5368-ab34-02c54d9a8c4a",
+      "created_date": "2026-09-02T12:00:00+07:00",
+      "area_kerja": "Tower C",
+      "pic": "Nasrul Rovi | Ris Amilin",
+      "report_items": [
+        {
+          "id": "56aaf61c-e314-5a8e-963a-e63c9fea0cc9",
+          "date": "2026-09-02T16:07:00+07:00",
+          "location": "STC-32G",
+          "job": "Pengecekan plafon dan dinding rembes",
+          "description": "Sumber rembes dari floor drain shower dan nat lantai kamar mandi unit atas. Atur jadwal perbaikan.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-02/STC-32G/88.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-02/STC-32G/89.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-02/STC-32G/90.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-02/STC-32G/91.jpeg"
+          ]
+        },
+        {
+          "id": "23d92b82-b144-5a5d-a98b-891c72cf9f2d",
+          "date": "2026-09-02T16:07:00+07:00",
+          "location": "STC-11P",
+          "job": "Pemasangan selang water heater dan pengecekan plafon",
+          "description": "Pemasangan selang selesai. Perbaikan plafon dijadwalkan ulang karena masih basah.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-02/STC-11P/92.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-02/STC-11P/93.jpeg"
+          ]
+        },
+        {
+          "id": "36d1b4b2-2f5d-58d0-a3ad-170de7d5cc79",
+          "date": "2026-09-02T16:07:00+07:00",
+          "location": "STC-08E",
+          "job": "Finishing cat koridor depan unit",
+          "description": "Pekerjaan selesai.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-02/STC-08E/94.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-02/STC-08E/95.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-02/STC-08E/96.jpeg"
+          ]
+        },
+        {
+          "id": "956ed11a-b640-59ab-9e7f-61d3e8282ef5",
+          "date": "2026-09-02T16:07:00+07:00",
+          "location": "STC-39M",
+          "job": "Perbaikan plafon bekas kebocoran unit atas",
+          "description": "Pekerjaan selesai.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-02/STC-39M/97.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-02/STC-39M/98.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-02/STC-39M/99.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-02/STC-39M/100.jpeg"
+          ]
+        },
+        {
+          "id": "d602dd62-9f97-512b-bd44-38c3cb7629d6",
+          "date": "2026-09-02T16:09:00+07:00",
+          "location": "STC-35D",
+          "job": "Pengecekan kebocoran plafon",
+          "description": "Sumber dari grouting pipa wastafel unit 36D. Atur jadwal perbaikan.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-02/STC-35D/104.jpeg"
+          ]
+        }
+      ],
+      "user_id": "4c09c817-8fc3-46b9-83c9-2d4576b2791e"
+    },
+    {
+      "id": "e765fff0-d165-50ab-b3b7-6b1eba205008",
+      "created_date": "2026-09-03T12:00:00+07:00",
+      "area_kerja": "Tower C",
+      "pic": "Nasrul Rovi | Ris Amilin",
+      "report_items": [
+        {
+          "id": "815e10d3-6191-5676-b962-ed71417361c0",
+          "date": "2026-09-03T16:26:00+07:00",
+          "location": "STC-26A",
+          "job": "Pembersihan shower mampet",
+          "description": "Filter shower dibersihkan dan kembali normal.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-03/STC-26A/105.jpeg"
+          ]
+        },
+        {
+          "id": "f850bd6b-4000-5736-83f0-f118be784017",
+          "date": "2026-09-03T16:26:00+07:00",
+          "location": "STC-36D",
+          "job": "Pengecekan kebocoran area wastafel ke unit bawah",
+          "description": "Sumber dari nat dan grouting yang kosong.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-03/STC-36D/106.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-03/STC-36D/107.jpeg"
+          ]
+        },
+        {
+          "id": "b7bdeb42-8fe8-5748-ad36-5a420a200523",
+          "date": "2026-09-03T16:26:00+07:00",
+          "location": "STC-36D",
+          "job": "Perbaikan plafon bekas kebocoran unit atas",
+          "description": "Pekerjaan selesai.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-03/STC-36D/108.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-03/STC-36D/109.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-03/STC-36D/110.jpeg"
+          ]
+        },
+        {
+          "id": "b54e8a65-7b15-5f33-94e1-84f07e410fea",
+          "date": "2026-09-03T16:26:00+07:00",
+          "location": "STC-10A",
+          "job": "Perbaikan plafon balkon",
+          "description": "Pekerjaan selesai.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-03/STC-10A/111.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-03/STC-10A/112.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-03/STC-10A/113.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-03/STC-10A/114.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-03/STC-10A/115.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-03/STC-10A/116.jpeg"
+          ]
+        },
+        {
+          "id": "f8b3160c-d532-5f88-b2bf-478e1c778f27",
+          "date": "2026-09-03T16:26:00+07:00",
+          "location": "STC-17B",
+          "job": "Pengecekan jet spray dan area closet",
+          "description": "Jet spray belum diganti. Area closet sudah dibuka dan kering tanpa kebocoran; jadwalkan tes gelontor dari 17B ke 16B.",
+          "status": "ProgressStatus.reschedule",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-03/STC-17B/117.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-03/STC-17B/118.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-03/STC-17B/119.jpeg"
+          ]
+        }
+      ],
+      "user_id": "4c09c817-8fc3-46b9-83c9-2d4576b2791e"
+    },
+    {
+      "id": "56c1c42a-bc0e-52bd-b62b-ba227b81c90c",
+      "created_date": "2026-09-04T12:00:00+07:00",
+      "area_kerja": "Tower C",
+      "pic": "Nasrul Rovi | Ris Amilin",
+      "report_items": [
+        {
+          "id": "bad10ab3-c462-554f-b268-34833f50b8e2",
+          "date": "2026-09-04T16:24:00+07:00",
+          "location": "STC-16B",
+          "job": "Tes gelontor dari unit 17B",
+          "description": "Tidak ada tetesan pada pipa closet dan plafon dalam kondisi kering.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-04/STC-16B/120.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-04/STC-16B/121.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-04/STC-16B/122.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-04/STC-16B/123.jpeg"
+          ]
+        },
+        {
+          "id": "a554a44d-7a96-5262-9626-4230c6bf2b03",
+          "date": "2026-09-04T16:24:00+07:00",
+          "location": "STC-17B",
+          "job": "Perbaikan nat berlubang di samping kaca",
+          "description": "Nat langsung diisi semen; selesai.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-04/STC-17B/124.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-04/STC-17B/125.jpeg"
+          ]
+        },
+        {
+          "id": "5b888222-bb5d-5388-905a-85350ac2402f",
+          "date": "2026-09-04T16:25:00+07:00",
+          "location": "STC-06B",
+          "job": "Bongkar pasang closet",
+          "description": "Pekerjaan selesai.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-04/STC-06B/126.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-04/STC-06B/127.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-04/STC-06B/128.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-04/STC-06B/129.jpeg"
+          ]
+        },
+        {
+          "id": "929850f2-8fa9-56fb-9b58-094d37be6523",
+          "date": "2026-09-04T16:25:00+07:00",
+          "location": "STC-11P",
+          "job": "Perbaikan plafon",
+          "description": "Pekerjaan selesai.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-04/STC-11P/130.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-04/STC-11P/131.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-04/STC-11P/132.jpeg"
+          ]
+        },
+        {
+          "id": "7d767741-b880-5db7-a964-9d59e98878d4",
+          "date": "2026-09-04T16:28:00+07:00",
+          "location": "STC-32I",
+          "job": "Pengecekan indikasi membocori unit bawah",
+          "description": "Kondisi sudah aman; atur jadwal perbaikan di unit 31I.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-04/STC-32I/133.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-04/STC-32I/134.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-04/STC-32I/135.jpeg"
+          ]
+        }
+      ],
+      "user_id": "4c09c817-8fc3-46b9-83c9-2d4576b2791e"
+    },
+    {
+      "id": "79a4c9fb-0f85-5c7a-85f5-59eaae9026d9",
+      "created_date": "2026-09-05T12:00:00+07:00",
+      "area_kerja": "Tower C",
+      "pic": "Nasrul Rovi | Ris Amilin",
+      "report_items": [
+        {
+          "id": "605f1303-a985-5b59-99b3-ea534f995f3e",
+          "date": "2026-09-05T12:48:00+07:00",
+          "location": "STC-29K",
+          "job": "Pengecekan kran wastafel bocor",
+          "description": "Cartridge pecah; tenant disarankan mengganti satu set.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-05/STC-29K/518.jpeg"
+          ]
+        },
+        {
+          "id": "59659c02-717f-5ae5-a4cd-a1710cc8bec0",
+          "date": "2026-09-05T12:48:00+07:00",
+          "location": "STC-29K",
+          "job": "Pengecekan sumber kebocoran ke unit bawah",
+          "description": "Indikasi dari closet bocor dan nat kamar mandi berlubang. Atur jadwal perbaikan.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-05/STC-29K/519.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-05/STC-29K/520.jpeg"
+          ]
+        },
+        {
+          "id": "22b27a52-cec7-5691-9474-08a079b0ab98",
+          "date": "2026-09-05T13:11:00+07:00",
+          "location": "STC-03K",
+          "job": "Pengecekan plafon bekas pemindahan jalur drain AC",
+          "description": "Jalur drain AC sebelumnya dipindahkan oleh vendor luar; perlu tindak lanjut.",
+          "status": "ProgressStatus.berlanjut",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-05/STC-03K/521.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-05/STC-03K/522.jpeg"
+          ]
+        },
+        {
+          "id": "6046c157-27bc-5501-93f5-85811263a2d0",
+          "date": "2026-09-05T14:11:00+07:00",
+          "location": "STC-03C",
+          "job": "Perbaikan dinding koridor lantai 3 depan unit",
+          "description": "Pekerjaan selesai.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-05/STC-03C/523.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-05/STC-03C/524.jpeg"
+          ]
+        },
+        {
+          "id": "fa3b498c-2da6-577b-997e-fca0efc9a020",
+          "date": "2026-09-05T14:11:00+07:00",
+          "location": "STC-03I",
+          "job": "Perbaikan dinding koridor lantai 3 depan unit",
+          "description": "Pekerjaan selesai.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-05/STC-03I/525.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-05/STC-03I/526.jpeg"
+          ]
+        },
+        {
+          "id": "3810c930-024c-5eab-9fbf-c1e88ed0b1d0",
+          "date": "2026-09-05T14:11:00+07:00",
+          "location": "STC-03A",
+          "job": "Perbaikan dinding koridor lantai 3 depan unit",
+          "description": "Pekerjaan selesai.",
+          "status": "ProgressStatus.done",
+          "imagePaths": [
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-05/STC-03A/528.jpeg",
+            "https://ik.imagekit.io/eo32fcphw/report_eng/tower_c/2026-09-05/STC-03A/530.jpeg"
+          ]
+        }
+      ],
+      "user_id": "4c09c817-8fc3-46b9-83c9-2d4576b2791e"
+    }
+  ],
+  "extraction": {
+    "photo_count": 56,
+    "photos_by_day": {
+      "2026-09-02": [
+        "88.jpeg",
+        "89.jpeg",
+        "90.jpeg",
+        "91.jpeg",
+        "92.jpeg",
+        "93.jpeg",
+        "94.jpeg",
+        "95.jpeg",
+        "97.jpeg",
+        "96.jpeg",
+        "98.jpeg",
+        "99.jpeg",
+        "100.jpeg",
+        "104.jpeg"
+      ],
+      "2026-09-03": [
+        "105.jpeg",
+        "106.jpeg",
+        "107.jpeg",
+        "108.jpeg",
+        "110.jpeg",
+        "109.jpeg",
+        "111.jpeg",
+        "112.jpeg",
+        "113.jpeg",
+        "114.jpeg",
+        "115.jpeg",
+        "116.jpeg",
+        "117.jpeg",
+        "118.jpeg",
+        "119.jpeg"
+      ],
+      "2026-09-04": [
+        "121.jpeg",
+        "120.jpeg",
+        "122.jpeg",
+        "123.jpeg",
+        "125.jpeg",
+        "124.jpeg",
+        "126.jpeg",
+        "127.jpeg",
+        "128.jpeg",
+        "129.jpeg",
+        "130.jpeg",
+        "131.jpeg",
+        "132.jpeg",
+        "133.jpeg",
+        "134.jpeg",
+        "135.jpeg"
+      ],
+      "2026-09-05": [
+        "518.jpeg",
+        "519.jpeg",
+        "520.jpeg",
+        "521.jpeg",
+        "522.jpeg",
+        "523.jpeg",
+        "524.jpeg",
+        "525.jpeg",
+        "526.jpeg",
+        "528.jpeg",
+        "530.jpeg"
+      ]
+    },
+    "notes": [
+      "PDF used as primary source; footer QR images excluded.",
+      "Report dates normalized to noon WIB to prevent UTC day shifts."
+    ]
+  }
+}

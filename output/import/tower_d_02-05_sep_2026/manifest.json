@@ -1,0 +1,335 @@
+{
+  "schema": "report_eng_import_v1",
+  "reports": [
+    {
+      "id": "f609c64c-3055-57a7-84e9-2294e79e7da2",
+      "created_date": "2026-09-02T12:00:00+07:00",
+      "area_kerja": "Tower D",
+      "pic": "Jeffry Hatta | M. Nur",
+      "report_items": [
+        {
+          "id": "5f78837a-6355-5640-8698-7c993cbae92a",
+          "date": "2026-09-02T12:00:00+07:00",
+          "location": "STD-53H",
+          "job": "Pemasangan kran kitchen sink",
+          "description": "Pemasangan selesai.",
+          "imageFiles": [
+            "tower_d_20260902_001.jpg",
+            "tower_d_20260902_002.jpg",
+            "tower_d_20260902_003.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "adc7b533-15d1-5846-a928-6bc42006eafd",
+          "date": "2026-09-02T12:00:00+07:00",
+          "location": "STD-37KL",
+          "job": "Perbaikan nat area shower KM unit K",
+          "description": "Perbaikan selesai. Jika bocor kembali, keramik yang retak harus diganti.",
+          "imageFiles": [
+            "tower_d_20260902_004.jpg",
+            "tower_d_20260902_005.jpg",
+            "tower_d_20260902_006.jpg",
+            "tower_d_20260902_007.jpg",
+            "tower_d_20260902_008.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "0038f286-8953-59e2-ae71-766bbba272a3",
+          "date": "2026-09-02T12:00:00+07:00",
+          "location": "STD-33S",
+          "job": "Perbaikan nat shower dan penutupan lubang knop shower",
+          "description": "Perbaikan pada KM utama yang membocori unit bawah selesai.",
+          "imageFiles": [
+            "tower_d_20260902_009.jpg",
+            "tower_d_20260902_010.jpg",
+            "tower_d_20260902_011.jpg",
+            "tower_d_20260902_012.jpg",
+            "tower_d_20260902_013.jpg",
+            "tower_d_20260902_014.jpg",
+            "tower_d_20260902_015.jpg",
+            "tower_d_20260902_016.jpg",
+            "tower_d_20260902_017.jpg",
+            "tower_d_20260902_018.jpg",
+            "tower_d_20260902_019.jpg",
+            "tower_d_20260902_020.jpg",
+            "tower_d_20260902_021.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "c916c612-fbdf-545a-ac49-8d65a5c43a4a",
+          "date": "2026-09-02T12:00:00+07:00",
+          "location": "STD-30B",
+          "job": "Pemasangan tiga titik lampu dan pengecekan kitchen sink",
+          "description": "Lampu selesai dipasang dan tidak ditemukan kebocoran pada kitchen sink.",
+          "imageFiles": [
+            "tower_d_20260902_022.jpg",
+            "tower_d_20260902_023.jpg",
+            "tower_d_20260902_024.jpg"
+          ],
+          "status": "done"
+        }
+      ],
+      "source_pdf": "Tower D 020926.pdf"
+    },
+    {
+      "id": "3b57f58e-b26d-5e37-bffd-efeb25ffbea7",
+      "created_date": "2026-09-03T12:00:00+07:00",
+      "area_kerja": "Tower D",
+      "pic": "Jeffry Hatta | M. Nur",
+      "report_items": [
+        {
+          "id": "ac09a515-dc52-5383-b41a-0181399b278f",
+          "date": "2026-09-03T12:00:00+07:00",
+          "location": "STD-35G",
+          "job": "Pengecekan exhaust KM mati",
+          "description": "Instalasi listrik aman, tetapi exhaust fan rusak dan diarahkan mengganti material.",
+          "imageFiles": [
+            "tower_d_20260903_001.jpg",
+            "tower_d_20260903_002.jpg",
+            "tower_d_20260903_003.jpg"
+          ],
+          "status": "berlanjut"
+        },
+        {
+          "id": "708e5746-6fa9-595c-9377-4350390f2443",
+          "date": "2026-09-03T12:00:00+07:00",
+          "location": "STD-02S",
+          "job": "Perbaikan closet, nat KM living, jet washer, dan sealant kitchen set",
+          "description": "Nat KM living, jet washer, dan sealant kitchen set selesai. Closet masih memerlukan penggantian gasket.",
+          "imageFiles": [
+            "tower_d_20260903_004.jpg",
+            "tower_d_20260903_005.jpg",
+            "tower_d_20260903_006.jpg",
+            "tower_d_20260903_007.jpg",
+            "tower_d_20260903_008.jpg",
+            "tower_d_20260903_009.jpg",
+            "tower_d_20260903_010.jpg",
+            "tower_d_20260903_011.jpg",
+            "tower_d_20260903_012.jpg",
+            "tower_d_20260903_013.jpg",
+            "tower_d_20260903_014.jpg",
+            "tower_d_20260903_015.jpg",
+            "tower_d_20260903_016.jpg",
+            "tower_d_20260903_017.jpg",
+            "tower_d_20260903_018.jpg",
+            "tower_d_20260903_019.jpg",
+            "tower_d_20260903_020.jpg",
+            "tower_d_20260903_021.jpg",
+            "tower_d_20260903_022.jpg",
+            "tower_d_20260903_023.jpg",
+            "tower_d_20260903_024.jpg",
+            "tower_d_20260903_025.jpg",
+            "tower_d_20260903_026.jpg"
+          ],
+          "status": "berlanjut"
+        }
+      ],
+      "source_pdf": "Tower D 030926.pdf"
+    },
+    {
+      "id": "03da8810-216d-5d79-af5b-72d813d44891",
+      "created_date": "2026-09-04T12:00:00+07:00",
+      "area_kerja": "Tower D",
+      "pic": "Jeffry Hatta | M. Nur",
+      "report_items": [
+        {
+          "id": "bd9f26aa-2cbd-532a-9cdb-59578807eb39",
+          "date": "2026-09-04T12:00:00+07:00",
+          "location": "STD-35R",
+          "job": "Perbaikan plafon KM bekas kebocoran unit atas",
+          "description": "Perbaikan plafon selesai.",
+          "imageFiles": [
+            "tower_d_20260904_001.jpg",
+            "tower_d_20260904_002.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "f8c3e2ec-27d6-5c05-831e-9d1b8030dafe",
+          "date": "2026-09-04T12:00:00+07:00",
+          "location": "STD-06F",
+          "job": "Perbaikan closet bocor, nat shower, dan dinding koridor",
+          "description": "Perbaikan closet dan nat yang membocori unit bawah selesai.",
+          "imageFiles": [
+            "tower_d_20260904_003.jpg",
+            "tower_d_20260904_004.jpg",
+            "tower_d_20260904_005.jpg",
+            "tower_d_20260904_006.jpg",
+            "tower_d_20260904_007.jpg",
+            "tower_d_20260904_008.jpg",
+            "tower_d_20260904_009.jpg",
+            "tower_d_20260904_010.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "f184bf2d-a1d2-56cc-9e68-cf890742c0c4",
+          "date": "2026-09-04T12:00:00+07:00",
+          "location": "STD-55H",
+          "job": "Pengecekan indikasi membocori unit bawah",
+          "description": "Pengecekan dijadwalkan ulang karena tidak ada respons.",
+          "imageFiles": [
+            "tower_d_20260904_011.jpg"
+          ],
+          "status": "reschedule"
+        }
+      ],
+      "source_pdf": "Tower D 040926.pdf"
+    },
+    {
+      "id": "998e4700-3e21-5059-ba2a-44dc6dbff7b3",
+      "created_date": "2026-09-05T12:00:00+07:00",
+      "area_kerja": "Tower D",
+      "pic": "Jeffry Hatta | M. Nur",
+      "report_items": [
+        {
+          "id": "03fd8f86-ca4b-54dc-ad75-b03504dc0c2b",
+          "date": "2026-09-05T12:42:00+07:00",
+          "location": "STD-19D",
+          "job": "Pengecekan kebocoran plafon KM area shower",
+          "description": "Indikasi dari grouting floor drain shower unit atas; perlu pengecekan lanjutan dari unit atas.",
+          "imageFiles": [
+            "tower_d_20260905_001.jpg",
+            "tower_d_20260905_002.jpg"
+          ],
+          "status": "berlanjut"
+        },
+        {
+          "id": "a83b242a-c30b-5434-81ee-695ad3fbdb82",
+          "date": "2026-09-05T12:44:00+07:00",
+          "location": "STD-21D",
+          "job": "Perbaikan plafon KM bekas kebocoran",
+          "description": "Perbaikan selesai.",
+          "imageFiles": [
+            "tower_d_20260905_003.jpg",
+            "tower_d_20260905_004.jpg",
+            "tower_d_20260905_005.jpg",
+            "tower_d_20260905_006.jpg",
+            "tower_d_20260905_007.jpg",
+            "tower_d_20260905_008.jpg",
+            "tower_d_20260905_009.jpg",
+            "tower_d_20260905_010.jpg",
+            "tower_d_20260905_011.jpg",
+            "tower_d_20260905_012.jpg",
+            "tower_d_20260905_013.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "09c5f228-538d-5dc5-8343-3dbb7ca4caf8",
+          "date": "2026-09-05T13:31:00+07:00",
+          "location": "STD-29D",
+          "job": "Pengecekan plafon KM flek",
+          "description": "Area atas plafon kering. Jadwalkan tes gelontor dengan unit atas.",
+          "imageFiles": [
+            "tower_d_20260905_014.jpg",
+            "tower_d_20260905_015.jpg",
+            "tower_d_20260905_016.jpg",
+            "tower_d_20260905_017.jpg"
+          ],
+          "status": "berlanjut"
+        }
+      ],
+      "source_pdf": "Tower D 050926.pdf"
+    }
+  ],
+  "extraction": {
+    "photo_count": 78,
+    "photos_by_day": {
+      "2026-09-02": [
+        "tower_d_20260902_001.jpg",
+        "tower_d_20260902_002.jpg",
+        "tower_d_20260902_003.jpg",
+        "tower_d_20260902_004.jpg",
+        "tower_d_20260902_005.jpg",
+        "tower_d_20260902_006.jpg",
+        "tower_d_20260902_007.jpg",
+        "tower_d_20260902_008.jpg",
+        "tower_d_20260902_009.jpg",
+        "tower_d_20260902_010.jpg",
+        "tower_d_20260902_011.jpg",
+        "tower_d_20260902_012.jpg",
+        "tower_d_20260902_013.jpg",
+        "tower_d_20260902_014.jpg",
+        "tower_d_20260902_015.jpg",
+        "tower_d_20260902_016.jpg",
+        "tower_d_20260902_017.jpg",
+        "tower_d_20260902_018.jpg",
+        "tower_d_20260902_019.jpg",
+        "tower_d_20260902_020.jpg",
+        "tower_d_20260902_021.jpg",
+        "tower_d_20260902_022.jpg",
+        "tower_d_20260902_023.jpg",
+        "tower_d_20260902_024.jpg"
+      ],
+      "2026-09-03": [
+        "tower_d_20260903_001.jpg",
+        "tower_d_20260903_002.jpg",
+        "tower_d_20260903_003.jpg",
+        "tower_d_20260903_004.jpg",
+        "tower_d_20260903_005.jpg",
+        "tower_d_20260903_006.jpg",
+        "tower_d_20260903_007.jpg",
+        "tower_d_20260903_008.jpg",
+        "tower_d_20260903_009.jpg",
+        "tower_d_20260903_010.jpg",
+        "tower_d_20260903_011.jpg",
+        "tower_d_20260903_012.jpg",
+        "tower_d_20260903_013.jpg",
+        "tower_d_20260903_014.jpg",
+        "tower_d_20260903_015.jpg",
+        "tower_d_20260903_016.jpg",
+        "tower_d_20260903_017.jpg",
+        "tower_d_20260903_018.jpg",
+        "tower_d_20260903_019.jpg",
+        "tower_d_20260903_020.jpg",
+        "tower_d_20260903_021.jpg",
+        "tower_d_20260903_022.jpg",
+        "tower_d_20260903_023.jpg",
+        "tower_d_20260903_024.jpg",
+        "tower_d_20260903_025.jpg",
+        "tower_d_20260903_026.jpg"
+      ],
+      "2026-09-04": [
+        "tower_d_20260904_001.jpg",
+        "tower_d_20260904_002.jpg",
+        "tower_d_20260904_003.jpg",
+        "tower_d_20260904_004.jpg",
+        "tower_d_20260904_005.jpg",
+        "tower_d_20260904_006.jpg",
+        "tower_d_20260904_007.jpg",
+        "tower_d_20260904_008.jpg",
+        "tower_d_20260904_009.jpg",
+        "tower_d_20260904_010.jpg",
+        "tower_d_20260904_011.jpg"
+      ],
+      "2026-09-05": [
+        "tower_d_20260905_001.jpg",
+        "tower_d_20260905_002.jpg",
+        "tower_d_20260905_003.jpg",
+        "tower_d_20260905_004.jpg",
+        "tower_d_20260905_005.jpg",
+        "tower_d_20260905_006.jpg",
+        "tower_d_20260905_007.jpg",
+        "tower_d_20260905_008.jpg",
+        "tower_d_20260905_009.jpg",
+        "tower_d_20260905_010.jpg",
+        "tower_d_20260905_011.jpg",
+        "tower_d_20260905_012.jpg",
+        "tower_d_20260905_013.jpg",
+        "tower_d_20260905_014.jpg",
+        "tower_d_20260905_015.jpg",
+        "tower_d_20260905_016.jpg",
+        "tower_d_20260905_017.jpg"
+      ]
+    },
+    "notes": [
+      "PDF used as primary source; footer QR images excluded.",
+      "Source PDFs for 2-4 September do not expose original photo filenames; deterministic names were assigned.",
+      "Report dates normalized to noon WIB."
+    ]
+  }
+}

@@ -1,8 +1,10 @@
+import 'package:report_tares/utils/report_time.dart';
 import 'dart:convert';
 import 'dart:developer' as developer;
 import 'dart:io' as io;
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
+import 'package:image/image.dart' as img;
 import 'package:intl/intl.dart';
 import 'package:pdf/pdf.dart';
 import 'package:pdf/widgets.dart' as pw;
@@ -11,7 +13,38 @@ import 'package:report_tares/models/daily_report.dart';
 import 'package:report_tares/models/pdf_template_config.dart';
 import 'package:report_tares/models/report_item.dart';
 
+// Run photo processing outside the UI isolate on native platforms.
+Uint8List _optimizePdfPhoto(Uint8List bytes) {
+  try {
+    final decoded = img.decodeImage(bytes);
+    if (decoded == null) return bytes;
+    var photo = img.bakeOrientation(decoded);
+    const maxSide = 720;
+    if (photo.width > maxSide || photo.height > maxSide) {
+      photo = img.copyResize(
+        photo,
+        width: photo.width >= photo.height ? maxSide : null,
+        height: photo.height > photo.width ? maxSide : null,
+        interpolation: img.Interpolation.average,
+      );
+    }
+    // Encode as compressed JPEG (optimal size for PDF documentation)
+    final optimized = Uint8List.fromList(img.encodeJpg(photo, quality: 68));
+    return optimized.length < bytes.length ? optimized : bytes;
+  } catch (_) {
+    return bytes;
+  }
+}
+
 class PdfService {
+  static const int _imageLoadConcurrency = 8;
+  static final Map<String, Future<pw.MemoryImage?>> _imageCache = {};
+
+  static String filenameForReport(DailyReportEntry report) {
+    final title = report.title.replaceAll(RegExp(r'[^a-zA-Z0-9_-]'), '_');
+    return '${title}_${_formatDateForFilename(report.createdDate)}.pdf';
+  }
+
   /// Generate document bytes based on template configuration
   static Future<Uint8List> generatePdfBytes({
     required DailyReportEntry report,
@@ -20,17 +53,13 @@ class PdfService {
     final pdf = pw.Document(
       title: '${report.title} - Laporan Lapangan',
       author: config.companyName,
+      deflate: io.zlib.encode,
     );
 
-    // Preload all item images safely
-    final Map<String, pw.MemoryImage?> loadedImages = {};
-    for (final item in report.reportItems) {
-      for (final path in item.imagePaths) {
-        if (!loadedImages.containsKey(path)) {
-          loadedImages[path] = await _loadPdfImage(path);
-        }
-      }
-    }
+    // Download independent photos concurrently. The futures are cached so a
+    // template or colour change rebuilds the PDF without fetching every photo
+    // again. Batches keep memory/network pressure predictable on mobile.
+    final loadedImages = await _loadPdfImages(report);
 
     // Determine template
     switch (config.template) {
@@ -57,8 +86,7 @@ class PdfService {
     required PdfExportConfig config,
   }) async {
     final bytes = await generatePdfBytes(report: report, config: config);
-    final filename =
-        '${report.title.replaceAll(RegExp(r'[^a-zA-Z0-9_-]'), '_')}_${_formatDateForFilename(report.createdDate)}.pdf';
+    final filename = filenameForReport(report);
     await Printing.layoutPdf(
       onLayout: (PdfPageFormat format) async => bytes,
       name: filename,
@@ -71,8 +99,7 @@ class PdfService {
     required PdfExportConfig config,
   }) async {
     final bytes = await generatePdfBytes(report: report, config: config);
-    final filename =
-        '${report.title.replaceAll(RegExp(r'[^a-zA-Z0-9_-]'), '_')}_${_formatDateForFilename(report.createdDate)}.pdf';
+    final filename = filenameForReport(report);
     await Printing.sharePdf(bytes: bytes, filename: filename);
   }
 
@@ -92,7 +119,8 @@ class PdfService {
       pw.MultiPage(
         pageFormat: PdfPageFormat.a4,
         margin: const pw.EdgeInsets.symmetric(horizontal: 20, vertical: 20),
-        header: (context) => _buildHeader(report, config, primaryColor, lightBg),
+        header: (context) =>
+            _buildHeader(report, config, primaryColor, lightBg),
         footer: (context) => _buildFooter(context, config),
         build: (pw.Context context) {
           final List<pw.Widget> widgets = [];
@@ -106,7 +134,7 @@ class PdfService {
             final item = report.reportItems[i];
             widgets.add(
               _buildCompactItemWidget(
-                item: item,
+                item: item.copyWith(imagePaths: const []),
                 index: i + 1,
                 config: config,
                 loadedImages: loadedImages,
@@ -114,6 +142,8 @@ class PdfService {
                 lightBg: lightBg,
               ),
             );
+            widgets.addAll(
+                _buildPaginatedPhotos(item, i + 1, config, loadedImages));
             widgets.add(pw.SizedBox(height: 14));
           }
 
@@ -139,7 +169,8 @@ class PdfService {
       pw.MultiPage(
         pageFormat: PdfPageFormat.a4,
         margin: const pw.EdgeInsets.symmetric(horizontal: 20, vertical: 20),
-        header: (context) => _buildHeader(report, config, primaryColor, lightBg),
+        header: (context) =>
+            _buildHeader(report, config, primaryColor, lightBg),
         footer: (context) => _buildFooter(context, config),
         build: (pw.Context context) {
           final List<pw.Widget> widgets = [];
@@ -153,7 +184,7 @@ class PdfService {
             final item = report.reportItems[i];
             widgets.add(
               _buildDetailedCardItem(
-                item: item,
+                item: item.copyWith(imagePaths: const []),
                 index: i + 1,
                 config: config,
                 loadedImages: loadedImages,
@@ -161,6 +192,8 @@ class PdfService {
                 lightBg: lightBg,
               ),
             );
+            widgets.addAll(
+                _buildPaginatedPhotos(item, i + 1, config, loadedImages));
             widgets.add(pw.SizedBox(height: 14));
           }
 
@@ -186,7 +219,8 @@ class PdfService {
       pw.MultiPage(
         pageFormat: PdfPageFormat.a4,
         margin: const pw.EdgeInsets.symmetric(horizontal: 20, vertical: 20),
-        header: (context) => _buildHeader(report, config, primaryColor, lightBg),
+        header: (context) =>
+            _buildHeader(report, config, primaryColor, lightBg),
         footer: (context) => _buildFooter(context, config),
         build: (pw.Context context) {
           final List<pw.Widget> widgets = [];
@@ -213,11 +247,12 @@ class PdfService {
           // Table Content Rows
           for (int i = 0; i < report.reportItems.length; i++) {
             final item = report.reportItems[i];
-            final rowColor = (i % 2 == 0) ? PdfColors.white : PdfColor.fromInt(0xFFF9FAFB);
+            final rowColor =
+                (i % 2 == 0) ? PdfColors.white : PdfColor.fromInt(0xFFF9FAFB);
 
             // Build photo thumbnails in table cell
             final List<pw.Widget> thumbs = [];
-            for (final path in item.imagePaths.take(4)) {
+            for (final path in item.imagePaths.take(6)) {
               final img = loadedImages[path];
               if (img != null) {
                 thumbs.add(
@@ -226,7 +261,8 @@ class PdfService {
                     height: 60,
                     margin: const pw.EdgeInsets.all(2),
                     decoration: pw.BoxDecoration(
-                      border: pw.Border.all(color: PdfColors.grey300, width: 0.5),
+                      border:
+                          pw.Border.all(color: PdfColors.grey300, width: 0.5),
                     ),
                     child: pw.Image(img, fit: pw.BoxFit.cover),
                   ),
@@ -238,7 +274,8 @@ class PdfService {
                 ? pw.Wrap(spacing: 3, runSpacing: 3, children: thumbs)
                 : pw.Text(
                     'Tidak ada foto',
-                    style: const pw.TextStyle(fontSize: 11, color: PdfColors.grey600),
+                    style: const pw.TextStyle(
+                        fontSize: 11, color: PdfColors.grey600),
                   );
 
             tableRows.add(
@@ -290,7 +327,8 @@ class PdfService {
                           pw.SizedBox(height: 3),
                           pw.Text(
                             'Cuaca: ${item.weatherCondition}',
-                            style: const pw.TextStyle(fontSize: 10.5, color: PdfColors.grey700),
+                            style: const pw.TextStyle(
+                                fontSize: 10.5, color: PdfColors.grey700),
                           ),
                         ],
                       ],
@@ -306,11 +344,14 @@ class PdfService {
                       crossAxisAlignment: pw.CrossAxisAlignment.start,
                       children: [
                         _buildStatusBadge(item.status),
-                        if (config.showNotes && item.notes != null && item.notes!.isNotEmpty) ...[
+                        if (config.showNotes &&
+                            item.notes != null &&
+                            item.notes!.isNotEmpty) ...[
                           pw.SizedBox(height: 5),
                           pw.Text(
                             item.notes!,
-                            style: const pw.TextStyle(fontSize: 11, color: PdfColors.grey800),
+                            style: const pw.TextStyle(
+                                fontSize: 11, color: PdfColors.grey800),
                           ),
                         ],
                       ],
@@ -355,7 +396,8 @@ class PdfService {
       pw.MultiPage(
         pageFormat: PdfPageFormat.a4,
         margin: const pw.EdgeInsets.symmetric(horizontal: 20, vertical: 20),
-        header: (context) => _buildExecutiveHeader(report, config, primaryColor, lightBg),
+        header: (context) =>
+            _buildExecutiveHeader(report, config, primaryColor, lightBg),
         footer: (context) => _buildFooter(context, config),
         build: (pw.Context context) {
           final List<pw.Widget> widgets = [];
@@ -369,7 +411,7 @@ class PdfService {
             final item = report.reportItems[i];
             widgets.add(
               _buildExecutiveCardItem(
-                item: item,
+                item: item.copyWith(imagePaths: const []),
                 index: i + 1,
                 config: config,
                 loadedImages: loadedImages,
@@ -377,6 +419,8 @@ class PdfService {
                 lightBg: lightBg,
               ),
             );
+            widgets.addAll(
+                _buildPaginatedPhotos(item, i + 1, config, loadedImages));
             widgets.add(pw.SizedBox(height: 14));
           }
 
@@ -396,13 +440,15 @@ class PdfService {
     PdfColor primaryColor,
     PdfColor lightBg,
   ) {
-    final picName = config.inspectorName.isNotEmpty
+    final rawPicName = config.inspectorName.isNotEmpty
         ? config.inspectorName
         : ((report.pic != null && report.pic!.isNotEmpty)
             ? report.pic!
-            : (report.reportItems.isNotEmpty && report.reportItems.first.assignedTo != null
+            : (report.reportItems.isNotEmpty &&
+                    report.reportItems.first.assignedTo != null
                 ? report.reportItems.first.assignedTo!
                 : 'Belum Ditentukan'));
+    final picName = formatPicNames(rawPicName);
 
     return pw.Container(
       margin: const pw.EdgeInsets.only(bottom: 14),
@@ -423,7 +469,8 @@ class PdfService {
                   crossAxisAlignment: pw.CrossAxisAlignment.center,
                   children: [
                     pw.Container(
-                      padding: const pw.EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                      padding: const pw.EdgeInsets.symmetric(
+                          horizontal: 8, vertical: 4),
                       decoration: pw.BoxDecoration(
                         color: primaryColor,
                       ),
@@ -473,8 +520,8 @@ class PdfService {
                     pw.Expanded(
                       child: pw.Text(
                         picName,
-                        style: const pw.TextStyle(fontSize: 11.5, color: PdfColors.grey900),
-                        maxLines: 1,
+                        style: const pw.TextStyle(
+                            fontSize: 11.5, color: PdfColors.grey900),
                       ),
                     ),
                   ],
@@ -487,7 +534,8 @@ class PdfService {
             crossAxisAlignment: pw.CrossAxisAlignment.end,
             children: [
               pw.Container(
-                padding: const pw.EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+                padding:
+                    const pw.EdgeInsets.symmetric(horizontal: 10, vertical: 6),
                 decoration: pw.BoxDecoration(
                   color: PdfColors.white,
                   border: pw.Border.all(color: primaryColor, width: 0.9),
@@ -497,7 +545,8 @@ class PdfService {
                   children: [
                     pw.Text(
                       'Tanggal Laporan:',
-                      style: const pw.TextStyle(fontSize: 8.5, color: PdfColors.grey700),
+                      style: const pw.TextStyle(
+                          fontSize: 8.5, color: PdfColors.grey700),
                     ),
                     pw.SizedBox(height: 2),
                     pw.Text(
@@ -514,7 +563,8 @@ class PdfService {
               pw.SizedBox(height: 4),
               pw.Text(
                 'Total: ${report.reportItems.length} Pekerjaan',
-                style: const pw.TextStyle(fontSize: 10.5, color: PdfColors.grey700),
+                style: const pw.TextStyle(
+                    fontSize: 10.5, color: PdfColors.grey700),
               ),
             ],
           ),
@@ -529,13 +579,15 @@ class PdfService {
     PdfColor primaryColor,
     PdfColor lightBg,
   ) {
-    final picName = config.inspectorName.isNotEmpty
+    final rawPicName = config.inspectorName.isNotEmpty
         ? config.inspectorName
         : ((report.pic != null && report.pic!.isNotEmpty)
             ? report.pic!
-            : (report.reportItems.isNotEmpty && report.reportItems.first.assignedTo != null
+            : (report.reportItems.isNotEmpty &&
+                    report.reportItems.first.assignedTo != null
                 ? report.reportItems.first.assignedTo!
                 : 'Belum Ditentukan'));
+    final picName = formatPicNames(rawPicName);
 
     return pw.Container(
       margin: const pw.EdgeInsets.only(bottom: 14),
@@ -573,7 +625,8 @@ class PdfService {
                 pw.SizedBox(height: 4),
                 pw.Text(
                   'Penanggung Jawab: $picName',
-                  style: const pw.TextStyle(fontSize: 10.5, color: PdfColors.white),
+                  style: const pw.TextStyle(
+                      fontSize: 10.5, color: PdfColors.white),
                 ),
               ],
             ),
@@ -617,13 +670,14 @@ class PdfService {
       margin: const pw.EdgeInsets.only(top: 10),
       padding: const pw.EdgeInsets.only(top: 6),
       decoration: const pw.BoxDecoration(
-        border: pw.Border(top: pw.BorderSide(color: PdfColors.grey300, width: 0.6)),
+        border:
+            pw.Border(top: pw.BorderSide(color: PdfColors.grey300, width: 0.6)),
       ),
       child: pw.Row(
         mainAxisAlignment: pw.MainAxisAlignment.spaceBetween,
         children: [
           pw.Text(
-            '${config.companyName} • Daily Report Apps by Soleh',
+            '${config.companyName} - report_eng Apps by Soleh',
             style: const pw.TextStyle(fontSize: 9, color: PdfColors.grey600),
           ),
           pw.Text(
@@ -672,15 +726,20 @@ class PdfService {
 
     return pw.Row(
       children: [
-        _buildMetricChip('Total Tugas', '${report.reportItems.length}', primaryColor, lightBg),
+        _buildMetricChip('Total Tugas', '${report.reportItems.length}',
+            primaryColor, lightBg),
         pw.SizedBox(width: 6),
-        _buildMetricChip('Done', '$doneCount', PdfColors.green700, PdfColor.fromInt(0xFFECFDF5)),
+        _buildMetricChip('Done', '$doneCount', PdfColors.green700,
+            PdfColor.fromInt(0xFFECFDF5)),
         pw.SizedBox(width: 6),
-        _buildMetricChip('Berlanjut', '$berlanjutCount', PdfColors.blue700, PdfColor.fromInt(0xFFEFF6FF)),
+        _buildMetricChip('Berlanjut', '$berlanjutCount', PdfColors.blue700,
+            PdfColor.fromInt(0xFFEFF6FF)),
         pw.SizedBox(width: 6),
-        _buildMetricChip('Reschedule', '$rescheduleCount', PdfColor.fromInt(0xFFD97706), PdfColor.fromInt(0xFFFFFBEB)),
+        _buildMetricChip('Reschedule', '$rescheduleCount',
+            PdfColor.fromInt(0xFFD97706), PdfColor.fromInt(0xFFFFFBEB)),
         pw.SizedBox(width: 6),
-        _buildMetricChip('Cancel', '$cancelCount', PdfColors.red700, PdfColor.fromInt(0xFFFEF2F2)),
+        _buildMetricChip('Cancel', '$cancelCount', PdfColors.red700,
+            PdfColor.fromInt(0xFFFEF2F2)),
       ],
     );
   }
@@ -703,11 +762,17 @@ class PdfService {
           children: [
             pw.Text(
               label,
-              style: pw.TextStyle(fontSize: 8.5, color: textColor, fontWeight: pw.FontWeight.bold),
+              style: pw.TextStyle(
+                  fontSize: 8.5,
+                  color: textColor,
+                  fontWeight: pw.FontWeight.bold),
             ),
             pw.Text(
               count,
-              style: pw.TextStyle(fontSize: 11, color: textColor, fontWeight: pw.FontWeight.bold),
+              style: pw.TextStyle(
+                  fontSize: 11,
+                  color: textColor,
+                  fontWeight: pw.FontWeight.bold),
             ),
           ],
         ),
@@ -730,7 +795,8 @@ class PdfService {
     final int photosPerRow = config.photosPerRow.clamp(1, 4);
     final double cardWidth = 555; // A4 printable width with 20pt margins
     final double availableWidth = cardWidth - 20;
-    final double photoWidth = (availableWidth - ((photosPerRow - 1) * 8)) / photosPerRow;
+    final double photoWidth =
+        (availableWidth - ((photosPerRow - 1) * 8)) / photosPerRow;
     final double photoHeight = photoWidth * 0.72;
 
     final List<pw.Widget> imageWidgets = [];
@@ -764,7 +830,8 @@ class PdfService {
             padding: const pw.EdgeInsets.symmetric(horizontal: 10, vertical: 7),
             decoration: pw.BoxDecoration(
               color: lightBg,
-              border: pw.Border(bottom: pw.BorderSide(color: primaryColor, width: 0.6)),
+              border: pw.Border(
+                  bottom: pw.BorderSide(color: primaryColor, width: 0.6)),
             ),
             child: pw.Row(
               mainAxisAlignment: pw.MainAxisAlignment.spaceBetween,
@@ -793,7 +860,9 @@ class PdfService {
                       pw.SizedBox(width: 8),
                       pw.Expanded(
                         child: pw.Text(
-                          item.location.isNotEmpty ? item.location : 'Item #$index',
+                          item.location.isNotEmpty
+                              ? item.location
+                              : 'Item #$index',
                           style: pw.TextStyle(
                             fontSize: 11.5,
                             fontWeight: pw.FontWeight.bold,
@@ -821,36 +890,46 @@ class PdfService {
                   style: const pw.TextStyle(fontSize: 12),
                 ),
                 if (config.showWeatherAndEquip &&
-                    ((item.weatherCondition != null && item.weatherCondition!.isNotEmpty) ||
-                        (item.equipmentUsed != null && item.equipmentUsed!.isNotEmpty))) ...[
+                    ((item.weatherCondition != null &&
+                            item.weatherCondition!.isNotEmpty) ||
+                        (item.equipmentUsed != null &&
+                            item.equipmentUsed!.isNotEmpty))) ...[
                   pw.SizedBox(height: 5),
                   pw.Row(
                     children: [
-                      if (item.weatherCondition != null && item.weatherCondition!.isNotEmpty)
+                      if (item.weatherCondition != null &&
+                          item.weatherCondition!.isNotEmpty)
                         pw.Text(
                           'Cuaca: ${item.weatherCondition}    ',
-                          style: const pw.TextStyle(fontSize: 11, color: PdfColors.grey700),
+                          style: const pw.TextStyle(
+                              fontSize: 11, color: PdfColors.grey700),
                         ),
-                      if (item.equipmentUsed != null && item.equipmentUsed!.isNotEmpty)
+                      if (item.equipmentUsed != null &&
+                          item.equipmentUsed!.isNotEmpty)
                         pw.Text(
                           'Alat: ${item.equipmentUsed}',
-                          style: const pw.TextStyle(fontSize: 11, color: PdfColors.grey700),
+                          style: const pw.TextStyle(
+                              fontSize: 11, color: PdfColors.grey700),
                         ),
                     ],
                   ),
                 ],
-                if (config.showNotes && item.notes != null && item.notes!.isNotEmpty) ...[
+                if (config.showNotes &&
+                    item.notes != null &&
+                    item.notes!.isNotEmpty) ...[
                   pw.SizedBox(height: 6),
                   pw.Container(
                     width: double.infinity,
                     padding: const pw.EdgeInsets.all(6),
                     decoration: pw.BoxDecoration(
                       color: PdfColor.fromInt(0xFFF9FAFB),
-                      border: pw.Border.all(color: PdfColors.grey200, width: 0.5),
+                      border:
+                          pw.Border.all(color: PdfColors.grey200, width: 0.5),
                     ),
                     child: pw.Text(
                       'Catatan: ${item.notes}',
-                      style: const pw.TextStyle(fontSize: 11, color: PdfColors.grey800),
+                      style: const pw.TextStyle(
+                          fontSize: 11, color: PdfColors.grey800),
                     ),
                   ),
                 ],
@@ -917,7 +996,8 @@ class PdfService {
             padding: const pw.EdgeInsets.symmetric(horizontal: 12, vertical: 8),
             decoration: pw.BoxDecoration(
               color: lightBg,
-              border: pw.Border(bottom: pw.BorderSide(color: primaryColor, width: 0.6)),
+              border: pw.Border(
+                  bottom: pw.BorderSide(color: primaryColor, width: 0.6)),
             ),
             child: pw.Row(
               mainAxisAlignment: pw.MainAxisAlignment.spaceBetween,
@@ -926,7 +1006,8 @@ class PdfService {
                   child: pw.Row(
                     children: [
                       pw.Container(
-                        padding: const pw.EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                        padding: const pw.EdgeInsets.symmetric(
+                            horizontal: 8, vertical: 3),
                         decoration: pw.BoxDecoration(
                           color: primaryColor,
                         ),
@@ -942,7 +1023,9 @@ class PdfService {
                       pw.SizedBox(width: 8),
                       pw.Expanded(
                         child: pw.Text(
-                          item.location.isNotEmpty ? item.location : 'Lokasi tidak ditentukan',
+                          item.location.isNotEmpty
+                              ? item.location
+                              : 'Lokasi tidak ditentukan',
                           style: pw.TextStyle(
                             fontSize: 12,
                             fontWeight: pw.FontWeight.bold,
@@ -967,7 +1050,10 @@ class PdfService {
               children: [
                 pw.Text(
                   'Uraian Pekerjaan:',
-                  style: pw.TextStyle(fontSize: 11.5, fontWeight: pw.FontWeight.bold, color: PdfColors.grey800),
+                  style: pw.TextStyle(
+                      fontSize: 11.5,
+                      fontWeight: pw.FontWeight.bold,
+                      color: PdfColors.grey800),
                 ),
                 pw.SizedBox(height: 3),
                 pw.Text(
@@ -999,11 +1085,14 @@ class PdfService {
                         child: pw.Column(
                           crossAxisAlignment: pw.CrossAxisAlignment.start,
                           children: [
-                            if (item.weatherCondition != null && item.weatherCondition!.isNotEmpty)
+                            if (item.weatherCondition != null &&
+                                item.weatherCondition!.isNotEmpty)
                               _buildInfoText('Cuaca', item.weatherCondition!),
-                            if (item.equipmentUsed != null && item.equipmentUsed!.isNotEmpty)
+                            if (item.equipmentUsed != null &&
+                                item.equipmentUsed!.isNotEmpty)
                               _buildInfoText('Alat', item.equipmentUsed!),
-                            if (item.materialsUsed != null && item.materialsUsed!.isNotEmpty)
+                            if (item.materialsUsed != null &&
+                                item.materialsUsed!.isNotEmpty)
                               _buildInfoText('Material', item.materialsUsed!),
                           ],
                         ),
@@ -1012,16 +1101,22 @@ class PdfService {
                   ),
                 ),
 
-                if (config.showNotes && item.notes != null && item.notes!.isNotEmpty) ...[
+                if (config.showNotes &&
+                    item.notes != null &&
+                    item.notes!.isNotEmpty) ...[
                   pw.SizedBox(height: 8),
                   pw.Text(
                     'Catatan / Temuan:',
-                    style: pw.TextStyle(fontSize: 11.5, fontWeight: pw.FontWeight.bold, color: PdfColors.grey800),
+                    style: pw.TextStyle(
+                        fontSize: 11.5,
+                        fontWeight: pw.FontWeight.bold,
+                        color: PdfColors.grey800),
                   ),
                   pw.SizedBox(height: 3),
                   pw.Text(
                     item.notes!,
-                    style: const pw.TextStyle(fontSize: 11.5, color: PdfColors.grey900),
+                    style: const pw.TextStyle(
+                        fontSize: 11.5, color: PdfColors.grey900),
                   ),
                 ],
 
@@ -1029,7 +1124,10 @@ class PdfService {
                   pw.SizedBox(height: 10),
                   pw.Text(
                     'Dokumentasi Foto:',
-                    style: pw.TextStyle(fontSize: 11.5, fontWeight: pw.FontWeight.bold, color: primaryColor),
+                    style: pw.TextStyle(
+                        fontSize: 11.5,
+                        fontWeight: pw.FontWeight.bold,
+                        color: primaryColor),
                   ),
                   pw.SizedBox(height: 5),
                   pw.Wrap(
@@ -1094,7 +1192,7 @@ class PdfService {
               children: [
                 pw.Expanded(
                   child: pw.Text(
-                    '#$index • ${item.location.isNotEmpty ? item.location : 'Aktivitas Lapangan'}',
+                    '#$index - ${item.location.isNotEmpty ? item.location : 'Aktivitas Lapangan'}',
                     style: pw.TextStyle(
                       fontSize: 11.5,
                       fontWeight: pw.FontWeight.bold,
@@ -1114,20 +1212,26 @@ class PdfService {
               children: [
                 pw.Text(
                   item.job,
-                  style: pw.TextStyle(fontSize: 12, fontWeight: pw.FontWeight.bold),
+                  style: pw.TextStyle(
+                      fontSize: 12, fontWeight: pw.FontWeight.bold),
                 ),
-                if (config.showNotes && item.notes != null && item.notes!.isNotEmpty) ...[
+                if (config.showNotes &&
+                    item.notes != null &&
+                    item.notes!.isNotEmpty) ...[
                   pw.SizedBox(height: 4),
                   pw.Text(
                     'Catatan: ${item.notes}',
-                    style: const pw.TextStyle(fontSize: 11, color: PdfColors.grey800),
+                    style: const pw.TextStyle(
+                        fontSize: 11, color: PdfColors.grey800),
                   ),
                 ],
-                if (item.issuesEncountered != null && item.issuesEncountered!.isNotEmpty) ...[
+                if (item.issuesEncountered != null &&
+                    item.issuesEncountered!.isNotEmpty) ...[
                   pw.SizedBox(height: 4),
                   pw.Text(
                     'Kendala: ${item.issuesEncountered}',
-                    style: const pw.TextStyle(fontSize: 11, color: PdfColors.red700),
+                    style: const pw.TextStyle(
+                        fontSize: 11, color: PdfColors.red700),
                   ),
                 ],
                 if (thumbs.isNotEmpty) ...[
@@ -1144,6 +1248,56 @@ class PdfService {
         ],
       ),
     );
+  }
+
+  /// Each photo row is a direct MultiPage child so a large gallery can
+  /// continue onto the next page instead of retrying an oversized card.
+  static List<pw.Widget> _buildPaginatedPhotos(
+    ReportItem item,
+    int index,
+    PdfExportConfig config,
+    Map<String, pw.MemoryImage?> images,
+  ) {
+    final photos = item.imagePaths
+        .map((path) => images[path])
+        .whereType<pw.MemoryImage>()
+        .toList();
+    final columns = config.template == PdfTemplateType.compactGrid
+        ? config.photosPerRow.clamp(1, 4)
+        : config.template == PdfTemplateType.executiveModern
+            ? 3
+            : 2;
+    const gap = 8.0;
+    final width = (PdfPageFormat.a4.width - 40 - (columns - 1) * gap) / columns;
+    final height =
+        config.template == PdfTemplateType.detailedCard ? 165.0 : width * 0.72;
+    final result = <pw.Widget>[];
+    for (var start = 0; start < photos.length; start += columns) {
+      final end = (start + columns).clamp(0, photos.length);
+      result.add(pw.Inseparable(
+          child: pw.Container(
+        padding: const pw.EdgeInsets.only(top: 8),
+        child: pw
+            .Column(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
+          pw.Text('Item #$index - Foto ${start + 1}-$end dari ${photos.length}',
+              style: const pw.TextStyle(fontSize: 9, color: PdfColors.grey700)),
+          pw.SizedBox(height: 4),
+          pw.Row(children: [
+            for (var i = start; i < end; i++) ...[
+              if (i > start) pw.SizedBox(width: gap),
+              pw.Container(
+                  width: width,
+                  height: height,
+                  decoration: pw.BoxDecoration(
+                      border:
+                          pw.Border.all(color: PdfColors.grey300, width: 0.5)),
+                  child: pw.Image(photos[i], fit: pw.BoxFit.cover)),
+            ],
+          ]),
+        ]),
+      )));
+    }
+    return result;
   }
 
   // ==========================================
@@ -1175,7 +1329,10 @@ class PdfService {
           children: [
             pw.TextSpan(
               text: '$label: ',
-              style: pw.TextStyle(fontSize: 10.5, fontWeight: pw.FontWeight.bold, color: PdfColors.grey800),
+              style: pw.TextStyle(
+                  fontSize: 10.5,
+                  fontWeight: pw.FontWeight.bold,
+                  color: PdfColors.grey800),
             ),
             pw.TextSpan(
               text: value,
@@ -1223,6 +1380,33 @@ class PdfService {
   }
 
   /// Safely load an image from Data URL, URL, or local path
+  static Future<Map<String, pw.MemoryImage?>> _loadPdfImages(
+      DailyReportEntry report) async {
+    final paths = <String>{
+      for (final item in report.reportItems) ...item.imagePaths,
+    }.where((path) => path.isNotEmpty).toList(growable: false);
+    final loaded = <String, pw.MemoryImage?>{};
+    for (var start = 0; start < paths.length; start += _imageLoadConcurrency) {
+      final proposedEnd = start + _imageLoadConcurrency;
+      final end = proposedEnd < paths.length ? proposedEnd : paths.length;
+      final batch = paths.sublist(start, end);
+      final images = await Future.wait(batch.map(_cachedPdfImage));
+      for (var index = 0; index < batch.length; index++) {
+        loaded[batch[index]] = images[index];
+      }
+    }
+    return loaded;
+  }
+
+  static Future<pw.MemoryImage?> _cachedPdfImage(String path) {
+    return _imageCache.putIfAbsent(path, () async {
+      final image = await _loadPdfImage(path);
+      // Allow transient network failures to be retried on the next rebuild.
+      if (image == null) _imageCache.remove(path);
+      return image;
+    });
+  }
+
   static Future<pw.MemoryImage?> _loadPdfImage(String path) async {
     try {
       if (path.isEmpty) return null;
@@ -1230,12 +1414,20 @@ class PdfService {
       Uint8List? bytes;
       if (path.startsWith('data:')) {
         final commaIndex = path.indexOf(',');
-        final base64String = commaIndex != -1 ? path.substring(commaIndex + 1) : path;
+        final base64String =
+            commaIndex != -1 ? path.substring(commaIndex + 1) : path;
         bytes = base64Decode(base64String);
       } else if (path.startsWith('http://') ||
           path.startsWith('https://') ||
           path.startsWith('blob:')) {
-        final response = await http.get(Uri.parse(path)).timeout(const Duration(seconds: 8));
+        var fetchUrl = path;
+        // If ImageKit URL, request optimized thumbnail from CDN directly
+        if (path.contains('imagekit.io') && !path.contains('?tr=')) {
+          fetchUrl = '$path?tr=w-720,q-70';
+        }
+        final response = await http
+            .get(Uri.parse(fetchUrl))
+            .timeout(const Duration(seconds: 8));
         if (response.statusCode == 200) {
           bytes = response.bodyBytes;
         }
@@ -1247,7 +1439,10 @@ class PdfService {
       }
 
       if (bytes != null && bytes.isNotEmpty) {
-        return pw.MemoryImage(bytes);
+        // ImageKit already returns a resized/compressed image. Decoding and
+        // recompressing that response in a new isolate adds substantial delay.
+        if (path.contains('imagekit.io')) return pw.MemoryImage(bytes);
+        return pw.MemoryImage(await compute(_optimizePdfPhoto, bytes));
       }
       return null;
     } catch (e) {
@@ -1257,10 +1452,10 @@ class PdfService {
   }
 
   static String _formatDate(DateTime date) {
-    return DateFormat('dd MMMM yyyy', 'id_ID').format(date);
+    return DateFormat('dd MMMM yyyy', 'id_ID').format(ReportTime.wibDateOnly(date));
   }
 
   static String _formatDateForFilename(DateTime date) {
-    return DateFormat('yyyyMMdd').format(date);
+    return DateFormat('yyyyMMdd').format(ReportTime.wibDateOnly(date));
   }
 }

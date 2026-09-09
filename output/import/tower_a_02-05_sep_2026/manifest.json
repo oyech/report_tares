@@ -1,0 +1,384 @@
+{
+  "schema": "report_eng_import_v1",
+  "reports": [
+    {
+      "id": "e5d12dfe-0b95-545a-87b2-1e1e128aedd2",
+      "created_date": "2026-09-02T00:00:00+07:00",
+      "area_kerja": "Tower A",
+      "pic": "Baban Subandi | Asep Lugita",
+      "report_items": [
+        {
+          "id": "6bdab64b-cec8-556d-9070-87f79ffa66f0",
+          "date": "2026-09-02T09:30:00+07:00",
+          "location": "CTA-06L",
+          "job": "Pengecekan kamar utama dan kamar ART: indikasi rembes; keramik dinding KM living retak/hampir copot",
+          "description": "Keramik dinding area shower rusak 2 pcs; plafon KM utama kering; dinding kamar ART lembap, indikasi dari nat KM living/KM anak dan closet KM living bocor. Jadwalkan perbaikan.",
+          "imageFiles": [
+            "97.jpg",
+            "109.jpg",
+            "98.jpg",
+            "99.jpg",
+            "110.jpeg"
+          ],
+          "status": "berlanjut"
+        },
+        {
+          "id": "b070058e-1cb3-5f89-9665-349c811fe91b",
+          "date": "2026-09-02T10:00:00+07:00",
+          "location": "CTA-19E",
+          "job": "Pemasangan diverter kran mixing shower KM utama",
+          "description": "Pemasangan selesai.",
+          "imageFiles": [
+            "100.jpg",
+            "102.jpg",
+            "101.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "a63cceb1-d28e-5e4b-8ba8-b3a14aaa23fd",
+          "date": "2026-09-02T13:30:00+07:00",
+          "location": "CTA-56F",
+          "job": "Perbaikan nat KM anak dan KM living",
+          "description": "Perbaikan selesai.",
+          "imageFiles": [
+            "103.jpg",
+            "104.jpg",
+            "111.jpeg",
+            "105.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "2c8c17d8-5aef-5d54-bc02-7a1aaaa8d73e",
+          "date": "2026-09-02T15:00:00+07:00",
+          "location": "CTA-19L",
+          "job": "Pengecekan MCB AC living sering trip saat AC dinyalakan",
+          "description": "MCB lemah diganti dengan spare 10 ampere; selesai.",
+          "imageFiles": [
+            "112.jpeg",
+            "106.jpg",
+            "107.jpg",
+            "108.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "b0c72d03-2fa7-5b36-80fd-906c302087a9",
+          "date": "2026-09-02T16:00:00+07:00",
+          "location": "CTA-19K",
+          "job": "Pengecekan dudukan closet rusak di KM anak",
+          "description": "Baut dudukan cover seat closet kendor dan sudah dikencangkan.",
+          "imageFiles": [
+            "113.jpg",
+            "114.jpg",
+            "115.jpg"
+          ],
+          "status": "done"
+        }
+      ],
+      "source_pdf": "Tower A 020926.pdf"
+    },
+    {
+      "id": "0f94451f-fa9f-5514-a1d9-1768e8d94fd4",
+      "created_date": "2026-09-03T00:00:00+07:00",
+      "area_kerja": "Tower A",
+      "pic": "Baban Subandi | Asep Lugita",
+      "report_items": [
+        {
+          "id": "f5393f7d-d5e7-5527-a6f5-c4fef9edff87",
+          "date": "2026-09-03T09:30:00+07:00",
+          "location": "CTA-55C",
+          "job": "Pengecekan dinding flek living dari pintu masuk hingga kamar tidur",
+          "description": "Tembok saat ini kering; indikasi dari unit sebelah yang diinformasikan sudah diperbaiki mandiri. Jadwalkan perbaikan dinding.",
+          "imageFiles": [
+            "116.jpg",
+            "117.jpg",
+            "118.jpg"
+          ],
+          "status": "berlanjut"
+        },
+        {
+          "id": "8dee6172-41e7-50d2-8a17-1f0894ab748f",
+          "date": "2026-09-03T10:00:00+07:00",
+          "location": "CTA-55E",
+          "job": "Perbaikan plafon bekas kebocoran unit atas",
+          "description": "Perbaikan selesai.",
+          "imageFiles": [
+            "119.jpg",
+            "120.jpg",
+            "121.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "f1322cf8-604c-5fe0-b01a-9fa8f09bed50",
+          "date": "2026-09-03T10:30:00+07:00",
+          "location": "CTA-18E",
+          "job": "Pengecekan KM living mampet, area mesin cuci banjir, dan pintu KM living sulit ditutup",
+          "description": "FD KM living dan FD mesin cuci mampet dan perlu divakum; perbaikan pintu diarahkan ke vendor luar.",
+          "imageFiles": [
+            "122.jpg",
+            "123.jpg",
+            "124.jpg"
+          ],
+          "status": "berlanjut"
+        },
+        {
+          "id": "7729da18-12f1-5af1-a2d7-1811434c2e4f",
+          "date": "2026-09-03T13:30:00+07:00",
+          "location": "CTA-16G",
+          "job": "Vakum balkon mampet di unit atas",
+          "description": "Sudah dibersihkan.",
+          "imageFiles": [
+            "127.jpeg",
+            "128.jpeg",
+            "129.jpeg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "a63b0e42-6f86-5835-9ae4-e4e6c4345784",
+          "date": "2026-09-03T15:00:00+07:00",
+          "location": "CTA-26E",
+          "job": "Pengecekan lampu kamar utama berkedip setelah pergantian lampu",
+          "description": "Sambungan kabel dikencangkan; jika masih berkedip, rumah lampu perlu diganti.",
+          "imageFiles": [
+            "125.jpg",
+            "126.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "b88ce06a-e9bf-5646-bf9c-cac892a9588d",
+          "date": "2026-09-03T12:30:00+07:00",
+          "location": "CTA-16E",
+          "job": "Pengecekan FD samping closet KM ART mampet pada unit fit-out",
+          "description": "FD mampet dan perlu divakum; jadwalkan.",
+          "imageFiles": [
+            "130.jpeg"
+          ],
+          "status": "berlanjut"
+        },
+        {
+          "id": "172273d2-b879-501c-8221-bfbe57c55bcf",
+          "date": "2026-09-03T16:00:00+07:00",
+          "location": "CTA-39F",
+          "job": "Pengecekan indikasi membocori unit bawah",
+          "description": "Nat KM living rusak; plafon KM living bercak dengan indikasi dari dak unit atas; selang water heater berkarat dan disarankan diganti 2 pcs.",
+          "imageFiles": [
+            "134.jpg",
+            "135.jpg",
+            "136.jpg",
+            "131.jpeg",
+            "132.jpeg",
+            "133.jpeg"
+          ],
+          "status": "berlanjut"
+        }
+      ],
+      "source_pdf": "Tower A 030926.pdf"
+    },
+    {
+      "id": "d270f5d0-64b8-58fe-b130-16758ae4f51d",
+      "created_date": "2026-09-04T00:00:00+07:00",
+      "area_kerja": "Tower A",
+      "pic": "Baban Subandi | Asep Lugita",
+      "report_items": [
+        {
+          "id": "678d0537-782b-5483-b0fa-77c455d3f925",
+          "date": "2026-09-04T09:30:00+07:00",
+          "location": "CTA-15E",
+          "job": "Pengecekan rembesan dinding belakang pintu utama unit samping",
+          "description": "Indikasi dari nat KM utama; jadwalkan perbaikan.",
+          "imageFiles": [
+            "137.jpg",
+            "138.jpg"
+          ],
+          "status": "berlanjut"
+        },
+        {
+          "id": "1adf3ed4-5688-580d-996d-fe061966b8f3",
+          "date": "2026-09-04T10:00:00+07:00",
+          "location": "CTA-39J",
+          "job": "Bongkar silinder kunci pintu utama atas permintaan tenant",
+          "description": "Pekerjaan selesai.",
+          "imageFiles": [
+            "139.jpg",
+            "140.jpg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "1b828a50-2285-5c69-ae3e-5558c5203d4b",
+          "date": "2026-09-04T14:00:00+07:00",
+          "location": "CTA-31B",
+          "job": "Pemasangan diverter mixing shower KM utama",
+          "description": "Diverter selesai dipasang; plafon KM utama memiliki flek kering bekas kebocoran unit atas dan perlu dijadwalkan perbaikan.",
+          "imageFiles": [
+            "141.jpg",
+            "142.jpg",
+            "143.jpg",
+            "144.jpg"
+          ],
+          "status": "berlanjut"
+        },
+        {
+          "id": "cd5fbdbc-f68f-5b92-b9da-b630eace26c4",
+          "date": "2026-09-04T15:30:00+07:00",
+          "location": "CTA-50F",
+          "job": "Pengecekan indikasi membocori unit bawah di KM living",
+          "description": "Indikasi dari sambungan pipa afur wastafel yang perlu sealant; nat KM living berlubang; plafon KM utama flek dan perlu pengecekan unit atas.",
+          "imageFiles": [
+            "145.jpeg",
+            "149.jpg",
+            "146.jpg",
+            "147.jpg",
+            "148.jpg"
+          ],
+          "status": "berlanjut"
+        }
+      ],
+      "source_pdf": "Tower A 040926.pdf"
+    },
+    {
+      "id": "586d36fb-049b-5490-a795-33a1a36e914c",
+      "created_date": "2026-09-05T00:00:00+07:00",
+      "area_kerja": "Tower A",
+      "pic": "Baban Subandi | Asep Lugita",
+      "report_items": [
+        {
+          "id": "3cd8e12c-785a-5562-9fe6-d660e7fbfe9e",
+          "date": "2026-09-05T12:30:00+07:00",
+          "location": "CTA-38D",
+          "job": "Pengecekan dinding flek area pintu kamar dan living",
+          "description": "Indikasi rembes dari nat sudut bathtub dan area bathtub; perlu bongkar bathtub untuk pemeriksaan; jadwalkan.",
+          "imageFiles": [
+            "150.jpeg",
+            "151.jpeg",
+            "152.jpeg",
+            "153.jpeg"
+          ],
+          "status": "berlanjut"
+        },
+        {
+          "id": "681bd017-74e2-554a-8679-692a985cdd08",
+          "date": "2026-09-05T12:30:00+07:00",
+          "location": "CTA-18G",
+          "job": "Perbaikan plafon flek KM living serta nat lantai KM anak dan KM utama",
+          "description": "Perbaikan selesai.",
+          "imageFiles": [
+            "154.jpeg",
+            "155.jpeg",
+            "156.jpeg",
+            "157.jpeg",
+            "158.jpeg",
+            "159.jpeg",
+            "160.jpeg"
+          ],
+          "status": "done"
+        },
+        {
+          "id": "83ca61ee-8d10-566a-bc56-275828736695",
+          "date": "2026-09-05T12:30:00+07:00",
+          "location": "CTA-31E",
+          "job": "Pengecekan bau lembap KM utama",
+          "description": "Indikasi dari drain pipa AC dan pembuangan bathtub yang berlendir/kotor; perlu bongkar bathtub; jadwalkan.",
+          "imageFiles": [
+            "161.jpeg",
+            "162.jpeg",
+            "163.jpeg",
+            "164.jpeg"
+          ],
+          "status": "berlanjut"
+        }
+      ],
+      "source_pdf": "Tower A 050926.pdf"
+    }
+  ],
+  "extraction": {
+    "photo_count": 68,
+    "photos_by_day": {
+      "2026-09-02": [
+        "97.jpg",
+        "109.jpg",
+        "98.jpg",
+        "99.jpg",
+        "110.jpeg",
+        "100.jpg",
+        "102.jpg",
+        "101.jpg",
+        "103.jpg",
+        "104.jpg",
+        "111.jpeg",
+        "105.jpg",
+        "112.jpeg",
+        "106.jpg",
+        "107.jpg",
+        "108.jpg",
+        "113.jpg",
+        "114.jpg",
+        "115.jpg"
+      ],
+      "2026-09-03": [
+        "116.jpg",
+        "117.jpg",
+        "118.jpg",
+        "119.jpg",
+        "120.jpg",
+        "121.jpg",
+        "122.jpg",
+        "123.jpg",
+        "124.jpg",
+        "127.jpeg",
+        "128.jpeg",
+        "129.jpeg",
+        "125.jpg",
+        "126.jpg",
+        "130.jpeg",
+        "134.jpg",
+        "135.jpg",
+        "136.jpg",
+        "131.jpeg",
+        "132.jpeg",
+        "133.jpeg"
+      ],
+      "2026-09-04": [
+        "137.jpg",
+        "138.jpg",
+        "139.jpg",
+        "140.jpg",
+        "141.jpg",
+        "142.jpg",
+        "143.jpg",
+        "144.jpg",
+        "145.jpeg",
+        "149.jpg",
+        "146.jpg",
+        "147.jpg",
+        "148.jpg"
+      ],
+      "2026-09-05": [
+        "150.jpeg",
+        "151.jpeg",
+        "152.jpeg",
+        "153.jpeg",
+        "154.jpeg",
+        "155.jpeg",
+        "156.jpeg",
+        "157.jpeg",
+        "158.jpeg",
+        "159.jpeg",
+        "160.jpeg",
+        "161.jpeg",
+        "162.jpeg",
+        "163.jpeg",
+        "164.jpeg"
+      ]
+    },
+    "notes": [
+      "PDF used as primary source; footer QR images excluded.",
+      "imageFiles must be uploaded to ImageKit and replaced with returned URLs before Supabase insertion."
+    ]
+  }
+}

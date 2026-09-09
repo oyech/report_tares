@@ -1,8 +1,7 @@
-import 'dart:convert';
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:report_tares/models/report_item.dart';
+import 'package:report_tares/services/imagekit_service.dart';
 import 'package:report_tares/widgets/app_image.dart';
 
 class AddReportItemDialog extends StatefulWidget {
@@ -33,6 +32,13 @@ class _AddReportItemDialogState extends State<AddReportItemDialog> {
   final List<String> _imagePaths = [];
   final ImagePicker _picker = ImagePicker();
   bool _showExtraFields = false;
+  static const _maxImages = 6;
+  bool _pickingImages = false;
+  bool get _canAddImages =>
+      !_pickingImages &&
+      _uploadingCount == 0 &&
+      _imagePaths.length < _maxImages;
+  int _uploadingCount = 0; // jumlah foto yang sedang diupload
 
   @override
   void initState() {
@@ -71,30 +77,52 @@ class _AddReportItemDialogState extends State<AddReportItemDialog> {
     super.dispose();
   }
 
-  Future<void> _processPickedFile(XFile file) async {
-    if (kIsWeb) {
-      final bytes = await file.readAsBytes();
-      final mime = file.mimeType ?? 'image/jpeg';
-      final base64Str = base64Encode(bytes);
-      _imagePaths.add('data:$mime;base64,$base64Str');
-    } else {
-      _imagePaths.add(file.path);
+  Future<String?> _processPickedFile(XFile file) async {
+    try {
+      final originalBytes = await file.readAsBytes();
+
+      // Compress in background isolate (non-blocking)
+      final compressedBytes = await ImageKitService.compressImage(
+        originalBytes,
+        maxWidth: 1280,
+        maxHeight: 1280,
+        quality: 80,
+      );
+
+      // Upload compressed bytes (image_picker already reduced quality, skip double compress)
+      final imageUrl = await ImageKitService.uploadImage(
+        fileName: file.name,
+        fileBytes: compressedBytes,
+        mimeType: 'image/jpeg',
+        compress: false,
+      );
+
+      return imageUrl;
+    } catch (e) {
+      throw Exception('Upload ke ImageKit gagal: $e');
     }
   }
 
   Future<void> _pickImageFromCamera() async {
+    if (!_canAddImages) return;
+    setState(() => _pickingImages = true);
     try {
       final XFile? pickedFile = await _picker.pickImage(
         source: ImageSource.camera,
-        maxWidth: 1600,
-        maxHeight: 1600,
-        imageQuality: 85,
+        maxWidth: 1280,
+        maxHeight: 1280,
+        imageQuality: 80,
       );
 
       if (pickedFile != null && mounted) {
-        await _processPickedFile(pickedFile);
-        if (mounted) {
-          setState(() {});
+        setState(() => _uploadingCount++);
+        try {
+          final url = await _processPickedFile(pickedFile);
+          if (url != null && mounted) {
+            setState(() => _imagePaths.add(url));
+          }
+        } finally {
+          if (mounted) setState(() => _uploadingCount--);
         }
       }
     } catch (e) {
@@ -103,23 +131,45 @@ class _AddReportItemDialogState extends State<AddReportItemDialog> {
           SnackBar(content: Text('Gagal mengambil foto dari kamera: $e')),
         );
       }
+    } finally {
+      if (mounted) setState(() => _pickingImages = false);
     }
   }
 
   Future<void> _pickImagesFromGallery() async {
+    if (!_canAddImages) return;
+    final remaining = _maxImages - _imagePaths.length;
+    setState(() => _pickingImages = true);
     try {
       final List<XFile> pickedFiles = await _picker.pickMultiImage(
-        maxWidth: 1600,
-        maxHeight: 1600,
-        imageQuality: 85,
+        maxWidth: 1280,
+        maxHeight: 1280,
+        imageQuality: 80,
       );
 
       if (pickedFiles.isNotEmpty && mounted) {
-        for (final f in pickedFiles) {
-          await _processPickedFile(f);
+        final acceptedFiles = pickedFiles.take(remaining).toList();
+        if (pickedFiles.length > remaining) {
+          ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+            content: Text(
+                'Maksimal 6 foto per item. Hanya $remaining foto pertama yang ditambahkan.'),
+          ));
         }
-        if (mounted) {
-          setState(() {});
+        setState(() => _uploadingCount += acceptedFiles.length);
+        try {
+          // Upload semua foto paralel sekaligus
+          final results = await Future.wait(
+            acceptedFiles.map((f) => _processPickedFile(f)),
+          );
+          if (mounted) {
+            setState(() {
+              for (final url in results) {
+                if (url != null) _imagePaths.add(url);
+              }
+            });
+          }
+        } finally {
+          if (mounted) setState(() => _uploadingCount -= acceptedFiles.length);
         }
       }
     } catch (e) {
@@ -128,6 +178,8 @@ class _AddReportItemDialogState extends State<AddReportItemDialog> {
           SnackBar(content: Text('Gagal memilih foto dari galeri: $e')),
         );
       }
+    } finally {
+      if (mounted) setState(() => _pickingImages = false);
     }
   }
 
@@ -146,20 +198,24 @@ class _AddReportItemDialogState extends State<AddReportItemDialog> {
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
       insetPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 24),
       child: Container(
-        constraints: const BoxConstraints(maxWidth: 600, maxHeight: 750),
+        constraints: const BoxConstraints(maxWidth: 760, maxHeight: 800),
         child: Column(
           children: [
             // Header
             Container(
               padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 16),
               decoration: BoxDecoration(
-                color: theme.colorScheme.primaryContainer.withValues(alpha: 0.5),
-                borderRadius: const BorderRadius.vertical(top: Radius.circular(16)),
+                color:
+                    theme.colorScheme.primaryContainer.withValues(alpha: 0.5),
+                borderRadius:
+                    const BorderRadius.vertical(top: Radius.circular(16)),
               ),
               child: Row(
                 children: [
                   Icon(
-                    isEditing ? Icons.edit_note : Icons.add_photo_alternate_rounded,
+                    isEditing
+                        ? Icons.edit_note
+                        : Icons.add_photo_alternate_rounded,
                     color: theme.colorScheme.primary,
                   ),
                   const SizedBox(width: 12),
@@ -192,14 +248,15 @@ class _AddReportItemDialogState extends State<AddReportItemDialog> {
                       TextFormField(
                         controller: _locationController,
                         decoration: InputDecoration(
-                          labelText: 'Lokasi Pekerjaan *',
+                          labelText: 'Unit/Area *',
                           prefixIcon: const Icon(Icons.location_on_outlined),
-                          border: OutlineInputBorder(borderRadius: BorderRadius.circular(8)),
+                          border: OutlineInputBorder(
+                              borderRadius: BorderRadius.circular(8)),
                           isDense: true,
                         ),
                         validator: (value) {
                           if (value == null || value.trim().isEmpty) {
-                            return 'Harap masukkan lokasi pekerjaan';
+                            return 'Harap masukkan unit/area';
                           }
                           return null;
                         },
@@ -210,15 +267,18 @@ class _AddReportItemDialogState extends State<AddReportItemDialog> {
                       TextFormField(
                         controller: _jobController,
                         decoration: InputDecoration(
-                          labelText: 'Deskripsi / Uraian Pekerjaan *',
+                          labelText: 'Pekerjaan *',
                           prefixIcon: const Icon(Icons.assignment_outlined),
-                          border: OutlineInputBorder(borderRadius: BorderRadius.circular(8)),
+                          border: OutlineInputBorder(
+                              borderRadius: BorderRadius.circular(8)),
                           alignLabelWithHint: true,
                         ),
-                        maxLines: 3,
+                        minLines: 5,
+                        maxLines: 10,
+                        keyboardType: TextInputType.multiline,
                         validator: (value) {
                           if (value == null || value.trim().isEmpty) {
-                            return 'Harap masukkan deskripsi pekerjaan';
+                            return 'Harap masukkan pekerjaan';
                           }
                           return null;
                         },
@@ -231,7 +291,8 @@ class _AddReportItemDialogState extends State<AddReportItemDialog> {
                         decoration: InputDecoration(
                           labelText: 'Status Pekerjaan',
                           prefixIcon: const Icon(Icons.flag_outlined),
-                          border: OutlineInputBorder(borderRadius: BorderRadius.circular(8)),
+                          border: OutlineInputBorder(
+                              borderRadius: BorderRadius.circular(8)),
                           isDense: true,
                         ),
                         onChanged: (ProgressStatus? newValue) {
@@ -257,7 +318,9 @@ class _AddReportItemDialogState extends State<AddReportItemDialog> {
                                 const SizedBox(width: 8),
                                 Text(
                                   status.displayName,
-                                  style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w500),
+                                  style: const TextStyle(
+                                      fontSize: 13,
+                                      fontWeight: FontWeight.w500),
                                 ),
                               ],
                             ),
@@ -267,38 +330,38 @@ class _AddReportItemDialogState extends State<AddReportItemDialog> {
                       const SizedBox(height: 20),
 
                       // Photo Section
-                      Row(
-                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                        children: [
-                          Text(
-                            'Dokumentasi Foto (${_imagePaths.length})',
-                            style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 13),
-                          ),
-                          Row(
-                            children: [
-                              OutlinedButton.icon(
-                                onPressed: _pickImageFromCamera,
-                                icon: const Icon(Icons.camera_alt_outlined, size: 16),
-                                label: const Text('Kamera', style: TextStyle(fontSize: 12)),
-                                style: OutlinedButton.styleFrom(
-                                  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
-                                  visualDensity: VisualDensity.compact,
-                                ),
-                              ),
-                              const SizedBox(width: 8),
-                              ElevatedButton.icon(
-                                onPressed: _pickImagesFromGallery,
-                                icon: const Icon(Icons.photo_library_outlined, size: 16),
-                                label: const Text('Galeri', style: TextStyle(fontSize: 12)),
-                                style: ElevatedButton.styleFrom(
-                                  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
-                                  visualDensity: VisualDensity.compact,
-                                ),
-                              ),
-                            ],
-                          ),
+                      Row(children: [
+                        Text('Foto (${_imagePaths.length}/6)',
+                            style: const TextStyle(
+                                fontWeight: FontWeight.bold, fontSize: 13)),
+                        if (_uploadingCount > 0) ...[
+                          const SizedBox(width: 8),
+                          const SizedBox(
+                              width: 14,
+                              height: 14,
+                              child: CircularProgressIndicator(strokeWidth: 2)),
+                          const SizedBox(width: 6),
+                          Expanded(
+                              child: Text('Mengupload $_uploadingCount foto...',
+                                  style: const TextStyle(fontSize: 11))),
                         ],
-                      ),
+                      ]),
+                      const SizedBox(height: 8),
+                      Wrap(spacing: 8, runSpacing: 6, children: [
+                        OutlinedButton.icon(
+                          onPressed:
+                              _canAddImages ? _pickImageFromCamera : null,
+                          icon: const Icon(Icons.camera_alt_outlined, size: 16),
+                          label: const Text('Kamera'),
+                        ),
+                        ElevatedButton.icon(
+                          onPressed:
+                              _canAddImages ? _pickImagesFromGallery : null,
+                          icon: const Icon(Icons.photo_library_outlined,
+                              size: 16),
+                          label: const Text('Galeri'),
+                        ),
+                      ]),
                       const SizedBox(height: 8),
 
                       // Photos Gallery / Grid
@@ -306,7 +369,8 @@ class _AddReportItemDialogState extends State<AddReportItemDialog> {
                         GridView.builder(
                           shrinkWrap: true,
                           physics: const NeverScrollableScrollPhysics(),
-                          gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+                          gridDelegate:
+                              const SliverGridDelegateWithFixedCrossAxisCount(
                             crossAxisCount: 3,
                             crossAxisSpacing: 8,
                             mainAxisSpacing: 8,
@@ -348,27 +412,32 @@ class _AddReportItemDialogState extends State<AddReportItemDialog> {
                             );
                           },
                         )
-                      else
+                      else if (_uploadingCount == 0)
                         Container(
                           width: double.infinity,
                           padding: const EdgeInsets.symmetric(vertical: 24),
                           decoration: BoxDecoration(
-                            color: theme.colorScheme.surfaceContainerHighest.withValues(alpha: 0.3),
+                            color: theme.colorScheme.surfaceContainerHighest
+                                .withValues(alpha: 0.3),
                             borderRadius: BorderRadius.circular(8),
-                            border: Border.all(color: Colors.grey.withValues(alpha: 0.3)),
+                            border: Border.all(
+                                color: Colors.grey.withValues(alpha: 0.3)),
                           ),
                           child: const Column(
                             mainAxisAlignment: MainAxisAlignment.center,
                             children: [
-                              Icon(Icons.add_a_photo_outlined, size: 36, color: Colors.grey),
+                              Icon(Icons.add_a_photo_outlined,
+                                  size: 36, color: Colors.grey),
                               SizedBox(height: 6),
                               Text(
                                 'Belum ada foto dokumentasi',
-                                style: TextStyle(fontSize: 12, color: Colors.grey),
+                                style:
+                                    TextStyle(fontSize: 12, color: Colors.grey),
                               ),
                               Text(
-                                'Ambil foto dari kamera atau pilih dari galeri',
-                                style: TextStyle(fontSize: 11, color: Colors.grey),
+                                'Maksimal 6 foto dari kamera atau galeri',
+                                style:
+                                    TextStyle(fontSize: 11, color: Colors.grey),
                               ),
                             ],
                           ),
@@ -388,11 +457,14 @@ class _AddReportItemDialogState extends State<AddReportItemDialog> {
                           child: Row(
                             children: [
                               Icon(
-                                _showExtraFields ? Icons.keyboard_arrow_up : Icons.keyboard_arrow_down,
+                                _showExtraFields
+                                    ? Icons.keyboard_arrow_up
+                                    : Icons.keyboard_arrow_down,
                                 color: theme.colorScheme.primary,
                               ),
                               const SizedBox(width: 6),
-                              Text(
+                              Expanded(
+                                  child: Text(
                                 _showExtraFields
                                     ? 'Sembunyikan Informasi Tambahan'
                                     : 'Tambah Informasi Detail (Catatan, Cuaca, Alat, Kendala)',
@@ -401,7 +473,7 @@ class _AddReportItemDialogState extends State<AddReportItemDialog> {
                                   fontWeight: FontWeight.bold,
                                   color: theme.colorScheme.primary,
                                 ),
-                              ),
+                              )),
                             ],
                           ),
                         ),
@@ -415,7 +487,8 @@ class _AddReportItemDialogState extends State<AddReportItemDialog> {
                           decoration: InputDecoration(
                             labelText: 'Catatan / Temuan Lapangan',
                             prefixIcon: const Icon(Icons.note_alt_outlined),
-                            border: OutlineInputBorder(borderRadius: BorderRadius.circular(8)),
+                            border: OutlineInputBorder(
+                                borderRadius: BorderRadius.circular(8)),
                             isDense: true,
                           ),
                           maxLines: 2,
@@ -430,8 +503,10 @@ class _AddReportItemDialogState extends State<AddReportItemDialog> {
                                 controller: _weatherController,
                                 decoration: InputDecoration(
                                   labelText: 'Kondisi Cuaca',
-                                  prefixIcon: const Icon(Icons.wb_sunny_outlined),
-                                  border: OutlineInputBorder(borderRadius: BorderRadius.circular(8)),
+                                  prefixIcon:
+                                      const Icon(Icons.wb_sunny_outlined),
+                                  border: OutlineInputBorder(
+                                      borderRadius: BorderRadius.circular(8)),
                                   isDense: true,
                                 ),
                               ),
@@ -442,8 +517,10 @@ class _AddReportItemDialogState extends State<AddReportItemDialog> {
                                 controller: _equipmentController,
                                 decoration: InputDecoration(
                                   labelText: 'Alat Digunakan',
-                                  prefixIcon: const Icon(Icons.handyman_outlined),
-                                  border: OutlineInputBorder(borderRadius: BorderRadius.circular(8)),
+                                  prefixIcon:
+                                      const Icon(Icons.handyman_outlined),
+                                  border: OutlineInputBorder(
+                                      borderRadius: BorderRadius.circular(8)),
                                   isDense: true,
                                 ),
                               ),
@@ -458,7 +535,8 @@ class _AddReportItemDialogState extends State<AddReportItemDialog> {
                           decoration: InputDecoration(
                             labelText: 'Material / Bahan yang Digunakan',
                             prefixIcon: const Icon(Icons.inventory_2_outlined),
-                            border: OutlineInputBorder(borderRadius: BorderRadius.circular(8)),
+                            border: OutlineInputBorder(
+                                borderRadius: BorderRadius.circular(8)),
                             isDense: true,
                           ),
                         ),
@@ -469,7 +547,8 @@ class _AddReportItemDialogState extends State<AddReportItemDialog> {
                           decoration: InputDecoration(
                             labelText: 'Kendala & Solusi (Jika Ada)',
                             prefixIcon: const Icon(Icons.warning_amber_rounded),
-                            border: OutlineInputBorder(borderRadius: BorderRadius.circular(8)),
+                            border: OutlineInputBorder(
+                                borderRadius: BorderRadius.circular(8)),
                             isDense: true,
                           ),
                           maxLines: 2,
@@ -485,10 +564,14 @@ class _AddReportItemDialogState extends State<AddReportItemDialog> {
             Container(
               padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
               decoration: BoxDecoration(
-                border: Border(top: BorderSide(color: theme.dividerColor.withValues(alpha: 0.2))),
+                border: Border(
+                    top: BorderSide(
+                        color: theme.dividerColor.withValues(alpha: 0.2))),
               ),
-              child: Row(
-                mainAxisAlignment: MainAxisAlignment.end,
+              child: Wrap(
+                alignment: WrapAlignment.end,
+                spacing: 8,
+                runSpacing: 6,
                 children: [
                   TextButton(
                     onPressed: () => Navigator.of(context).pop(),
@@ -497,28 +580,55 @@ class _AddReportItemDialogState extends State<AddReportItemDialog> {
                   const SizedBox(width: 12),
                   ElevatedButton.icon(
                     icon: const Icon(Icons.check, size: 18),
-                    label: Text(isEditing ? 'Simpan Perubahan' : 'Tambah ke Laporan'),
-                    onPressed: () {
-                      if (_formKey.currentState?.validate() ?? false) {
-                        final item = ReportItem(
-                          id: widget.initialItem?.id ??
-                              DateTime.now().millisecondsSinceEpoch.toString(),
-                          date: widget.initialItem?.date ?? DateTime.now(),
-                          location: _locationController.text.trim(),
-                          job: _jobController.text.trim(),
-                          description: _jobController.text.trim(),
-                          status: _selectedProgress,
-                          assignedTo: widget.pic,
-                          imagePaths: _imagePaths,
-                          notes: _notesController.text.trim().isNotEmpty ? _notesController.text.trim() : null,
-                          weatherCondition: _weatherController.text.trim().isNotEmpty ? _weatherController.text.trim() : null,
-                          equipmentUsed: _equipmentController.text.trim().isNotEmpty ? _equipmentController.text.trim() : null,
-                          materialsUsed: _materialsController.text.trim().isNotEmpty ? _materialsController.text.trim() : null,
-                          issuesEncountered: _issuesController.text.trim().isNotEmpty ? _issuesController.text.trim() : null,
-                        );
-                        Navigator.of(context).pop(item);
-                      }
-                    },
+                    label: Text(
+                        isEditing ? 'Simpan Perubahan' : 'Tambah ke Laporan'),
+                    onPressed: _pickingImages || _uploadingCount > 0
+                        ? null
+                        : () {
+                            if (_imagePaths.length > _maxImages) {
+                              ScaffoldMessenger.of(context).showSnackBar(
+                                  const SnackBar(
+                                      content: Text(
+                                          'Maksimal 6 foto per item. Hapus foto berlebih sebelum menyimpan.')));
+                              return;
+                            }
+                            if (_formKey.currentState?.validate() ?? false) {
+                              final item = ReportItem(
+                                id: widget.initialItem?.id ??
+                                    DateTime.now()
+                                        .millisecondsSinceEpoch
+                                        .toString(),
+                                date:
+                                    widget.initialItem?.date ?? DateTime.now(),
+                                location: _locationController.text.trim(),
+                                job: _jobController.text.trim(),
+                                description: _jobController.text.trim(),
+                                status: _selectedProgress,
+                                assignedTo: widget.pic,
+                                imagePaths: _imagePaths,
+                                notes: _notesController.text.trim().isNotEmpty
+                                    ? _notesController.text.trim()
+                                    : null,
+                                weatherCondition:
+                                    _weatherController.text.trim().isNotEmpty
+                                        ? _weatherController.text.trim()
+                                        : null,
+                                equipmentUsed:
+                                    _equipmentController.text.trim().isNotEmpty
+                                        ? _equipmentController.text.trim()
+                                        : null,
+                                materialsUsed:
+                                    _materialsController.text.trim().isNotEmpty
+                                        ? _materialsController.text.trim()
+                                        : null,
+                                issuesEncountered:
+                                    _issuesController.text.trim().isNotEmpty
+                                        ? _issuesController.text.trim()
+                                        : null,
+                              );
+                              Navigator.of(context).pop(item);
+                            }
+                          },
                   ),
                 ],
               ),
@@ -529,4 +639,3 @@ class _AddReportItemDialogState extends State<AddReportItemDialog> {
     );
   }
 }
-

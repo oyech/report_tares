@@ -1,3 +1,4 @@
+import 'package:report_tares/utils/report_time.dart';
 import 'package:flutter/material.dart';
 
 enum ProgressStatus {
@@ -56,7 +57,7 @@ class ReportItem {
 
   Map<String, dynamic> toJson() => {
         'id': id,
-        'date': date.toIso8601String(),
+        'date': date.toUtc().toIso8601String(),
         'location': location,
         'job': job,
         'description': description,
@@ -64,7 +65,7 @@ class ReportItem {
         'status': status.toString(),
         'notes': notes,
         'assignedTo': assignedTo,
-        'completedDate': completedDate?.toIso8601String(),
+        'completedDate': completedDate?.toUtc().toIso8601String(),
         'category': category,
         'estimatedHours': estimatedHours,
         'actualHours': actualHours,
@@ -81,7 +82,9 @@ class ReportItem {
   factory ReportItem.fromJson(Map<String, dynamic> json) {
     return ReportItem(
       id: json['id'] ?? '',
-      date: json['date'] != null ? DateTime.parse(json['date']) : DateTime.now(),
+      date: json['date'] != null
+          ? ReportTime.parse(json['date'])
+          : DateTime.now(),
       location: json['location'] ?? '',
       job: json['job'] ?? json['description'] ?? '',
       description: json['description'] ?? json['job'] ?? '',
@@ -90,7 +93,7 @@ class ReportItem {
       notes: json['notes'],
       assignedTo: json['assignedTo'],
       completedDate: json['completedDate'] != null
-          ? DateTime.parse(json['completedDate'])
+          ? ReportTime.parse(json['completedDate'])
           : null,
       category: json['category'],
       estimatedHours: json['estimatedHours'],

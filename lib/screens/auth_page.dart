@@ -1,5 +1,8 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:report_tares/services/auth_service.dart';
+import 'package:report_tares/services/master_data_service.dart';
 
 class AuthPage extends StatefulWidget {
   const AuthPage({super.key, required this.onAuthenticated});
@@ -58,6 +61,7 @@ class _AuthPageState extends State<AuthPage> {
         await AuthService.signIn(
             _nameController.text, _passwordController.text);
       }
+      unawaited(MasterDataService.prefetch());
       if (mounted) widget.onAuthenticated();
     } catch (e) {
       if (mounted) setState(() => _error = _friendlyError(e));

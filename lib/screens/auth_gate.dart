@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:report_tares/screens/auth_page.dart';
 import 'package:report_tares/screens/home_page.dart';
 import 'package:report_tares/services/auth_service.dart';
+import 'package:report_tares/services/master_data_service.dart';
 import 'package:report_tares/services/supabase_service.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
@@ -41,6 +42,7 @@ class _AuthGateState extends State<AuthGate> {
     if (SupabaseService.isInitialized && AuthService.isSignedIn) {
       try {
         await AuthService.loadProfile();
+        unawaited(MasterDataService.prefetch());
       } catch (_) {
         await AuthService.signOut();
       }

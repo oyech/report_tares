@@ -1,0 +1,18 @@
+{
+  "reports": [
+    {
+      "area": "Tower B",
+      "id": "60032855-9c13-5cb3-a83c-89db77ff1e2f",
+      "pic": "Subaidi",
+      "items": 1,
+      "photos": 8
+    },
+    {
+      "area": "Tower F",
+      "id": "f806c312-2ead-51e6-9238-5bd76b6c6480",
+      "pic": "Ridwan Maulana",
+      "items": 2,
+      "photos": 8
+    }
+  ]
+}

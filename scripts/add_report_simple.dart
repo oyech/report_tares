@@ -1,16 +1,11 @@
-import 'dart:io';
 import 'dart:convert';
+import 'dart:io';
 
 void main() {
   // User info from the logs
   final userId = '901ae0d5-20d4-4004-ad89-8a8436fb5ecd';
   final areaKerja = 'Elektronik (NOC)';
-  final storageScope = '${userId}_$areaKerja';
-  final dailyReportsKey = 'daily_reports_$storageScope';
 
-  // Path to SharedPreferences plist file on macOS
-  final prefsPath = '${Platform.environment['HOME']}/Library/Preferences/host.exp.Exponent.Exponent.plist';
-  
   // Create date for September 8, 2026 (noon to avoid timezone issues)
   final targetDate = DateTime.utc(2026, 9, 8, 12, 0, 0); // September 8, 2026 UTC
   
@@ -54,7 +49,7 @@ void main() {
   };
 
   // Output the JSON for manual inspection
-  print('Generated Report JSON:');
-  print(jsonEncode(newReport));
-  print('\nCopy this JSON and add it to your app data manually, or use the Flutter app to create the report.');
+  stderr.writeln('Generated Report JSON:');
+  stderr.writeln(jsonEncode(newReport));
+  stderr.writeln('\nCopy this JSON and add it to your app data manually, or use the Flutter app to create the report.');
 }

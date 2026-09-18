@@ -13,6 +13,7 @@ import 'package:report_tares/services/auth_service.dart';
 import 'package:report_tares/widgets/add_report_dialog.dart';
 import 'package:report_tares/widgets/app_image.dart';
 import 'package:report_tares/widgets/profile_dialog.dart';
+import 'package:report_tares/screens/item_code_search_screen.dart';
 
 class HomePage extends StatefulWidget {
   final VoidCallback? onToggleTheme;
@@ -258,6 +259,18 @@ class _HomePageState extends State<HomePage> {
                   ? Icons.light_mode_outlined
                   : Icons.dark_mode_outlined,
             ),
+          ),
+          IconButton(
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (_) => const ItemCodeSearchScreen(),
+                ),
+              );
+            },
+            tooltip: 'Cari Kode Item',
+            icon: const Icon(Icons.inventory_2_outlined),
           ),
           PopupMenuButton<String>(
             tooltip: 'Akun',

@@ -123,8 +123,7 @@ class _AddReportDialogState extends State<AddReportDialog> {
   Widget _picField() {
     return FormField<List<String>>(
       initialValue: _selectedPics,
-      validator: (_) =>
-          _selectedPics.isEmpty ? 'Pilih minimal satu nama PIC' : null,
+      validator: (_) => null,
       builder: (field) => InkWell(
         onTap: _loadingOptions
             ? null

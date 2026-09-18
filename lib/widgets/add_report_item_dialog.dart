@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:report_tares/models/report_item.dart';
+import 'package:report_tares/models/master_item.dart';
 import 'package:report_tares/services/imagekit_service.dart';
 import 'package:report_tares/widgets/app_image.dart';
+import 'package:report_tares/widgets/master_item_search_dialog.dart';
 
 class AddReportItemDialog extends StatefulWidget {
   final ReportItem? initialItem;
@@ -245,21 +247,48 @@ class _AddReportItemDialogState extends State<AddReportItemDialog> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       // Location Field
-                      TextFormField(
-                        controller: _locationController,
-                        decoration: InputDecoration(
-                          labelText: 'Unit/Area *',
-                          prefixIcon: const Icon(Icons.location_on_outlined),
-                          border: OutlineInputBorder(
-                              borderRadius: BorderRadius.circular(8)),
-                          isDense: true,
-                        ),
-                        validator: (value) {
-                          if (value == null || value.trim().isEmpty) {
-                            return 'Harap masukkan unit/area';
-                          }
-                          return null;
-                        },
+                      Row(
+                        children: [
+                          Expanded(
+                            child: TextFormField(
+                              controller: _locationController,
+                              decoration: InputDecoration(
+                                labelText: 'Unit/Area *',
+                                prefixIcon: const Icon(Icons.location_on_outlined),
+                                border: OutlineInputBorder(
+                                    borderRadius: BorderRadius.circular(8)),
+                                isDense: true,
+                              ),
+                              validator: (value) {
+                                if (value == null || value.trim().isEmpty) {
+                                  return 'Harap masukkan unit/area';
+                                }
+                                return null;
+                              },
+                            ),
+                          ),
+                          const SizedBox(width: 8),
+                          IconButton(
+                            icon: const Icon(Icons.search),
+                            tooltip: 'Cari Barang dari Database',
+                            onPressed: () async {
+                              final result = await showDialog<MasterItem>(
+                                context: context,
+                                builder: (context) => MasterItemSearchDialog(
+                                  onItemSelected: (item) {
+                                    Navigator.of(context).pop(item);
+                                  },
+                                ),
+                              );
+                              if (result != null) {
+                                setState(() {
+                                  _locationController.text = result.name;
+                                  _jobController.text = result.name;
+                                });
+                              }
+                            },
+                          ),
+                        ],
                       ),
                       const SizedBox(height: 14),
 
